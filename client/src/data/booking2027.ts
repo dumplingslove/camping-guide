@@ -33,7 +33,7 @@ export type BookingWeekend = {
   parks: WeekendParks[];
 };
 
-// 2026-11-30 复查：联邦 Recreation.gov（Mazama/Kachess/Hoh/其余联邦园窗口状态）与 KOA 现查；华盛顿州 8/28 全园扫已完成（浏览器任务 A：6 园有位、11 园订满），7 园复核待浏览器任务 B。
+// 2026-11-30 复查：联邦 Recreation.gov（Mazama/Kachess/Hoh/其余联邦园窗口状态）与 KOA 现查；华盛顿州 8/28 全园扫（任务 A）与 7 园 × 9 周末复核 + View more 复核（任务 B）均已完成并全量更新。
 export const BOOKING_CHECKED_AT = "2026-11-30";
 export const BOOKING_RESERVATION_FEE = 8;
 
@@ -43,16 +43,15 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
     label: "6月19日周六",
     parks: [
       {
-        campId: 26,
+        campId: 27,
         sites: [
-          { site: "2、24、51号", hookup: "全接驳", fee: 56 },
+          { site: "39、40号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
         ],
       },
-      { campId: 27, sites: [{ site: "39–41号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" }] },
       {
         campId: 1,
         sites: [
-          { site: "Quarry Pond 306、308–310、312、315、320、323、328、329、334、337、340、342、359号", hookup: "水电", fee: 46 },
+          { site: "Quarry Pond 306、308、310号", hookup: "水电", fee: 46 },
           { site: "Quarry Pond 343号", hookup: "无接驳", fee: 37 },
         ],
       },
@@ -69,17 +68,14 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 28,
         sites: [
-          { site: "Upper 4、18、20、21、23、26、28、31、39号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Upper 2号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Lower 65号", hookup: "全接驳 pull-through", fee: 56, quality: "good", qualityNote: "下环·全接驳临海区" },
-          { site: "Lower 69、94号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "下环·全接驳临海区" },
+          { site: "Lower 60、65号", hookup: "全接驳", pad: "65号 pull-through", fee: 56, quality: "good", qualityNote: "下环·全接驳临海区" },
         ],
       },
       {
         campId: 30,
         sites: [
-          { site: "Northend 90、91、96–98、105号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Midway 31、33、36、43、45、46、61、64、54A号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Northend 96号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
+          { site: "Midway 31号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Midway 51号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Midway 54B号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
         ],
@@ -87,9 +83,8 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 9,
         sites: [
-          { site: "Loop A 10、11、14–16号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "临海水电位" },
-          { site: "Loop B 38、42、43、62号", hookup: "水电", pad: "房费以系统实时价为准", fee: 46 },
-          { site: "Loop B 44–50号", hookup: "水电", fee: 51 },
+          { site: "Loop A 10、11、14–16号", hookup: "水电", fee: 51, quality: "good", qualityNote: "临海水电位" },
+          { site: "Loop B 38、43、62号", hookup: "水电", fee: 46 },
           { site: "Loop B 58号", hookup: "无接驳", fee: 37 },
         ],
       },
@@ -108,7 +103,12 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "Upper Forest 68号", hookup: "水电", fee: 46, qualityNote: "Upper Forest·水电位" },
         ],
       },
-      { campId: 42, sites: [{ site: "20、27号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 37, quality: "good", qualityNote: "主环" }] },
+      {
+        campId: 42,
+        sites: [
+          { site: "20、27号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
+        ],
+      },
       {
         campId: 43,
         sites: [
@@ -146,13 +146,24 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "Pull Thru 30A 狗围栏", hookup: "全接驳", pad: "仅剩1席", fee: 121, quality: "good", qualityNote: "标准全接驳位" },
         ],
       },
+      {
+        campId: 44,
+        sites: [
+          { site: "Dune Loop 325号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Dune环·近游乐场家庭区" },
+        ],
+      },
     ],
   },
   {
     arrival: "2027-06-26",
     label: "6月26日周六",
     parks: [
-      { campId: 26, sites: [{ site: "47号", hookup: "全接驳", fee: 56 }] },
+      {
+        campId: 26,
+        sites: [
+          { site: "47号", hookup: "全接驳", fee: 56 },
+        ],
+      },
       {
         campId: 1,
         sites: [
@@ -175,30 +186,22 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "West Loop 77号", hookup: "无接驳", fee: 37 }
         ],
       },
-      {
-        campId: 28,
-        sites: [
-          { site: "Upper 13、16–18、20、21、25、26、28、38、39、41、45、46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Upper 林间区·无接驳树荫好" },
-          { site: "Upper 2号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Upper 林间区·无接驳树荫好" },
-          { site: "Lower 85、86号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "下环·全接驳临海区" },
-        ],
-      },
       { campId: 44, sites: [{ site: "Dune Loop 98号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "Dune环·近游乐场家庭区" }] },
       {
         campId: 30,
         sites: [
-          { site: "Northend 83、86、90、92、97号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
           { site: "Northend 89号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Midway 38、43、44、46、53、55、58–61、65号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
-          { site: "Midway 47、54B号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Midway 38、53号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Midway 59、60、65号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Midway 54B号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
         ],
       },
       {
         campId: 9,
         sites: [
-          { site: "Loop A 5、14、15号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "临海水电位" },
-          { site: "Loop B 35、61、62号", hookup: "水电", pad: "房费以系统实时价为准", fee: 46 },
-          { site: "Loop B 44–50号", hookup: "水电", fee: 51 },
+          { site: "Loop A 14、15号", hookup: "水电", fee: 51, quality: "good", qualityNote: "临海水电位" },
+          { site: "Loop B 35、62号", hookup: "水电", fee: 46 },
+          { site: "Loop B 61号", hookup: "水电", fee: 51 },
           { site: "Loop B 58号", hookup: "无接驳", fee: 37 },
         ],
       },
@@ -209,8 +212,18 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "Loop C 142号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 43 },
         ],
       },
-      { campId: 40, sites: [{ site: "Loop C 92号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "C环·水电位" }] },
-      { campId: 42, sites: [{ site: "5、25、31、32、37号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 37, quality: "good", qualityNote: "主环" }] },
+      {
+        campId: 40,
+        sites: [
+          { site: "Loop C 92号", hookup: "水电", pad: "pull-through", fee: 51, quality: "good", qualityNote: "C环·水电位" },
+        ],
+      },
+      {
+        campId: 42,
+        sites: [
+          { site: "5、37号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
+        ],
+      },
       {
         campId: 43,
         sites: [
@@ -262,16 +275,12 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "188号", hookup: "无接驳", fee: 37 }
         ],
       },
-      { campId: 28, sites: [{ site: "Upper 1、6、9、18、20、21、26、28、41号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" }, { site: "Upper 2号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" }] },
       {
-        campId: 30,
+        campId: 42,
         sites: [
-          { site: "Northend 87号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Northend 90号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
+          { site: "22号", hookup: "水电", fee: 51 },
         ],
       },
-      { campId: 9, sites: [{ site: "Loop B 44–47号", hookup: "水电", fee: 51 }] },
-      { campId: 42, sites: [{ site: "22号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 37, quality: "good", qualityNote: "主环" }] },
       {
         campId: 43,
         sites: [
@@ -301,8 +310,19 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
     arrival: "2027-07-10",
     label: "7月10日周六",
     parks: [
-      { campId: 26, sites: [{ site: "54号", hookup: "全接驳", fee: 56 }] },
-      { campId: 27, sites: [{ site: "2号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "近河边·接驳须逐号核对" }] },
+      {
+        campId: 26,
+        sites: [
+          { site: "54号", hookup: "全接驳", fee: 56 },
+        ],
+      },
+      {
+        campId: 27,
+        sites: [
+          { site: "2号", hookup: "全接驳", fee: 56 },
+          { site: "9号", hookup: "全接驳", fee: 51 },
+        ],
+      },
       { campId: 1, sites: [{ site: "Quarry Pond 305、309、310、312、315、319–321、323、325、330、334、335、337、342号", hookup: "水电", fee: 46 }] },
       {
         campId: 5,
@@ -322,23 +342,16 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 28,
         sites: [
-          { site: "Upper 1、6、20、21、23、26、28、31、34、39、41、45号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Upper 林间区·无接驳树荫好" },
-          { site: "Upper 2、42、44号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Upper 林间区·无接驳树荫好" },
+          { site: "Upper 34号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
+          { site: "Upper 42、44号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
           { site: "Lower 81号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "下环·全接驳临海区" },
-        ],
-      },
-      {
-        campId: 30,
-        sites: [
-          { site: "Midway 30号", hookup: "无接驳", fee: 43 },
         ],
       },
       {
         campId: 9,
         sites: [
-          { site: "Loop A 10、13–16号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "临海水电位" },
-          { site: "Loop B 38、39号", hookup: "水电", pad: "房费以系统实时价为准", fee: 46 },
-          { site: "Loop B 44–50号", hookup: "水电", fee: 51 },
+          { site: "Loop A 10、13–16号", hookup: "水电", fee: 51, quality: "good", qualityNote: "临海水电位" },
+          { site: "Loop B 38、39号", hookup: "水电", fee: 46 },
         ],
       },
       { campId: 16, sites: [{ site: "Loop B 69、93、94号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "B区·部分接驳" }] },
@@ -352,12 +365,18 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 40,
         sites: [
-          { site: "Loop A 8、21、26号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 43 },
+          { site: "Loop A 8、21、26号", hookup: "无接驳", fee: 37 },
           { site: "Loop B 42号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "B环·全接驳" },
-          { site: "Loop C 70、79、81号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "C环·水电位" },
+          { site: "Loop C 70、85、87号", hookup: "水电", fee: 46, quality: "good", qualityNote: "C环·水电位" },
+          { site: "Loop C 79、81号", hookup: "水电", fee: 51, quality: "good", qualityNote: "C环·水电位" },
         ],
       },
-      { campId: 42, sites: [{ site: "5、47号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" }] },
+      {
+        campId: 42,
+        sites: [
+          { site: "5、47号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
+        ],
+      },
       { campId: 43, sites: [{ site: "1–6、8、10–12、29、44、46–48号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "标准位" }] },
       {
         campId: 3,
@@ -393,8 +412,14 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
     arrival: "2027-07-17",
     label: "7月17日周六",
     parks: [
-      { campId: 26, sites: [{ site: "50号", hookup: "全接驳", fee: 56 }] },
-      { campId: 27, sites: [{ site: "39、45号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" }] },
+      {
+        campId: 27,
+        sites: [
+          { site: "7号", hookup: "全接驳", fee: 56 },
+          { site: "9号", hookup: "全接驳", fee: 51 },
+          { site: "39、45号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
+        ],
+      },
       { campId: 1, sites: [{ site: "Quarry Pond 302–304、306、307、309–312、315、320、321、323、329、330、337号", hookup: "水电", fee: 46 }, { site: "Lower Loop A 83、84号", hookup: "无接驳", fee: 37 }] },
       {
         campId: 5,
@@ -410,17 +435,15 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 28,
         sites: [
-          { site: "Upper 31、39号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Upper 43号", hookup: "无接驳 pull-through", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Lower 87号", hookup: "全接驳 pull-through", fee: 56, quality: "good", qualityNote: "下环·全接驳临海区" },
-          { site: "Lower 84号", hookup: "全接驳", fee: 56 },
+          { site: "Upper 43号", hookup: "无接驳", pad: "pull-through", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
+          { site: "Lower 87号", hookup: "全接驳", pad: "pull-through", fee: 56, quality: "good", qualityNote: "下环·全接驳临海区" },
         ],
       },
       {
         campId: 30,
         sites: [
           { site: "Northend 106、107号", hookup: "无接驳", pad: "双营位，需同订（106号$43、107号$37）", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Mountain Lake 127、136号", hookup: "无接驳", fee: 43 },
+          { site: "Mountain Lake 136号", hookup: "无接驳", pad: "窄入口，垫位机动性差", fee: 43 },
         ],
       },
       {
@@ -435,7 +458,6 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 9,
         sites: [
           { site: "Loop A 15号", hookup: "水电", fee: 51, quality: "good", qualityNote: "临海水电位" },
-          { site: "Loop B 46–48号", hookup: "水电", fee: 51 },
         ],
       },
       { campId: 16, sites: [{ site: "Loop C 161号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 43 }] },
@@ -449,12 +471,20 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 40,
         sites: [
-          { site: "Loop A 2、3、4、8、10、21、26号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 43 },
-          { site: "Loop C 70、71号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "C环·水电位" },
+          { site: "Loop A 3、8、21、26号", hookup: "无接驳", fee: 37 },
+          { site: "Loop A 2、4、10号", hookup: "无接驳", fee: 43 },
+          { site: "Loop C 70号", hookup: "水电", fee: 46, quality: "good", qualityNote: "C环·水电位" },
+          { site: "Loop C 71号", hookup: "水电", fee: 51, quality: "good", qualityNote: "C环·水电位" },
         ],
       },
       { campId: 41, sites: [{ site: "16号", hookup: "无接驳", fee: 43 }] },
-      { campId: 42, sites: [{ site: "5、20、21、23、31、50号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 37, quality: "good", qualityNote: "主环" }] },
+      {
+        campId: 42,
+        sites: [
+          { site: "20、23、50号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
+          { site: "21号", hookup: "水电", fee: 51 },
+        ],
+      },
       {
         campId: 43,
         sites: [
@@ -503,10 +533,18 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 26,
         sites: [
           { site: "6、33、49号", hookup: "全接驳", fee: 56 },
+          { site: "Left Beach 102号", hookup: "水电", fee: 51 },
           { site: "Left Beach 106号", hookup: "无接驳", fee: 43 },
         ],
       },
-      { campId: 27, sites: [{ site: "39–46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" }] },
+      {
+        campId: 27,
+        sites: [
+          { site: "49号", hookup: "全接驳", fee: 56 },
+          { site: "50、53号", hookup: "全接驳", fee: 51 },
+          { site: "39–46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
+        ],
+      },
       {
         campId: 1,
         sites: [
@@ -523,12 +561,10 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "南营地 4、6号", hookup: "无接驳", fee: 37, qualityNote: "南营地·无接驳标准位" },
         ],
       },
-      { campId: 28, sites: [{ site: "Upper 1、13、15–18、23、25–28、39、46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" }, { site: "Upper 2号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" }, { site: "Lower 95号", hookup: "全接驳", fee: 56 }] },
       {
-        campId: 30,
+        campId: 28,
         sites: [
-          { site: "Northend 102号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Midway 25、33、64号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Lower 95号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "下环·全接驳临海区" },
         ],
       },
       {
@@ -541,9 +577,9 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 9,
         sites: [
-          { site: "Loop A 14、15号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "临海水电位" },
-          { site: "Loop B 38、43号", hookup: "水电", pad: "房费以系统实时价为准", fee: 46 },
-          { site: "Loop B 44–50、60号", hookup: "水电", fee: 51 },
+          { site: "Loop A 15号", hookup: "水电", fee: 51, quality: "good", qualityNote: "临海水电位" },
+          { site: "Loop B 38、43号", hookup: "水电", fee: 46 },
+          { site: "Loop B 60号", hookup: "水电", fee: 51 },
           { site: "Loop B 58号", hookup: "无接驳", fee: 37 },
         ],
       },
@@ -555,8 +591,19 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "Beach Campground 27、31、32、33、35、37、45、49号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "Beach Campground·全接驳多数有海景" },
         ],
       },
-      { campId: 40, sites: [{ site: "Loop A 18号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 43 }, { site: "Loop B 35号", hookup: "全接驳", fee: 56 }] },
-      { campId: 42, sites: [{ site: "5、21号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" }] },
+      {
+        campId: 40,
+        sites: [
+          { site: "Loop A 18号", hookup: "无接驳", fee: 43 },
+          { site: "Loop B 35号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "B环·全接驳" },
+        ],
+      },
+      {
+        campId: 42,
+        sites: [
+          { site: "5号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
+        ],
+      },
       {
         campId: 43,
         sites: [
@@ -612,9 +659,8 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 27,
         sites: [
-          { site: "2、11号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "近河边·接驳须逐号核对" },
-          { site: "4、10、12、14、27、29号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "近河边·接驳须逐号核对" },
-          { site: "33、50、53、57、59号", hookup: "全接驳", fee: 51 },
+          { site: "2、11、33号", hookup: "全接驳", fee: 56 },
+          { site: "4、10、12、14、27、29、50、53、57、59号", hookup: "全接驳", pad: "57号垫位机动性差", fee: 51 },
           { site: "39–44号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
         ],
       },
@@ -638,29 +684,22 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 28,
         sites: [
-          { site: "Upper 6、11–13、15–18、20、21、23、26–28、39、41、46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Upper 2号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
           { site: "Upper 34号", hookup: "无接驳", pad: "场地 42×33英尺；仅列帐篷/Van-Camper，订前请与公园确认", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
         ],
       },
       {
         campId: 30,
         sites: [
-          { site: "Northend 90号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Midway 46、52、61号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Midway 47号", hookup: "无接驳", pad: "45×10英尺；仅列帐篷/Van-Camper，订前请与公园确认", fee: 31 },
         ],
       },
       { campId: 44, sites: [{ site: "Sage Loop 312号", hookup: "无接驳", pad: "30×20英尺", fee: 43 }] },
-      { campId: 9, sites: [{ site: "Loop A 14号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "临海水电位" }] },
       {
         campId: 40,
         sites: [
-          { site: "Loop A 1、7号", hookup: "无接驳", fee: 37 },
-          { site: "Loop A 14、26号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 43 },
-          { site: "Loop B 37、46号", hookup: "全接驳", pad: "房费以系统实时价为准", fee: 56, quality: "good", qualityNote: "B环·全接驳" },
-          { site: "Loop B 42号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "B环·全接驳" },
-          { site: "Loop C 75号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "C环·水电位" },
+          { site: "Loop A 1、7、14、26号", hookup: "无接驳", fee: 37 },
+          { site: "Loop B 37、42、46号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "B环·全接驳" },
+          { site: "Loop C 75号", hookup: "水电", fee: 51, quality: "good", qualityNote: "C环·水电位" },
         ],
       },
       {
@@ -673,7 +712,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 42,
         sites: [
-          { site: "5、19、20、23、25、27、31、32、35、37、41、50号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 37, quality: "good", qualityNote: "主环" },
+          { site: "5、19、32、35、37、41、50号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
           { site: "8号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "主环" },
         ],
       },
@@ -718,14 +757,17 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
     arrival: "2027-08-14",
     label: "8月14日周六",
     parks: [
-      { campId: 26, sites: [{ site: "12–15号", hookup: "全接驳", fee: 56 }] },
+      {
+        campId: 26,
+        sites: [
+          { site: "12、14号", hookup: "全接驳", fee: 56 },
+        ],
+      },
       {
         campId: 27,
         sites: [
-          { site: "2号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "近河边·接驳须逐号核对" },
-          { site: "4、10、12号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "近河边·接驳须逐号核对" },
-          { site: "5、8、33号", hookup: "全接驳", fee: 56 },
-          { site: "6、9、16、21、57、59号", hookup: "全接驳", fee: 51 },
+          { site: "2、5、8、33号", hookup: "全接驳", fee: 56 },
+          { site: "4、6、9、10、12、16、21、57、59号", hookup: "全接驳", pad: "57号垫位机动性差", fee: 51 },
           { site: "39–46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
         ],
       },
@@ -751,16 +793,14 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 28,
         sites: [
-          { site: "Upper 1、13、16–28、30、31、33–35、38、39、41号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Upper 2、29、40、42、44号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
+          { site: "Upper 19、22、24、30、33、34、35号", hookup: "无接驳", pad: "34号场地 42×33英尺；仅列帐篷/Van-Camper，订前请与公园确认", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
+          { site: "Upper 29、40、42、44号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
         ],
       },
       {
         campId: 30,
         sites: [
-          { site: "Midway 43号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Midway 54B号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
-          { site: "Northend 71号", hookup: "无接驳", fee: 43 },
         ],
       },
       {
@@ -774,23 +814,25 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 9,
         sites: [
-          { site: "Loop A 4、6、9、10、13、15号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "临海水电位" },
-          { site: "Loop B 44–50号", hookup: "水电", fee: 51 },
+          { site: "Loop A 4、6号", hookup: "无接驳", fee: 43 },
+          { site: "Loop A 9、10、13号", hookup: "水电", fee: 51, quality: "good", qualityNote: "临海水电位" },
         ],
       },
       {
         campId: 40,
         sites: [
-          { site: "Loop A 20、21、24号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 43 },
-          { site: "Loop B 29、30号", hookup: "全接驳", pad: "房费以系统实时价为准", fee: 56, quality: "good", qualityNote: "B环·全接驳" },
-          { site: "Loop C 62、64、67、68、70、72、74、77、80、82、84、85、92–94号", hookup: "水电", pad: "房费以系统实时价为准", fee: 51, quality: "good", qualityNote: "C环·水电位" },
+          { site: "Loop A 20、21号", hookup: "无接驳", fee: 37 },
+          { site: "Loop A 24号", hookup: "无接驳", fee: 43 },
+          { site: "Loop B 29、30号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "B环·全接驳" },
+          { site: "Loop C 62、77、84、92号", hookup: "水电", fee: 51, quality: "good", qualityNote: "C环·水电位" },
+          { site: "Loop C 64、68、70、80、85、93、94号", hookup: "水电", fee: 46, quality: "good", qualityNote: "C环·水电位" },
         ],
       },
       { campId: 41, sites: [{ site: "2号", hookup: "水电", pad: "房费以系统实时价为准", fee: 46, quality: "good", qualityNote: "主营地" }] },
       {
         campId: 42,
         sites: [
-          { site: "5、19、20、23、35、37、47、48、50号", hookup: "无接驳", pad: "房费以系统实时价为准", fee: 37, quality: "good", qualityNote: "主环" },
+          { site: "5、19、20、23、35、37、47、48、50号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
           { site: "8、15、17号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "主环" },
         ],
       },
@@ -838,17 +880,16 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 26,
         sites: [
-          { site: "1、2、6、29、30、41、45、47号", hookup: "全接驳", fee: 56 },
-          { site: "Left Beach 96、102号", hookup: "水电", fee: 51 },
+          { site: "1、6、29、41号", hookup: "全接驳", fee: 56 },
           { site: "Left Beach 106号", hookup: "无接驳", fee: 43 },
         ],
       },
       {
         campId: 27,
         sites: [
-          { site: "2、3、25、33、35、37、51、52、58号", hookup: "全接驳", fee: 56 },
-          { site: "4、6、9、10、18、21、22、24、27、29、36、38、50、53、57、59号", hookup: "全接驳", fee: 51 },
-          { site: "39–46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
+          { site: "2、25、33、35、51、52、58号", hookup: "全接驳", pad: "25号排水差·pull-through", fee: 56 },
+          { site: "4、6、9、10、18、21、22、24、27、29、36、50、53、57、59号", hookup: "全接驳", pad: "57号垫位机动性差", fee: 51 },
+          { site: "39、41–45号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
         ],
       },
       {
@@ -882,17 +923,15 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 28,
         sites: [
-          { site: "Upper 1、6、9、13、15–21、23、26、28、31、34、35、38、39、41、45–47号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Upper 2、29、42–44号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Lower 74号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "下环·临海区" },
+          { site: "Upper 19、34、35号", hookup: "无接驳", pad: "34号场地 42×33英尺；仅列帐篷/Van-Camper，订前请与公园确认", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
+          { site: "Upper 29、42、43、44号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
         ],
       },
       {
         campId: 30,
         sites: [
-          { site: "Northend 86、105、108、112–114、116号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
           { site: "Northend 94号", hookup: "无接驳", pad: "仅列帐篷/Van-Camper，订前请与公园确认", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Midway 39、48、55、62、64、49A号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Midway 64号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Midway 54B号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
         ],
       },
@@ -908,9 +947,8 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 9,
         sites: [
           { site: "Loop A 15、16号", hookup: "水电", fee: 51, quality: "good", qualityNote: "临海水电位" },
-          { site: "Loop B 28、44–50、60、63号", hookup: "水电", fee: 51 },
-          { site: "Loop B 35、36、40–43、62号", hookup: "水电", fee: 46 },
-          { site: "Loop B 58号", hookup: "无接驳", fee: 37 },
+          { site: "Loop B 28、63号", hookup: "水电", fee: 51 },
+          { site: "Loop B 35、36、43、62号", hookup: "水电", fee: 46 },
         ],
       },
       { campId: 16, sites: [{ site: "Loop C 154号", hookup: "无接驳", fee: 43 }] },
@@ -928,7 +966,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 42,
         sites: [
           { site: "5、19、20、32、34、35、37、41、47、48号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
-          { site: "6、8、15–17、33、36、38–40、43号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "主环" },
+          { site: "6、8、15、16、17、33、36、38、39、43号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "主环" },
         ],
       },
       {
@@ -1227,8 +1265,8 @@ export const WATCHING_PARKS: WatchingPark[] = [
   {
     campId: 9,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：与站上大体一致；7/3 仅 Loop B、8/7 仅 Loop A，其余周末 A、B 环均有位；7/24、8/21 各减 Loop B 59 号；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：15 位可订（A 区 6、B 区 9），B 区 64 号已测到复核页；本次所列“水电”位浏览器标为仅供电（Electric），站内措辞待统核",
-    soldOutWeekends: [],
+    checkNote: "2026-11-24 复查：与站上大体一致；7/3 仅 Loop B、8/7 仅 Loop A，其余周末 A、B 环均有位；7/24、8/21 各减 Loop B 59 号；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：15 位可订（A 区 6、B 区 9），B 区 64 号已测到复核页；本次所列“水电”位浏览器标为仅供电（Electric），站内措辞待统核；2026-11-30 7 园复核：7/3、8/7 订满；B 环 44–50 号为步行帐篷位/圆顶小屋、不可订 RV（已从各周末条目删除）；本次所列“水电”位浏览器标为仅供电（Electric），站内措辞待统核；逐号清单已按本次现查全量更新",
+    soldOutWeekends: ["2027-07-03", "2027-08-07"],
   },
   {
     campId: 16,
@@ -1239,19 +1277,19 @@ export const WATCHING_PARKS: WatchingPark[] = [
   {
     campId: 40,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：6/26、7/10、7/17、7/24、8/7、8/14、8/21 有位；6/19、7/3 订满；Loop A 2、3、4、26 号（7/17）与 Loop B 35 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Loop A 2、3、4、26、Loop B 35 号；2026-11-26 复查：活查可计位 7/10=9、7/17=9（站上 7、9；7/10 少 2 位、逐号待核；早先 10 位 Site B 清单已证实无法复现、不得采用）；逐号清单待明日浏览器轮重抓；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核",
+    checkNote: "2026-11-24 复查：6/26、7/10、7/17、7/24、8/7、8/14、8/21 有位；6/19、7/3 订满；Loop A 2、3、4、26 号（7/17）与 Loop B 35 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Loop A 2、3、4、26、Loop B 35 号；2026-11-26 复查：活查可计位 7/10=9、7/17=9（站上 7、9；7/10 少 2 位、逐号待核；早先 10 位 Site B 清单已证实无法复现、不得采用）；逐号清单待明日浏览器轮重抓；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/19、7/3 订满（View more 核实）；B 36 号 ADA-only（7/10、8/14、8/21 核实）；7/10 的 A 环由 $43 改为 $37、8/7 的 B 环由 $56 改为 $51（以本次现查价为准）；逐号清单已按本次现查全量更新",
     soldOutWeekends: ["2027-06-19", "2027-07-03", "2027-08-28"],
   },
   {
     campId: 41,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：与站上大体一致；仅 8/7、8/14 有位；其余 7 个周末 Non-Reservable（按订满处理）；8/7 减 30 号；2026-11-26 复查：8/7 首次有位、活查 2 位（站上仅 6 号 1 位，新增 1 位号数待核）；8/14 活查 1 位（站上 2 号，号数待核）；其余 7 个周末 Non-Reservable（按订满处理）；2026-11-27 复查：6/19、6/26、7/3、7/10、7/24、8/21 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17 现查有位 16 号（$43 无接驳），已从订满名单移除并加条目；8/7 新增 30 号（$51 水电）已加；8/14 2 号在位；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核",
+    checkNote: "2026-11-24 复查：与站上大体一致；仅 8/7、8/14 有位；其余 7 个周末 Non-Reservable（按订满处理）；8/7 减 30 号；2026-11-26 复查：8/7 首次有位、活查 2 位（站上仅 6 号 1 位，新增 1 位号数待核）；8/14 活查 1 位（站上 2 号，号数待核）；其余 7 个周末 Non-Reservable（按订满处理）；2026-11-27 复查：6/19、6/26、7/3、7/10、7/24、8/21 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17 现查有位 16 号（$43 无接驳），已从订满名单移除并加条目；8/7 新增 30 号（$51 水电）已加；8/14 2 号在位；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 View more 复核：6/19、6/26、7/3、7/10、7/24、8/21 六个日期真订满（全园仅 Campground 一区、Non-Reservable），无隐藏位",
     soldOutWeekends: ["2027-06-19", "2027-06-26", "2027-07-03", "2027-07-10", "2027-07-24", "2027-08-21", "2027-08-28"],
   },
   {
     campId: 42,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：与站上大体一致；9 个周末均有位；6/26 减 47 号、7/24 减 22 号；2026-11-26 复查：活查可计位 7/17=5、7/24=3（站上 6、2；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核",
+    checkNote: "2026-11-24 复查：与站上大体一致；9 个周末均有位；6/26 减 47 号、7/24 减 22 号；2026-11-26 复查：活查可计位 7/17=5、7/24=3（站上 6、2；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：9 个周末均有位（1–20 位）；7 号 ADA-only（6/26、7/03、7/17、7/24、8/07、8/14、8/21 均核实）；6/19 的 20、27 号不适合带滑出仓的房车/拖车（本车无滑出仓，可订）；逐号清单已按本次现查全量更新",
     soldOutWeekends: ["2027-08-28"],
   },
   {
@@ -1273,49 +1311,49 @@ export const WATCHING_PARKS: WatchingPark[] = [
   {
     campId: 26,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-24 复查：与站上大体一致；7/3 订满；其余周末有位（1–60 环 7/3 外均有位；Left Beach 6/26、7/10、7/24、8/7、8/21 有位，6/19 仅 Main 环有位；Right Beach 9 周均无位）；8/21 Main 30 号为新退订位、Left Beach 96 号新增；2026-11-24 新增位未逐号核对接驳/ADA：Main 30、Left Beach 96 号；2026-11-26 复查：活查可计位 8/14=2、8/21=6（站上 4、11；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核",
-    soldOutWeekends: ["2027-07-03", "2027-08-28"],
+    checkNote: "2026-11-24 复查：与站上大体一致；7/3 订满；其余周末有位（1–60 环 7/3 外均有位；Left Beach 6/26、7/10、7/24、8/7、8/21 有位，6/19 仅 Main 环有位；Right Beach 9 周均无位）；8/21 Main 30 号为新退订位、Left Beach 96 号新增；2026-11-24 新增位未逐号核对接驳/ADA：Main 30、Left Beach 96 号；2026-11-26 复查：活查可计位 8/14=2、8/21=6（站上 4、11；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/19、7/3、7/17 订满（View more 核实）；8/7 与 11-26 一致（24、88 号）；逐号清单已按本次现查全量更新",
+    soldOutWeekends: ["2027-06-19", "2027-07-03", "2027-07-17", "2027-08-28"],
   },
   {
     campId: 25,
     reason: "多数周末无普通位，盯退订",
-    checkNote: "2026-11-26 复查：关闭升级已获官方一手证实（parks.wa.gov Alerts 页，2026-10-25 发布、至 2028-02-29）：海滩营地 18–50 号 2027-03-01 至 2028-02-28 关闭升级，1–16 号 2027-08-01 至 2028-02-28 关闭升级——纠正此前“18–50 号 2027-03-01 关闭不实、6–7 月仍可订”的说法。注意：goingtocamp 订位系统 2026-11-26 活查仍显示可订（6/19=11、6/26=20、7/10=13、7/17=16、7/24=9 个可计位，含 Upper Forest），与官方关闭公告冲突，待核实以哪边为准，订前以官方公告为准；7/3 仍订满（2026-11-24 计数）；8/7、8/14、8/21 无位；逐号清单待明日浏览器轮重抓；2026-11-27 复查：活查可计位 6/19=7、6/26=20、7/10=12、7/17=13、7/24=9（11-26：11、20、13、16、9）；7/3、8/7、8/14 复核确为空；8/21 的 'No Available Sites' 未点 View more 复核（浏览器中断前未完成），暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核；与海滩营地关闭口径一致（18–50 号 2027-03-01 至 2028-02-28、1–16 号 2027-08-01 至 2028-02-28 关闭），Upper Forest 当晚亦无 RV 位",
+    checkNote: "2026-11-26 复查：关闭升级已获官方一手证实（parks.wa.gov Alerts 页，2026-10-25 发布、至 2028-02-29）：海滩营地 18–50 号 2027-03-01 至 2028-02-28 关闭升级，1–16 号 2027-08-01 至 2028-02-28 关闭升级——纠正此前“18–50 号 2027-03-01 关闭不实、6–7 月仍可订”的说法。注意：goingtocamp 订位系统 2026-11-26 活查仍显示可订（6/19=11、6/26=20、7/10=13、7/17=16、7/24=9 个可计位，含 Upper Forest），与官方关闭公告冲突，待核实以哪边为准，订前以官方公告为准；7/3 仍订满（2026-11-24 计数）；8/7、8/14、8/21 无位；逐号清单待明日浏览器轮重抓；2026-11-27 复查：活查可计位 6/19=7、6/26=20、7/10=12、7/17=13、7/24=9（11-26：11、20、13、16、9）；7/3、8/7、8/14 复核确为空；8/21 的 'No Available Sites' 未点 View more 复核（浏览器中断前未完成），暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核；与海滩营地关闭口径一致（18–50 号 2027-03-01 至 2028-02-28、1–16 号 2027-08-01 至 2028-02-28 关闭），Upper Forest 当晚亦无 RV 位；2026-11-30 View more 复核：8/21 真订满（Beach 园级“No Availability For Selected Booking Category”、位级 1、2 号 Unavailable；Upper Forest 园级 Unavailable、位级 51、52 号无位）；系统显示与海滩关闭公告一致，8/21 当晚 Beach 无位可订",
     soldOutWeekends: ["2027-07-03", "2027-08-07", "2027-08-14", "2027-08-21", "2027-08-28"],
   },
   {
     campId: 8,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-26 复查：7/24 Trailer 30 号已不在可订位（活查 0 位，条目已删、7/24 改订满）；8/7 West 117 号已不在可订位（活查 0 位，条目已删、8/7 改订满）；8/14 活查 7 位，Trailer 21 号 ADA-only 已删、现为 West 72–75、108–110 号；8/21 活查 2 位，West 86 号帐篷位已删、其余 5 位（102、105、115、121、122、123 号）中仅 2 位可订、逐号待核；6/19、7/3、7/17 仍订满（2026-11-25 口径，待下轮复核）；Beach Loop 9 周全满；2026-11-27 复查：6/19、7/3、7/24 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17、8/7 逐环可见仅 ADA-only/帐篷位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：仅 Trailer Loop 7 位（18、19、20、27、32、34、35，$51 水电）可订、18 号已测到复核页；West Loop 未出现（季节至 9/14）",
+    checkNote: "2026-11-26 复查：7/24 Trailer 30 号已不在可订位（活查 0 位，条目已删、7/24 改订满）；8/7 West 117 号已不在可订位（活查 0 位，条目已删、8/7 改订满）；8/14 活查 7 位，Trailer 21 号 ADA-only 已删、现为 West 72–75、108–110 号；8/21 活查 2 位，West 86 号帐篷位已删、其余 5 位（102、105、115、121、122、123 号）中仅 2 位可订、逐号待核；6/19、7/3、7/17 仍订满（2026-11-25 口径，待下轮复核）；Beach Loop 9 周全满；2026-11-27 复查：6/19、7/3、7/24 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17、8/7 逐环可见仅 ADA-only/帐篷位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：仅 Trailer Loop 7 位（18、19、20、27、32、34、35，$51 水电）可订、18 号已测到复核页；West Loop 未出现（季节至 9/14）；2026-11-30 View more 复核：6/19、7/3、7/24 真订满（Trailer/Beach/West 三环均 Unavailable，Marina 无位），无隐藏位",
     soldOutWeekends: ["2027-06-19", "2027-07-03", "2027-07-17", "2027-07-24", "2027-08-07"],
   },
   {
     campId: 44,
     reason: "多数周末仅剩 ADA 位，盯退订",
-    checkNote: "2026-11-25 复查：7/24 新有位（Bay Loop 151 号，全接驳 $56、70 英尺垫，非 ADA）；8/21 Bay 153 号、Cove 66、78 号本轮未复核 ADA/接驳，不动；Dune 6/19、7/3 确认订满（仅 ADA 323 号有位，不计）；2026-11-24 新增位未逐号核对接驳/ADA：Bay 153、Cove 66、78 号；2026-11-26 复查：7/10 活查 0 位（Dune 110 号已不在可订位，条目已删、7/10 改订满）；8/21 活查 7 位，Bay 153 号 ADA-only 已删、本站无 Cove 环（66、78 号已删），现余 Dune 318、319、326 与 Sage 305–310 号 9 位、与活查 7 位差 2 位、逐号待核；7/17 活查 2 位（站上 4 位）、7/24 活查 1 位（站上 1 位）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：6/19 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/3、7/10 逐环可见仅 ADA-only 位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核",
-    soldOutWeekends: ["2027-06-19", "2027-07-03", "2027-07-10", "2027-08-28"],
+    checkNote: "2026-11-25 复查：7/24 新有位（Bay Loop 151 号，全接驳 $56、70 英尺垫，非 ADA）；8/21 Bay 153 号、Cove 66、78 号本轮未复核 ADA/接驳，不动；Dune 6/19、7/3 确认订满（仅 ADA 323 号有位，不计）；2026-11-24 新增位未逐号核对接驳/ADA：Bay 153、Cove 66、78 号；2026-11-26 复查：7/10 活查 0 位（Dune 110 号已不在可订位，条目已删、7/10 改订满）；8/21 活查 7 位，Bay 153 号 ADA-only 已删、本站无 Cove 环（66、78 号已删），现余 Dune 318、319、326 与 Sage 305–310 号 9 位、与活查 7 位差 2 位、逐号待核；7/17 活查 2 位（站上 4 位）、7/24 活查 1 位（站上 1 位）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：6/19 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/3、7/10 逐环可见仅 ADA-only 位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 View more 复核：6/19 非订满——Dune Loop 325 号（$43 无接驳）可订，已加条目并从订满名单移除；7/3、7/10 实际订满（仅剩 ADA 位：7/3 的 Dune 323、7/10 的 Sage 303、Dune 323、Dune 110 全接驳）",
+    soldOutWeekends: ["2027-07-03", "2027-07-10", "2027-08-28"],
   },
   {
     campId: 27,
     reason: "该周末无普通位，盯退订",
-    checkNote: "2026-11-24 复查：7/3 订满；其余 8 个周末环级显示有位；8/21 减 23 号；站上号数未逐号核实（现查为 1 Tent 口径，剩余位可能仅 ADA/帐篷位）；未解决：6/26 环级号数未核实；2026-11-26 复查：活查可计位 8/21=29（站上 33；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核",
+    checkNote: "2026-11-24 复查：7/3 订满；其余 8 个周末环级显示有位；8/21 减 23 号；站上号数未逐号核实（现查为 1 Tent 口径，剩余位可能仅 ADA/帐篷位）；未解决：6/26 环级号数未核实；2026-11-26 复查：活查可计位 8/21=29（站上 33；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/26、7/3 订满；8/7、8/14、8/21 位数大增（19/21/28 位，多为取消后放出）；57 号垫位机动性差、8/21 的 25 号排水差·pull-through；逐号清单已按本次现查全量更新",
     soldOutWeekends: ["2027-06-26", "2027-07-03", "2027-08-28"],
   },
   {
     campId: 28,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：Upper 9 个周末均有位（Upper 2 号逐号核实非 ADA（$43）、8 个周末新增可订位，7/17 除外）；Lower 6/19、6/26、7/10、7/17、7/24、8/21 有位，7/3、8/7、8/14 订满；Lower 86 号（6/26）、84 号（7/17）、95 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Lower 86、84、95 号；2026-11-26 复查：活查可计位 6/19=9、7/3=8、7/10=14、7/17=4、7/24=11、8/7=15、8/14=25、8/21=24（站上 13、10、16、5、15、19、28、29；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核",
-    soldOutWeekends: ["2027-08-28"],
+    checkNote: "2026-11-24 复查：Upper 9 个周末均有位（Upper 2 号逐号核实非 ADA（$43）、8 个周末新增可订位，7/17 除外）；Lower 6/19、6/26、7/10、7/17、7/24、8/21 有位，7/3、8/7、8/14 订满；Lower 86 号（6/26）、84 号（7/17）、95 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Lower 86、84、95 号；2026-11-26 复查：活查可计位 6/19=9、7/3=8、7/10=14、7/17=4、7/24=11、8/7=15、8/14=25、8/21=24（站上 13、10、16、5、15、19、28、29；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核（浏览器任务 B）：6/19 仅剩 Lower 60、65（11-26 的 13 位多为已订或 Restrictions 位）；6/26、7/3 订满；7/24 新增 Lower 95；8/7、8/14、8/21 仅剩 Upper 无接驳位；逐号清单已按本次现查全量更新",
+    soldOutWeekends: ["2027-06-26", "2027-07-03", "2027-08-28"],
   },
   {
     campId: 30,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-24 复查：9 个周末均有位；7/10 新有 Midway 30 号（退订位）；Northend 102 号（7/24）、71 号（8/14）新增，Midway 52 号（8/7）新增；2026-11-24 新增位未逐号核对接驳/ADA：Northend 102、Northend 71、Midway 52 号；2026-11-26 复查：活查可计位 6/19=16、7/3=1、7/10=1、7/17=2、7/24=3、8/7=3、8/14=2、8/21=14（站上 17、2、1、4、4、5、3、15；逐号清单待明日浏览器轮重抓）；Moran 另有第三环 Southend（1–17 号），仅 12 号曾有位、ADA-only $43 无接驳、不计；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核",
-    soldOutWeekends: ["2027-08-28"],
+    checkNote: "2026-11-24 复查：9 个周末均有位；7/10 新有 Midway 30 号（退订位）；Northend 102 号（7/24）、71 号（8/14）新增，Midway 52 号（8/7）新增；2026-11-24 新增位未逐号核对接驳/ADA：Northend 102、Northend 71、Midway 52 号；2026-11-26 复查：活查可计位 6/19=16、7/3=1、7/10=1、7/17=2、7/24=3、8/7=3、8/14=2、8/21=14（站上 17、2、1、4、4、5、3、15；逐号清单待明日浏览器轮重抓）；Moran 另有第三环 Southend（1–17 号），仅 12 号曾有位、ADA-only $43 无接驳、不计；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：7/3、7/10、7/24 订满；7/17 仅剩 Northend 106/107 双营位（须同订、合计 $80）与 Mountain Lake 136（窄入口、垫位机动性差）；8/21 Northend 94 陡坡入口小心；逐号清单已按本次现查全量更新",
+    soldOutWeekends: ["2027-07-03", "2027-07-10", "2027-07-24", "2027-08-28"],
   },
   {
     campId: 1,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-24 复查：除 7/3 外 8 个周末均有位；7/3 订满；Forest 59、61、63 号（7/24）已核实真新增（水电 $51），Forest 31、32 号为 ADA 位不计；Quarry 338 号（7/10、7/24、8/7、8/14、8/21）与 361 号（7/24）现查日历格未出现、疑为 ADA 位，保留待核；2026-11-24 新增位未逐号核对接驳/ADA：Lower Loop A 83、84、143 号；2026-11-26 复查：活查可计位 6/19=16、7/17=16、7/24=18、8/7=39、8/21=53（站上 16、18、17、43、48）；6/19 Quarry Pond 306、308 号逐号核实水电 $46，其余 14 位费率 $46 为沿用值、未逐号核实；逐号清单待明日浏览器轮重抓（本轮浏览器会话压缩丢失清单）；2026-11-27 复查：6/19 活查仅余 Quarry Pond 306 号 1 位（11-26 为 16 位），骤降无环路解释、条目暂不动，已请浏览器重查 6/19（park 级加载、点 View more、核 Quarry Pond/Forest/Lower A/B 各环）；7/3 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：35 位可订（Forest 水电 14、Lower A 227、Lower B 6、Quarry 水电 14），10 号已测到复核页；双位 35/36、204/206 须同订",
+    checkNote: "2026-11-24 复查：除 7/3 外 8 个周末均有位；7/3 订满；Forest 59、61、63 号（7/24）已核实真新增（水电 $51），Forest 31、32 号为 ADA 位不计；Quarry 338 号（7/10、7/24、8/7、8/14、8/21）与 361 号（7/24）现查日历格未出现、疑为 ADA 位，保留待核；2026-11-24 新增位未逐号核对接驳/ADA：Lower Loop A 83、84、143 号；2026-11-26 复查：活查可计位 6/19=16、7/17=16、7/24=18、8/7=39、8/21=53（站上 16、18、17、43、48）；6/19 Quarry Pond 306、308 号逐号核实水电 $46，其余 14 位费率 $46 为沿用值、未逐号核实；逐号清单待明日浏览器轮重抓（本轮浏览器会话压缩丢失清单）；2026-11-27 复查：6/19 活查仅余 Quarry Pond 306 号 1 位（11-26 为 16 位），骤降无环路解释、条目暂不动，已请浏览器重查 6/19（park 级加载、点 View more、核 Quarry Pond/Forest/Lower A/B 各环）；7/3 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：35 位可订（Forest 水电 14、Lower A 227、Lower B 6、Quarry 水电 14），10 号已测到复核页；双位 35/36、204/206 须同订；2026-11-30 骗子桥 6/19 逐环重查：仅剩 Quarry Pond 306、308、310（$46 水电）、343（$37 无接驳），Forest/Lower A/Lower B 均 Non-Reservable；11-26 条目里的 309、311、315、320、323、328、329、334、337、340、342 号为 Restrictions 位、不允许 RV/Trailer，已删除；7/3 View more 核实真订满、无隐藏位",
     soldOutWeekends: ["2027-07-03"],
   },
   {
