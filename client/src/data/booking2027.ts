@@ -44,7 +44,8 @@ export type BookingWeekend = {
 // 2026-12-03 复查（浏览器任务 A：goingtocamp + Tacoma Power，16 园全量重抓）：韦纳奇湖 6/26、7/3 非订满（115、188 号有位），102/149 ADA-only 已剔、115/138/188 已加回，南营地 4 周末行已删；桤木湖 6/19、7/3、7/17 均非订满（57/32/26 位）；失望角 8/7、汽船岩 7/10、林肯岩 6/19 取消后放出；拉腊比重编号 T 位全量更新、7/10 真订满；切兰湖 6/26、7/10、8/14、8/21 与沃登堡 6/19、凯西堡 7/17 新订满；计划周末新水电位 0、无新 ⭐；米勒西尔瓦尼亚本轮未覆盖。
 // 2026-12-06 复查 (浏览器任务 A: goingtocamp + Tacoma Power，16 园 + 桤木湖 9/4 复核 + 6/19–8/28 复核 + 针对性复查；浏览器任务 B: Recreation.gov + KOA)：9/4 全枚举 500 位（A 报告口径、含 15 个 ADA-only 位；12-05 为 532 位），站上非 ADA 位 524→485 位；莫兰 7/17 Mountain Lake 136、汽船岩 7/24 Bay 151、切兰湖 7/31 Trailer 30 退订回补（前两园条目已加并移出 soldOutWeekends，7/31 替补周末无条目）；沃登堡 6/19、汇流 6/26、弗拉格勒堡 6/26、莫兰 7/24、汽船岩 7/3 逐号核对各仅剩 1 个 ADA-only 位、订满保留；6/26 九园环路筛查“订满”与 12-05 及站上条目矛盾、疑为本轮单日筛查误差，条目未删、下轮针对性复核；韦纳奇湖 102、149 号 ADA-only 已从 7/3、7/10、9/4 剔除，9/4 水电子集已核 10 位、行已按接驳分拆；汽船岩 9/4 另剔 ADA 位 303、110、323，汇流 9/4 剔 55 号；联邦/KOA 6/5 周六首查（Kachess 104/113、Trillium 36、Coho 40、Fairholme 17、Mora 44、Kalaloch 54、Colonial Creek South 26、Middle Fork 34）；KOA 新增 9/11=16、9/18=16、9/25=16；Mazama 7/24 总数 181→179；Hoh 团体位 7/17、7/24、9/4 本轮报 Reserved、与前三轮矛盾，本轮未改条目、下轮按到达日网格复核；Cougar Rock 仍未放（12-07 再查）、Sol Duc 12-24、Ohanapecosh 春末夏初；9/11 加购车探针证实搜索有位仅为放号前投影、须等 12-11 23:00 GMT+8；计划周末新水电位 0、无新星、无订位。
 // 2026-12-07 复查 (浏览器任务 A: goingtocamp + Tacoma Power，16 园 + 桤木湖 9/4 复核 + 6/19–8/28 复核；浏览器任务 B: Recreation.gov + KOA)：9/4 全枚举 443 位（A 报告口径；站上非 ADA 位 485–445 位，另 Elk Plain 318、321 号 ADA-accessible 保留）；太平洋海滩 8/7、8/14，米勒 7/10、8/7，弗拉格勒堡 7/17，林肯岩 7/24、8/7，格雷兰 8/7 退订回补（太平洋海滩 8/7 条目已加并移出 soldOutWeekends）；沃登堡 9/4、格雷兰 6/26 条目已删并记入 soldOutWeekends；6/26 计划目标 Deception Pass Quarry Pond 302 号仍未出现（待用户定）；韦纳奇湖水电子集 8/28 196 号、9/4 139 号已订，本轮计划周末新水电位 0、无新星、无订位；联邦/KOA 6/5 复查（Kachess 101、Trillium 34、Coho 39、Fairholme 13、Mora 40、Kalaloch 49、Colonial Creek South 23、Middle Fork 33）；Hoh 团体位 7/17、7/24、9/4 到达日网格确认 Reserved（7/17、7/24 条目已删并记入 soldOutWeekends）；Cougar Rock 今晚 23:00 GMT+8 放至 6/07、旺季 6/22–9/13；Kachess 6/7 今晚 23:00 GMT+8 放；Mazama 总数各减 1–2 位；9/11 窗口 12-11 开。
-export const BOOKING_CHECKED_AT = "2026-12-07";
+// 2026-12-08 复查 (浏览器任务 A: goingtocamp + Tacoma Power，16 园 + 桤木湖 9/4 复核 + 6/19–8/28 复核；浏览器任务 B: Recreation.gov + KOA)：9/4 全枚举 430 位（A 报告口径；站上非 ADA 位 445–432 位，另 Elk Plain 318、321 号 ADA-accessible 保留）；太平洋海滩 8/7 已订满（条目已删并记入 soldOutWeekends）；格雷兰 8/7、汇流 8/7、弗拉格勒堡 9/4、桤木湖 8/14 退订回补；桤木湖 Elk Plain 318、321 号确认为环内唯二 ADA 位；韦纳奇湖水电子集与站上一致，本轮计划周末新水电位 0、无新星、无订位；133、178 号电网冲突：12-08 过滤返回 35 位集排除，本轮未动星行、下轮专验；联邦/KOA 6/5 复查（Kachess 101、Trillium 34、Coho 39、Fairholme 13、Mora 40、Kalaloch 49、Colonial Creek South 23、Middle Fork 33）；Hoh 团体位 7/31 新订满，9/4 补记 soldOutWeekends（纠正 12-07 漏记）；Cougar Rock 今晚 23:00 GMT+8 放至 6/08、Peak 首日 6/22 仍未放；Kachess 6/8 今晚 23:00 GMT+8 放；Mazama 总数各增 0–2 位；贝弗利海滩新评价 1 条已加入详情；底特湖深放水 12-01 已开工，1,425 英尺目标约 12-08 晚至 12-09 到达；9/11 窗口 12-11 开。
+export const BOOKING_CHECKED_AT = "2026-12-08";
 export const BOOKING_RESERVATION_FEE = 8;
 
 export const BOOKING_WEEKENDS: BookingWeekend[] = [
@@ -123,7 +124,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 3,
         sites: [
-          { site: "3、14、15、36、38、40号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "东营地" },
+          { site: "3、14–15、36、38号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "东营地" },
           { site: "19、21、22、24、26号", hookup: "水电", fee: 51, quality: "good", qualityNote: "东营地" },
           { site: "42–44、75、78号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "西营地" },
           { site: "45、46、49–51、70、72号", hookup: "水电", fee: 51, quality: "good", qualityNote: "西营地" },
@@ -177,7 +178,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 25,
         sites: [
-          { site: "Beach Campground 21、25、28、31–33、35、43号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "Beach Campground·全接驳多数有海景" },
+          { site: "Beach Campground 21、31、35、43号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "Beach Campground·全接驳多数有海景" },
           { site: "Beach Campground 41号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "Beach Campground·全接驳多数有海景" },
         ],
       },
@@ -186,7 +187,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 30,
         sites: [
           { site: "Northend 89号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Northend·林间私密区" },
-          { site: "Midway 38、53号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Midway 53号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Midway 59、60、65号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Midway 54B号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
         ],
@@ -204,7 +205,6 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 16,
         sites: [
           { site: "Loop B 74–76号", hookup: "水电", fee: 51, quality: "good", qualityNote: "B区·部分接驳" },
-          { site: "Loop C 142号", hookup: "无接驳", fee: 43 },
         ],
       },
       {
@@ -232,7 +232,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 3,
         sites: [
           { site: "5、9、12、36号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "东营地" },
-          { site: "19、21、22、24、26、28、29号", hookup: "水电", fee: 51, quality: "good", qualityNote: "东营地" },
+          { site: "19、21–22、24、26、29号", hookup: "水电", fee: 51, quality: "good", qualityNote: "东营地" },
           { site: "42–44、78号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "西营地" },
           { site: "45、46、49、50、70、72号", hookup: "水电", fee: 51, quality: "good", qualityNote: "西营地" },
           { site: "301–307、311–325号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Elk Plain" },
@@ -279,7 +279,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 43,
         sites: [
-          { site: "18、20、22、24–25号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "标准位" },
+          { site: "20、22、24–25号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "标准位" },
           { site: "42、49号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "标准位" },
           { site: "53–61号", hookup: "全接驳", fee: 46 },
         ],
@@ -291,7 +291,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "401、404、410、412–413、417–418、420–424号", hookup: "水电", fee: 51 },
         ],
       },
-      { campId: 23, sites: [{ site: "RV 位 59 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 149 位；6/19–7/1 先到先得" },
+      { campId: 23, sites: [{ site: "RV 位 59 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 151 位；6/19–7/1 先到先得" },
       {
         campId: 12,
         sites: [
@@ -386,7 +386,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 3,
         sites: [
           { site: "5–7、12、33、35–37号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "东营地" },
-          { site: "21–25、27号", hookup: "水电", fee: 51, quality: "good", qualityNote: "东营地" },
+          { site: "21–22、24–25、27号", hookup: "水电", fee: 51, quality: "good", qualityNote: "东营地" },
           { site: "42–44、69、74、78号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "西营地" },
           { site: "45、46、51、70、72号", hookup: "水电", fee: 51, quality: "good", qualityNote: "西营地" },
           { site: "303、304、306、316、321–324号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Elk Plain" },
@@ -441,7 +441,6 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 1,
         sites: [
           { site: "Quarry Pond 302–304、321号", hookup: "水电", fee: 46 },
-          { site: "Lower Loop A 83号", hookup: "水电", pad: "双营位，需同订（与 84 号）", fee: 51 },
         ],
       },
       {
@@ -449,7 +448,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         sites: [
           { site: "106号", hookup: "水电 pull-through", fee: 46, quality: "star", qualityNote: "北营地水电位·部分接驳无排污", status: "booked", confirmation: "IWWA27-3600662B1" },
           { site: "109、139、184号", hookup: "水电", fee: 46, quality: "star", qualityNote: "北营地水电位·部分接驳无排污" },
-          { site: "115、117、121、127、134、136、138、140、175、181号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "南北营地均为4–5分推荐区" },
+          { site: "115、117、121、127、138、140、175、181号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "南北营地均为4–5分推荐区" },
           { site: "171、173号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "南北营地均为4–5分推荐区" },
           { site: "196号", hookup: "水电", fee: 51, quality: "star", qualityNote: "北营地水电位·部分接驳无排污" },
         ],
@@ -530,7 +529,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "401、404、408–413、417、418、420–424号", hookup: "水电", fee: 51 },
         ],
       },
-      { campId: 23, sites: [{ site: "RV 位 81 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 192 位；6/19–7/1 先到先得" },
+      { campId: 23, sites: [{ site: "RV 位 81 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 194 位；6/19–7/1 先到先得" },
       {
         campId: 12,
         sites: [
@@ -622,7 +621,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 40,
         sites: [
           { site: "Loop A 2、9、18号", hookup: "无接驳", fee: 43 },
-          { site: "Loop B 35、39号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "B环·全接驳" },
+          { site: "Loop B 35号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "B环·全接驳" },
           { site: "Loop B 32号", hookup: "全接驳", fee: 51, quality: "good", qualityNote: "B环·全接驳" },
           { site: "Loop A 3、5、13、19、21号", hookup: "无接驳", fee: 37, qualityNote: "13、19 号接驳/费率按环路样例、未逐号核对; 12-07 退订回补" },
         ],
@@ -659,7 +658,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "401、404、408–413、417、418、420–423号", hookup: "水电", fee: 51 },
         ],
       },
-      { campId: 23, sites: [{ site: "RV 位 73 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 178 位；6/19–7/1 先到先得" },
+      { campId: 23, sites: [{ site: "RV 位 73 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 179 位；6/19–7/1 先到先得" },
       {
         campId: 12,
         sites: [
@@ -696,6 +695,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 26,
         sites: [
           { site: "Left Beach 88、107–108号", hookup: "水电", fee: 51, qualityNote: "108 号接驳/费率按环路样例、未逐号核对" },
+          { site: "3、6–9号", hookup: "全接驳", fee: 56, qualityNote: "3 号接驳/费率按环路样例、未逐号核对; 12-08 退订回补" },
         ],
       },
       {
@@ -704,6 +704,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "2、11、33号", hookup: "全接驳", fee: 56 },
           { site: "4、10、12、14、27、29、50、53、57、59号", hookup: "全接驳", pad: "57号垫位机动性差", fee: 51 },
           { site: "39–44号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
+          { site: "3、56号", hookup: "全接驳", pad: "25号排水差·pull-through", fee: 56, qualityNote: "12-08 退订回补" },
         ],
       },
       {
@@ -721,13 +722,6 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "108、115、117、119、125、127、132、134、136、138、140、142、148、175、179、181、183、185、186、188、190、191、193、195、197号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "北营地五星区（含181号）" },
           { site: "116、189号", hookup: "水电", fee: 51, quality: "star", qualityNote: "北营地水电位·部分接驳无排污" },
           { site: "143、145、147、173号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "北营地五星区·经济型" },
-        ],
-      },
-      {
-        campId: 9,
-        sites: [
-          { site: "Loop B 38、43、62号", hookup: "供电", fee: 46, qualityNote: "12-07 退订回补" },
-          { site: "Loop B 58号", hookup: "无接驳", fee: 37, qualityNote: "12-07 退订回补" },
         ],
       },
       {
@@ -761,8 +755,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 42,
         sites: [
-          { site: "19、32、35、37、41号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
-          { site: "8号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "主环" },
+          { site: "19、32、35、37号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环" },
         ],
       },
       {
@@ -785,7 +778,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "70号", hookup: "水电", fee: 51, quality: "good", qualityNote: "西营地" },
         ],
       },
-      { campId: 23, sites: [{ site: "RV 位 85 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 199 位；6/19–7/1 先到先得" },
+      { campId: 23, sites: [{ site: "RV 位 85 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 200 位；6/19–7/1 先到先得" },
       {
         campId: 12,
         sites: [
@@ -807,7 +800,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         sites: [
           { site: "220、225号", hookup: "水电", fee: 46 },
           { site: "222号", hookup: "水电", fee: 41 },
-          { site: "230–231、233、242–243号", hookup: "水电", fee: 51 },
+          { site: "230–231、233、242号", hookup: "水电", fee: 51 },
         ],
       },
     ],
@@ -871,9 +864,6 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         sites: [
           { site: "Loop A 4、6号", hookup: "无接驳", fee: 43 },
           { site: "Loop A 9、10、13号", hookup: "供电", fee: 51, quality: "good", qualityNote: "临海供电位" },
-          { site: "Loop B 58号", hookup: "无接驳", fee: 37, qualityNote: "12-07 退订回补" },
-          { site: "Loop B 61号", hookup: "供电", fee: 51, qualityNote: "12-07 退订回补" },
-          { site: "Loop B 62号", hookup: "供电", fee: 46, qualityNote: "12-07 退订回补" },
         ],
       },
       {
@@ -914,9 +904,10 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         sites: [
           { site: "301–307、311–321、324、325号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Elk Plain" },
           { site: "401、404、408–413、417、418、420–425号", hookup: "水电", fee: 51 },
+          { site: "1号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "东营地; 12-08 退订回补" },
         ],
       },
-      { campId: 23, sites: [{ site: "RV 位 66 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 181 位；6/19–7/1 先到先得" },
+      { campId: 23, sites: [{ site: "RV 位 66 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 182 位；6/19–7/1 先到先得" },
       {
         campId: 12,
         sites: [
@@ -997,7 +988,6 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 9,
         sites: [
-          { site: "Loop A 16号", hookup: "供电", fee: 51, quality: "good", qualityNote: "临海供电位" },
           { site: "Loop B 28、63号", hookup: "供电", fee: 51 },
           { site: "Loop B 43、62号", hookup: "供电", fee: 46 },
         ],
@@ -1032,7 +1022,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 3,
         sites: [
-          { site: "5–8、10–15号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "东营地" },
+          { site: "5–6、8、10–15号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "东营地" },
           { site: "21、22号", hookup: "水电", fee: 51, quality: "good", qualityNote: "东营地" },
           { site: "43、44号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "西营地" },
           { site: "46、52、70、72号", hookup: "水电", fee: 51, quality: "good", qualityNote: "西营地" },
@@ -1040,7 +1030,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "401、404、408–410、412–413、417–418、420–423、425号", hookup: "水电", fee: 51 },
         ],
       },
-      { campId: 23, sites: [{ site: "RV 位 89 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 206 位；6/19–7/1 先到先得" },
+      { campId: 23, sites: [{ site: "RV 位 89 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 208 位；6/19–7/1 先到先得" },
       {
         campId: 12,
         sites: [
@@ -1071,9 +1061,8 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 1,
         sites: [
-          { site: "Forest Loop 1、10、12、27、29、33、37、42–44、68、71、76号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Forest Loop·5分环（水电部分接驳）" },
+          { site: "Forest Loop 1、12、29、33、37、42–44、68、71号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Forest Loop·5分环（水电部分接驳）" },
           { site: "Forest Loop 35、36号", hookup: "水电", pad: "双营位，需同订", fee: 51, quality: "good", qualityNote: "Forest Loop·5分环（水电部分接驳）" },
-          { site: "Forest Loop 11号", hookup: "水电", fee: 46, quality: "good", qualityNote: "Forest Loop·5分环（水电部分接驳）" },
           { site: "Quarry Pond 302、304–306、308、310、312–314、317–319、321–322、324–327、331、333、335–336、349、353–354、357–360号", hookup: "水电", pad: "326、327号双营位，需同订", fee: 46 },
           { site: "Quarry Pond 316号", hookup: "水电", fee: 51 },
           { site: "Quarry Pond 343号", hookup: "无接驳", fee: 37 },
@@ -1095,7 +1084,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "42–44、74、75、77、78号", hookup: "全接驳", fee: 56, quality: "good", qualityNote: "西营地" },
           { site: "45–47、49–52、70、72号", hookup: "水电", fee: 51, quality: "good", qualityNote: "西营地" },
           { site: "301–307、311–325号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Elk Plain" },
-          { site: "401、404、408–413、417、418、420–425号", hookup: "水电", fee: 51 },
+          { site: "401、404、408、410–413、417–418、420–425号", hookup: "水电", fee: 51 },
         ],
       },
       {
@@ -1111,7 +1100,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 8,
         sites: [
-          { site: "Trailer Loop 18–19、27、35号", hookup: "水电", fee: 51 },
+          { site: "Trailer Loop 18、27、35号", hookup: "水电", fee: 51 },
         ],
         more: "仅 Trailer Loop 有位，West Loop 8/28 未出现",
       },
@@ -1130,17 +1119,17 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
           { site: "18、20、22、24、25、34、35号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "标准位" },
           { site: "30–33号", hookup: "无接驳", pad: "32、33号双营位，需同订", fee: 43, quality: "good", qualityNote: "标准位" },
           { site: "42、49号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "标准位" },
-          { site: "52–61号", hookup: "全接驳", fee: 46 },
-          { site: "64、66、70、74、76、77号", hookup: "全接驳", fee: 51 },
+          { site: "53–61号", hookup: "全接驳", fee: 46 },
+          { site: "64、70、74、76–77号", hookup: "全接驳", fee: 51 },
           { site: "67号", hookup: "全接驳", fee: 56 },
         ],
       },
-      { campId: 23, sites: [{ site: "RV 位 88 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 202 位；6/19–7/1 先到先得" },
+      { campId: 23, sites: [{ site: "RV 位 88 个可订", hookup: "无接驳", fee: 40 }], more: "RV 位总数 94（另 121 个帐篷-only 位、17 位兼算帐篷+RV；全园 215 个可订位 + 先到先得 Hiker/Biker 位），可订季至 9/27；本周六总可订 204 位；6/19–7/1 先到先得" },
       { campId: 29, sites: [{ site: "团体营位 2/3号（16人/8帐）", hookup: "无接驳", pad: "平行入位·限20英尺", fee: 48 }] },
       {
         campId: 25,
         sites: [
-          { site: "Upper Forest 52–53、56、58号", hookup: "水电", fee: 41, qualityNote: "Upper Forest·水电位" },
+          { site: "Upper Forest 52–53、56号", hookup: "水电", fee: 41, qualityNote: "Upper Forest·水电位" },
           { site: "Upper Forest 66–68、76–77号", hookup: "水电", fee: 46, qualityNote: "Upper Forest·水电位" },
         ],
       },
@@ -1155,7 +1144,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 27,
         sites: [
-          { site: "2、3、5、13、20、25、26、28、33、35、37、51、52、54、56、58号", hookup: "全接驳", pad: "25号排水差·pull-through", fee: 56 },
+          { site: "2–3、5、13、20、25–26、28、33、35、37、51–52、54、58号", hookup: "全接驳", pad: "25号排水差·pull-through", fee: 56 },
           { site: "4、6、9、10、12、14、16、18、21、22、24、27、29、31、32、34、36、38、53、57、59号", hookup: "全接驳", pad: "57号垫位机动性差", fee: 51 },
           { site: "39–46号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Loop 2 河边区·接驳须逐号核对" },
         ],
@@ -1164,7 +1153,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 28,
         sites: [
           { site: "Upper 19、22、30、33–35号", hookup: "无接驳", pad: "34号场地 42×33英尺；仅列帐篷/Van-Camper，订前请与公园确认", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区" },
-          { site: "Upper 29、37、42、43号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
+          { site: "Upper 29、42–43号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区" },
           { site: "Lower 105号", hookup: "无接驳", fee: 43 },
         ],
       },
@@ -1172,8 +1161,8 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 30,
         sites: [
           { site: "Midway 47、54B号", hookup: "无接驳", fee: 31, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
-          { site: "Midway 36、53、64号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
-          { site: "Midway 51、65号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Midway 36、53号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
+          { site: "Midway 51号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Midway·近 Cascade Lake 游泳区" },
           { site: "Northend 76、92、96、104、108、109、111、114号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "Northend·林间私密区" },
         ],
       },
@@ -1192,7 +1181,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 41,
         sites: [
           { site: "1–3、5–8号", hookup: "无接驳", fee: 37 },
-          { site: "22–23号", hookup: "无接驳", fee: 43 },
+          { site: "22号", hookup: "无接驳", fee: 43 },
           { site: "26、27、35号", hookup: "水电", fee: 51, quality: "good", qualityNote: "主营地" },
         ],
       },
@@ -1243,11 +1232,12 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 1,
         sites: [
-          { site: "Forest Loop 1、5–6、13、21、23、25、35–37、40、44、47–48、52–53、62–63、68–69、76–77号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Forest Loop·5分环（水电部分接驳）；1 号水电 $51 已核，其余费率按环路样例、未逐号核对" },
+          { site: "Forest Loop 1、5–6、13、21、23、25、35–37、40、44、47–48、52–53、63、68–69、76–77号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Forest Loop·5分环（水电部分接驳）；1 号水电 $51 已核，其余费率按环路样例、未逐号核对" },
           { site: "Lower Loop A 85、88、92、97、101、107、140、144–145、227–228号", hookup: "水电", fee: 51, qualityNote: "接驳/费率按环路样例、未逐号核对" },
-          { site: "Lower Loop B 149、154–155、157、159–160、162、169、171、176–178、200、202、204、206、210–211、213–217、219–221、223、225号", hookup: "无接驳", fee: 37, qualityNote: "209 号 ADA-only 未列" },
+          { site: "Lower Loop B 149、154–155、157、159–160、162、169、176、200、202、204、206、210–211、213–217、219–221、223、225号", hookup: "无接驳", fee: 37, qualityNote: "209 号 ADA-only 未列" },
           { site: "Quarry Pond 302–304、306、310、312、314、316–319、321–322、331、336、349–350、357–361号", hookup: "水电", fee: 46 },
           { site: "Quarry Pond 343号", hookup: "无接驳", fee: 37 },
+          { site: "Forest Loop 61号", hookup: "水电", fee: 51, quality: "good", qualityNote: "Forest Loop·5分环（水电部分接驳）; 12-08 退订回补" },
         ],
       },
       {
@@ -1286,13 +1276,12 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 9,
         sites: [
           { site: "Loop A 10、12–15号", hookup: "供电", fee: 51, quality: "good", qualityNote: "临海供电位；接驳/费率按环路样例、未逐号核对" },
-          { site: "Loop B 35、38、58号", hookup: "供电", fee: 46, qualityNote: "接驳/费率按环路样例、未逐号核对" },
+          { site: "Loop B 38、58号", hookup: "供电", fee: 46, qualityNote: "接驳/费率按环路样例、未逐号核对" },
         ],
       },
       {
         campId: 26,
         sites: [
-          { site: "Left Beach 95号", hookup: "水电", fee: 51, qualityNote: "85、109 号 ADA-only 未列（109 号 2026-12-06 Details 核实）" },
           { site: "1–2、5、12–13、16、21–24、29、37–39、46、49、60号", hookup: "全接驳", fee: 56, qualityNote: "1 号全接驳 $56 已核；其余按环路样例" },
         ],
       },
@@ -1309,6 +1298,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 28,
         sites: [
           { site: "Upper 30、33–35号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "上环·林间无接驳区；30 号无接驳 $37 已核" },
+          { site: "Upper 37号", hookup: "无接驳", fee: 43, quality: "good", qualityNote: "上环·林间无接驳区; 12-08 退订回补" },
         ],
       },
       {
@@ -1331,7 +1321,7 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
         campId: 42,
         sites: [
           { site: "21号", hookup: "水电", fee: 51 },
-          { site: "5、8、15–20、23、25、27–28、31–32、34–35、37–38、40–41、44–48、50号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环；3 号水电 $51 已核，无接驳位多为 $37、个别 $43，未逐号核对" },
+          { site: "5、8、15、17–20、23、25、27–28、31–32、34–35、37、40–41、44–48、50号", hookup: "无接驳", fee: 37, quality: "good", qualityNote: "主环；3 号水电 $51 已核，无接驳位多为 $37、个别 $43，未逐号核对" },
         ],
       },
       {
@@ -1345,11 +1335,12 @@ export const BOOKING_WEEKENDS: BookingWeekend[] = [
       {
         campId: 44,
         sites: [
-          { site: "Sage Loop 1–3、5、8–10、12–13、17–18、21–23、26、30、41、44、49号", hookup: "全接驳", fee: 56, qualityNote: "1 号全接驳 $56 已核" },
+          { site: "Sage Loop 1–3、5、9–10、12–13、17–18、21–23、26、30、41、44、49号", hookup: "全接驳", fee: 56, qualityNote: "1 号全接驳 $56 已核" },
           { site: "Sage Loop 301–302、309–312号", hookup: "无接驳", fee: 43, qualityNote: "按 8/28 环路样例；303 号 ADA-only 未列（2026-12-06 Details 核实）" },
           { site: "Dune Loop 89、91–93、100、103、121、128、130、315、318–319、324号", hookup: "无接驳", fee: 43, qualityNote: "315 号无接驳 $43 已核；其余按环路样例；110、323 号 ADA-only 未列（2026-12-06 Details 核实）" },
-          { site: "Bay Loop 132、134、138–142、145–148、151、155、163–166号", hookup: "全接驳", fee: 56, qualityNote: "132 号全接驳 $56 已核" },
-          { site: "Cove Loop 51、54、56、59–61、64、67、69、72、74、80号", hookup: "全接驳", fee: 56, qualityNote: "51 号全接驳 $56 已核" },
+          { site: "Bay Loop 132、134、140–142、145–148、163、166号", hookup: "全接驳", fee: 56, qualityNote: "132 号全接驳 $56 已核" },
+          { site: "Cove Loop 51、54、56、59–61、67、69、72、74、80号", hookup: "全接驳", fee: 56, qualityNote: "51 号全接驳 $56 已核" },
+          { site: "Cove Loop 52号", hookup: "全接驳", fee: 56, qualityNote: "52 号接驳/费率按环路样例、未逐号核对; 12-08 退订回补" },
         ],
       }
     ],
@@ -1385,258 +1376,258 @@ export const WATCHING_PARKS: WatchingPark[] = [
   {
     campId: 14,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "2026-11-23 ReserveAmerica 活查：南环 L/M/N/O 在窗口内可订（2027-05-22–23 大批位“Book now”，无关闭警报；承包商“已完工”说法得支撑）；6/19–8/21 尚未放号（6/19 → 12-19）；6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路无新评价；ReserveAmerica 总数 520 与站上 518 差 2、下轮核实。",
+    checkNote: "2026-11-23 ReserveAmerica 活查：南环 L/M/N/O 在窗口内可订（2027-05-22–23 大批位“Book now”，无关闭警报；承包商“已完工”说法得支撑）；6/19–8/21 尚未放号（6/19 → 12-19）；6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路无新评价；ReserveAmerica 总数 520 与站上 518 差 2、下轮核实。 2026-12-08 复查：网页/官方路无新评价；ReserveAmerica 520 vs 站上 518 仍未核实（RA 页为 JS 壳、无计数；“518”已确认为 TheDyrt 区域列表的营位数，营地页与 rvparks.us 均写 476 个营位——营位数本身亦存 518 vs 476 差异）。",
   },
   {
     campId: 31,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。 2026-12-08 复查：网页/官方路本轮无新评价。",
   },
   {
     campId: 32,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt +1 仍未定位。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt +1 仍未定位。 2026-12-08 复查：网页/官方路本轮无新评价；TheDyrt 92（+1）仍未定位。",
   },
   {
     campId: 33,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt +5 仍未定位；日间开放/关闭冲突仍未裁决。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt +5 仍未定位；日间开放/关闭冲突仍未裁决。 2026-12-08 复查：网页/官方路本轮无新评价；TheDyrt 79（+5，评分 4.3–4.4）仍未定位；日间开放/关闭冲突仍未裁决；闭园窗口 Jan 1–Feb 28, 2027 由 OPRD Special Notices + ReserveAmerica 双官方确认。",
   },
   {
     campId: 34,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。 2026-12-08 复查：网页/官方路本轮无新评价。",
   },
   {
     campId: 38,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt 121 与站上 125 差 4 仍未定位。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt 121 与站上 125 差 4 仍未定位。 2026-12-08 复查：网页/官方路本轮无新评价；TheDyrt 营地页 121 与区域列表 125 差异持续未收敛。",
   },
   {
     campId: 46,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TripAdvisor 另一实体（d8370050，12 条评价）与站上 192 条冲突、下轮用站上链接重读。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；TripAdvisor 另一实体（d8370050，12 条评价）与站上 192 条冲突、下轮用站上链接重读。 2026-12-08 复查：网页/官方路本轮无新评价；TripAdvisor 实体已分清：d294415 主 listing 192 条（Newberg）与d8370050 小 listing 12 条（Saint Paul）；or30 记载 Kim R Jul 2026 五星本轮在主页未再浮现、待核。",
   },
   {
     campId: 15,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。 2026-12-08 复查：新评价已加入详情（见 campgrounds.ts）；TheDyrt 计数 117–118。",
   },
   {
     campId: 20,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价。 2026-12-08 复查：网页/官方路本轮无新评价。",
   },
   {
     campId: 21,
     reason: "全园关闭至 2027 年春",
-    checkNote: "闭园至 2027 年春、无重开日，2027 年春复核重开日后再查，不按 12-19 抢 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt +3 仍未定位。",
+    checkNote: "闭园至 2027 年春、无重开日，2027 年春复核重开日后再查，不按 12-19 抢 2026-12-07 复查：网页/官方路本轮无新评价；TheDyrt +3 仍未定位。 2026-12-08 复查：网页/官方路本轮无新评价；TheDyrt 118（+3）仍未定位。",
   },
   {
     campId: 36,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：水位 12-06 13:00 1,431.71 英尺（399 天新低）；12-04 日均 1,438.96 英尺公布（2026 年最低日均）；1,425 英尺目标约 12-08–12-09 到达；santiamsilt 仍 12-05；Stayton 浊度仍 12-04（1.23 NTU）；开园简报 2027-01-04 不变。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：水位 12-06 13:00 1,431.71 英尺（399 天新低）；12-04 日均 1,438.96 英尺公布（2026 年最低日均）；1,425 英尺目标约 12-08–12-09 到达；santiamsilt 仍 12-05；Stayton 浊度仍 12-04（1.23 NTU）；开园简报 2027-01-04 不变。 2026-12-08 复查：深放水已于 12-01 开工；水位 12-07 16:00 1,428.77 英尺（日均 12-04 1,436.87、12-05 1,433.35、12-06 1,430.49）；1,425 目标约 12-08 晚至 12-09 到达，持水两周后一月内回补至 1,450；Stayton 浊度 12-07 1.78 NTU；6 站采样新批次 11-30（Mongold 4.48 NTU）；开园简报截正 2027-01-04、政府答辩 2027-02-01（早早“12 月 3 日截正”口径作废）。",
   },
   {
     campId: 48,
     reason: "俄勒冈 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；9 月 4 日防火禁令 12 月状态第 9 轮仍未确认。",
+    checkNote: "6 个月滚动（自然月到日，每日早 6 点上线）：6/19→2026-12-19、7/3→2027-01-03、8/7→2027-02-07、9/4→2027-03-04 起滚动开放 2026-12-07 复查：网页/官方路本轮无新评价；9 月 4 日防火禁令 12 月状态第 9 轮仍未确认。 2026-12-08 复查：网页/官方路本轮无新评价；防火禁令结论：不在生效中（镜像证据；直接官页实读仍待补）。",
   },
   {
     campId: 29,
     reason: "Recreation.gov 分批放票，标准位未开",
-    checkNote: "2026-11-26 复查：团体营位 2/3 号（$48/晚）6/26 新被订，7/3、7/10 已订满，7/17、7/24、8/7、8/14、8/21 可订（8/7、8/14、8/21 为本轮新增条目）；2027 预订季 6月26日–9月7日；A 环提前 6 个月、C 环 2 周、B 环 4 天放票（非 270 天）。6/19 不在预订季内、先到先得不可网订；标准位首次放号 2026-12-26 07:00 起（至 2027-06-26）；A 环放票日：7/3→2027-01-03、7/10→01-10、7/17→01-17、7/24→01-24（07:00 PST）；计划 08-13 两晚行程 A 环约 2027-02-13 开；2026-11-30 复查：团体位 8/7 已订满（从 8/7 周末条目移除、记入 soldOutWeekends），7/17、7/24、8/14、8/21 仍可订；标准位仍未放（页面提示 2026-12-26 再查）；风暴关闭已解除、现先到先得开放中; 2026-12-01 复查：团体位 2/3 号 7/3、7/10 已订满（soldOutWeekends 已有），7/31 可订（替补周末、无 BOOKING_WEEKENDS 条目）、8/28 可订（条目已加）；7/17、7/24、8/14、8/21 可订、8/7 订满均与 11-30 一致；标准位仍未放（页面提示 2026-12-26 再查）; 2026-12-02 复查：团体位实为 Recreation.gov 上单一一位“Site 2/3”（非 2、3 两位）；状态不变（7/3、7/10 订满，7/31、8/28 可订）；标准位仍未放（页面提示 2026-12-26 再查）; 2026-12-03 复查：团体位 2/3 号 6/26 季首日已订（补记入 soldOutWeekends，11-26 已知被订、当轮漏记）；8/7 已订满确认（8/5–7 已订）；7/17、7/24、7/31、8/14、8/21、8/28、9/4 可订（9/4 在季内、非计划周末，只列不订）；标准位仍未放（页面提示 2026-12-26 再查）；季 6/26–9/7 再确认; 2026-12-04 复查：团体位 2/3 号 8/14 新被订 (条目已删、记入 soldOutWeekends)；7/17、7/24、7/31、8/21、8/28、9/4 可订；6/26、7/3、7/10、8/7 订满不变；标准位仍未放 (页面提示 2026-12-26 再查)；季 6/26-9/7 再确认; 2026-12-05 复查：团体位 2/3 号各周六状态不变 (7/17、7/24、7/31、8/21、8/28、9/4 可订；6/26、7/3、7/10、8/7、8/14 订满)；标准位仍未放 (页面提示 2026-12-26 再查)；季 6/26-9/7 再确认 2026-12-06 复查：团体位 2/3 号 7/17、7/24、9/4 本轮报 Reserved（细节称 7/14–17 与 7/24–25 已订、9/6–8 才可订），与 12-03 至 12-05 三轮“这三天可订”矛盾，条目与 soldOut 本轮未改、下轮按到达日网格针对性复核 7/17、7/24、9/4；7/31、8/21、8/28 可订（其余已订或季外）；标准位仍未放（提示 2026-12-26 再查，季 6/26–9/7）。 2026-12-07 复查：团体位 2/3 号到达日网格确认：7/17、7/24、9/4 均 Reserved（7/17、7/24 条目已删、已记入 soldOutWeekends；9/4 本无条目、已记入 soldOutWeekends）；7/31、8/21、8/28 可订（8/21–30 十晚全可订）；标准位仍未放（提示 2026-12-26 再查，A 环 7/3 到达 2027-01-03 放；季 6/26–9/7）。",
-    soldOutWeekends: ["2027-07-03", "2027-07-10", "2027-08-07", "2027-06-26", "2027-08-14", "2027-07-17", "2027-07-24"],
+    checkNote: "2026-11-26 复查：团体营位 2/3 号（$48/晚）6/26 新被订，7/3、7/10 已订满，7/17、7/24、8/7、8/14、8/21 可订（8/7、8/14、8/21 为本轮新增条目）；2027 预订季 6月26日–9月7日；A 环提前 6 个月、C 环 2 周、B 环 4 天放票（非 270 天）。6/19 不在预订季内、先到先得不可网订；标准位首次放号 2026-12-26 07:00 起（至 2027-06-26）；A 环放票日：7/3→2027-01-03、7/10→01-10、7/17→01-17、7/24→01-24（07:00 PST）；计划 08-13 两晚行程 A 环约 2027-02-13 开；2026-11-30 复查：团体位 8/7 已订满（从 8/7 周末条目移除、记入 soldOutWeekends），7/17、7/24、8/14、8/21 仍可订；标准位仍未放（页面提示 2026-12-26 再查）；风暴关闭已解除、现先到先得开放中; 2026-12-01 复查：团体位 2/3 号 7/3、7/10 已订满（soldOutWeekends 已有），7/31 可订（替补周末、无 BOOKING_WEEKENDS 条目）、8/28 可订（条目已加）；7/17、7/24、8/14、8/21 可订、8/7 订满均与 11-30 一致；标准位仍未放（页面提示 2026-12-26 再查）; 2026-12-02 复查：团体位实为 Recreation.gov 上单一一位“Site 2/3”（非 2、3 两位）；状态不变（7/3、7/10 订满，7/31、8/28 可订）；标准位仍未放（页面提示 2026-12-26 再查）; 2026-12-03 复查：团体位 2/3 号 6/26 季首日已订（补记入 soldOutWeekends，11-26 已知被订、当轮漏记）；8/7 已订满确认（8/5–7 已订）；7/17、7/24、7/31、8/14、8/21、8/28、9/4 可订（9/4 在季内、非计划周末，只列不订）；标准位仍未放（页面提示 2026-12-26 再查）；季 6/26–9/7 再确认; 2026-12-04 复查：团体位 2/3 号 8/14 新被订 (条目已删、记入 soldOutWeekends)；7/17、7/24、7/31、8/21、8/28、9/4 可订；6/26、7/3、7/10、8/7 订满不变；标准位仍未放 (页面提示 2026-12-26 再查)；季 6/26-9/7 再确认; 2026-12-05 复查：团体位 2/3 号各周六状态不变 (7/17、7/24、7/31、8/21、8/28、9/4 可订；6/26、7/3、7/10、8/7、8/14 订满)；标准位仍未放 (页面提示 2026-12-26 再查)；季 6/26-9/7 再确认 2026-12-06 复查：团体位 2/3 号 7/17、7/24、9/4 本轮报 Reserved（细节称 7/14–17 与 7/24–25 已订、9/6–8 才可订），与 12-03 至 12-05 三轮“这三天可订”矛盾，条目与 soldOut 本轮未改、下轮按到达日网格针对性复核 7/17、7/24、9/4；7/31、8/21、8/28 可订（其余已订或季外）；标准位仍未放（提示 2026-12-26 再查，季 6/26–9/7）。 2026-12-07 复查：团体位 2/3 号到达日网格确认：7/17、7/24、9/4 均 Reserved（7/17、7/24 条目已删、已记入 soldOutWeekends；9/4 本无条目、已记入 soldOutWeekends）；7/31、8/21、8/28 可订（8/21–30 十晚全可订）；标准位仍未放（提示 2026-12-26 再查，A 环 7/3 到达 2027-01-03 放；季 6/26–9/7）。 2026-12-08 复查：团体位 2/3 号到达日网格只一变化：7/31 现 Reserved（7/31 已记入 soldOutWeekends）；9/4 已补记入 soldOutWeekends（纠正 12-07 记录漏记，站上无条目）；标准位仍未放（提示 2026-12-26 再查，A 环 7/3 到达 2027-01-03 放；季 6/26–9/7）。",
+    soldOutWeekends: ["2027-07-03", "2027-07-10", "2027-08-07", "2027-06-26", "2027-08-14", "2027-07-17", "2027-07-24", "2027-07-31", "2027-09-04"],
   },
   {
     campId: 4,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查（浏览器活页）：仍未开窗，“Availability is not released. Check back on December 07, 2026”；12/7 将放至 2027-06-07；季始 2027-05-28，旺季 06-22–09-13，$20; 2026-12-03 复查：仍未开窗，页面提示 Check back on December 07, 2026（与 11-30 一致）；12/7 将放至 2027-06-07; 2026-12-04 复查：仍未放，页面提示 Check back on December 07, 2026；12/7 23:00 GMT+8 放至 6/07；季 5/28-6/21 FCFS、6/22-9/13 旺季；A 环 FCFS、B-E 环 7 天提前; 2026-12-05 复查：仍未放，页面提示 Check back on December 07, 2026；12/7 23:00 GMT+8 放至 6/07 2026-12-06 复查：仍未放（提示 Check back on December 07, 2026）；明日 12-07 再查（放至 6/07）。 2026-12-07 复查：仍未放（提示 Check back on December 07, 2026）；今晚 23:00 GMT+8 放至 2027-06-07；可订旺季 2027-06-22–09-13（Peak），6/19、6/26、9/18、9/25 为季外先到先得；$20/晚；明日首查 Peak 首日 6/22。",
+    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查（浏览器活页）：仍未开窗，“Availability is not released. Check back on December 07, 2026”；12/7 将放至 2027-06-07；季始 2027-05-28，旺季 06-22–09-13，$20; 2026-12-03 复查：仍未开窗，页面提示 Check back on December 07, 2026（与 11-30 一致）；12/7 将放至 2027-06-07; 2026-12-04 复查：仍未放，页面提示 Check back on December 07, 2026；12/7 23:00 GMT+8 放至 6/07；季 5/28-6/21 FCFS、6/22-9/13 旺季；A 环 FCFS、B-E 环 7 天提前; 2026-12-05 复查：仍未放，页面提示 Check back on December 07, 2026；12/7 23:00 GMT+8 放至 6/07 2026-12-06 复查：仍未放（提示 Check back on December 07, 2026）；明日 12-07 再查（放至 6/07）。 2026-12-07 复查：仍未放（提示 Check back on December 07, 2026）；今晚 23:00 GMT+8 放至 2027-06-07；可订旺季 2027-06-22–09-13（Peak），6/19、6/26、9/18、9/25 为季外先到先得；$20/晚；明日首查 Peak 首日 6/22。 2026-12-08 复查：今晚 23:00 GMT+8 放至 2027-06-08；Peak 首日 6/22 仍未放；Loop A（110 位）二次放票提示 Check back on 05/27/2027；可订旺季 6/22–9/13（Peak）、旺季外 5/28–6/21 与 9/14–10/12 先到先得、$20/晚。",
   },
   {
     campId: 11,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "A/B Loop 6 个月滚动未开（C/D 提前 2 周、E/F 提前 4 天）；6 月档期 2026-12-19 起滚动开放；2026-11-30 复查：NPS Alerts 直读——11/28 解除后、11/30 因强风再次临时关闭（Recreation.gov 页仍只显示先到先得提示，两页口径不一致，以 NPS Alerts 为准）；预订季 2027-05-18–09-21；A/B 环 6 个月（已放 2027-05-18–05-29）、C/D 环 2 周、E/F 环 4 天；夏季周六未开窗; 2026-12-04 复查：仍未放；分环已确认 (A/B 6 个月、C/D 2 周、E/F 4 天)；已放至 2027-06-03；季 5/18-9/21; 2026-12-05 复查：6/4 周五已放出，A/B 环 48 可订、32 已订；C/D/E/F 环 65 位仍 NR，6 位不可订；6/5 周六未放、今晚 23:00 北京时间放；季 5/18-9/21 2026-12-06 复查：6/5 周六首查 54 位（A 环 42、B 环 12；26 号已订；C/D/E/F 环仍 NR）；季 5/18–9/21/2027（NPS Conditions 页 2026-12-06 首次改为 2027 年版，与站上一致）；下一放出 6/6。 2026-12-07 复查：6/5 周六 54–49 位（A 环 37、B 环 12）；6/6 53 位；季 5/18–9/21/2027。",
+    checkNote: "A/B Loop 6 个月滚动未开（C/D 提前 2 周、E/F 提前 4 天）；6 月档期 2026-12-19 起滚动开放；2026-11-30 复查：NPS Alerts 直读——11/28 解除后、11/30 因强风再次临时关闭（Recreation.gov 页仍只显示先到先得提示，两页口径不一致，以 NPS Alerts 为准）；预订季 2027-05-18–09-21；A/B 环 6 个月（已放 2027-05-18–05-29）、C/D 环 2 周、E/F 环 4 天；夏季周六未开窗; 2026-12-04 复查：仍未放；分环已确认 (A/B 6 个月、C/D 2 周、E/F 4 天)；已放至 2027-06-03；季 5/18-9/21; 2026-12-05 复查：6/4 周五已放出，A/B 环 48 可订、32 已订；C/D/E/F 环 65 位仍 NR，6 位不可订；6/5 周六未放、今晚 23:00 北京时间放；季 5/18-9/21 2026-12-06 复查：6/5 周六首查 54 位（A 环 42、B 环 12；26 号已订；C/D/E/F 环仍 NR）；季 5/18–9/21/2027（NPS Conditions 页 2026-12-06 首次改为 2027 年版，与站上一致）；下一放出 6/6。 2026-12-07 复查：6/5 周六 54–49 位（A 环 37、B 环 12）；6/6 53 位；季 5/18–9/21/2027。 2026-12-08 复查：6/5 周六 49 位（与昨日一致）；6/6 53 位；季 5/18–9/21/2027。",
   },
   {
     campId: 17,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：仍未开窗，已放 2027-05-23–05-29；季 2027-05-23–10-13；$30–$120; 2026-12-03 复查：仍未开窗；标准 6 个月滚动、无特别公告；已开至至少 2027-06-01；6/19 于 12-19 开; 2026-12-04 复查：仍未放；已放至 2027-06-03，6/4 于今晚 23:00 GMT+8 放；季 5/23-10/13；6/19 于 12-19 开; 2026-12-05 复查：6/4 周五已放出，38 营位可订 (003、004、006、007、008、033、037、039、041、053 已订)，另 2 日用位可订；6/5 周六未放、今晚 23:00 北京时间放；季 5/23-10/13 2026-12-06 复查：6/5 周六首查过夜 36 位（已订 003、004、006、007、008、016、033、037、039、041、043、053 号；含日间 PS1 则 37）；季 5/23–10/13；下一放出 6/6。 2026-12-07 复查：6/5 周六 36–34 位；6/6 过夜 44 位；季 5/23–10/13。",
+    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：仍未开窗，已放 2027-05-23–05-29；季 2027-05-23–10-13；$30–$120; 2026-12-03 复查：仍未开窗；标准 6 个月滚动、无特别公告；已开至至少 2027-06-01；6/19 于 12-19 开; 2026-12-04 复查：仍未放；已放至 2027-06-03，6/4 于今晚 23:00 GMT+8 放；季 5/23-10/13；6/19 于 12-19 开; 2026-12-05 复查：6/4 周五已放出，38 营位可订 (003、004、006、007、008、033、037、039、041、053 已订)，另 2 日用位可订；6/5 周六未放、今晚 23:00 北京时间放；季 5/23-10/13 2026-12-06 复查：6/5 周六首查过夜 36 位（已订 003、004、006、007、008、016、033、037、039、041、043、053 号；含日间 PS1 则 37）；季 5/23–10/13；下一放出 6/6。 2026-12-07 复查：6/5 周六 36–34 位；6/6 过夜 44 位；季 5/23–10/13。 2026-12-08 复查：6/5 周六 34–28 位（过夜 29 位，含日间位）；6/6 过夜 44 位；季 5/23–10/13。",
   },
   {
     campId: 18,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "分批放票：A/B/E 环提前 6 个月、C 环 2 周、D 环 4 天（自然月到日）；6 月档期 2026-12-19 起滚动开放，每天太平洋时间早 7 点放票；9/25 季外先到先得；2026-11-30 复查：现先到先得季（2026 年 9 月下旬至 2027 年 5 月中），但 NPS Alerts 11/30 仍显示 Mora 路+营地因来袭风暴关闭（与 Recreation.gov 页面的先到先得开放提示不一致，以 NPS Alerts 为准，待下轮复核）；预订季 2027-05-21–09-21；A/B/E 环 6 个月（已放 2027-05-21–05-29）、C 环 2 周、D 环 4 天；$24/$48；夏季周六未开窗; 2026-12-03 复查：仍未开窗；分环窗口已确认（A/B/E 环 6 个月、C 环 2 周、D 环 4 天），A/B/E 环 2027-05-21–30 已可订，C 环（39–57 号）、D 环（58–81 号）NR；设施警示：2026 年 9 月末至 2027 年 5 月中先到先得；6/19 的 6 个月列 12-19 开；预订季 2027-05-21–09-21; 2026-12-04 复查：仍未放；分环已确认 (A/B/E 6 个月、C 2 周、D 4 天)；已放至 2027-06-03；团体 91 号已可订 9/4-13；季 5/21-9/21; 2026-12-05 复查：6/4 周五已放出，42 可订 (1、11、25、82 已订)；C/D 环 (39-81) 仍 NR；6/5 周六未放、今晚 23:00 北京时间放；季 5/21-9/21 2026-12-06 复查：6/5 周六首查 44 位（A/B/E 环；1、82 号已订；C/D 环仍 NR）；季 5/21–9/21/2027（NPS Conditions 页 2026-12-06 首次改为 2027 年版，与站上一致）；下一放出 6/6。 2026-12-07 复查：6/5 周六 44–40 位；6/6 40 位；季 5/21–9/21/2027。",
+    checkNote: "分批放票：A/B/E 环提前 6 个月、C 环 2 周、D 环 4 天（自然月到日）；6 月档期 2026-12-19 起滚动开放，每天太平洋时间早 7 点放票；9/25 季外先到先得；2026-11-30 复查：现先到先得季（2026 年 9 月下旬至 2027 年 5 月中），但 NPS Alerts 11/30 仍显示 Mora 路+营地因来袭风暴关闭（与 Recreation.gov 页面的先到先得开放提示不一致，以 NPS Alerts 为准，待下轮复核）；预订季 2027-05-21–09-21；A/B/E 环 6 个月（已放 2027-05-21–05-29）、C 环 2 周、D 环 4 天；$24/$48；夏季周六未开窗; 2026-12-03 复查：仍未开窗；分环窗口已确认（A/B/E 环 6 个月、C 环 2 周、D 环 4 天），A/B/E 环 2027-05-21–30 已可订，C 环（39–57 号）、D 环（58–81 号）NR；设施警示：2026 年 9 月末至 2027 年 5 月中先到先得；6/19 的 6 个月列 12-19 开；预订季 2027-05-21–09-21; 2026-12-04 复查：仍未放；分环已确认 (A/B/E 6 个月、C 2 周、D 4 天)；已放至 2027-06-03；团体 91 号已可订 9/4-13；季 5/21-9/21; 2026-12-05 复查：6/4 周五已放出，42 可订 (1、11、25、82 已订)；C/D 环 (39-81) 仍 NR；6/5 周六未放、今晚 23:00 北京时间放；季 5/21-9/21 2026-12-06 复查：6/5 周六首查 44 位（A/B/E 环；1、82 号已订；C/D 环仍 NR）；季 5/21–9/21/2027（NPS Conditions 页 2026-12-06 首次改为 2027 年版，与站上一致）；下一放出 6/6。 2026-12-07 复查：6/5 周六 44–40 位；6/6 40 位；季 5/21–9/21/2027。 2026-12-08 复查：6/5 周六 40–39 位；6/6 40 位；季 5/21–9/21/2027。",
   },
   {
     campId: 23,
     reason: "Recreation.gov 12 个月滚动已开，7/1–9/27 可订",
-    checkNote: "12 个月滚动（Recreation.gov Seasons and Fees 页，2026-11-22 核实；原“6 个月滚动”有误）；2027 季 2027-07-01–09-27（2026-11-23 官方季表核实：6/1 开季先到先得、7/1 起可订、9/27 闭季；2026-11-25 复查：7/10 RV 可订 83→82、7/17 88→87、8/21 90→89，其余周末计数不变；季表复核仍挂起（文本抓取未见，需浏览器活页复核））；7/3–8/21 现查 RV 可订 59–94 位/周六（7/31 78、8/28 88、9/4 82、9/11 74、9/18 87、9/25 94，2026-11-24 计数）；6/1–7/1 先到先得；电位 17 个（B10、C5、C27、C28、F15–F18、F20、F21、F23–F29），水电全接驳 4 个（B10、C5、C27、C28）；费率 RV 无接驳 $40、电位 $55/$65（另有一说 $38，疑为帐篷位价，RV 行保持 $40）；2026-11-26 复查：7/3 RV 59→58（电位 0）、7/10 82 不变（电位 8：C27、F18、F20、F21、F24、F25、F26、F27；B10 已出）、7/17 87→84（电位 C28、F15、F16 已出）、7/24 77、8/7 85、8/14 66、8/21 89 不变（电位 F23 已出）；8/28 88、9/4 82→81、9/11 74、9/18 87→86、9/25 94；2026-11-30 复查（浏览器活页）：季表已核实（纠正本条“季表复核仍挂起”）：12 个月滚动、6/1–7/1 先到先得、7/1–9/27 可订、9/27 闭季；全场可订总数（含帐篷位）7/3 151、7/10 195、7/17 196、7/24 185、8/7 201、8/14 183、8/21 209、8/28 204、9/4 194、9/11 189、9/18 205、9/25 213；站上 RV 位计数口径不同（RV 位总数 94），RV 位数本次未直接改、待下轮按 RV 口径重查；费率 6 月 RV 无电 $38、旺季 $40，RV 有电 $50–$59/$55–$65；NPS 页自相矛盾（closed list 闭季 10/7/2026–6/5/2027 vs 同页 A/B 环先到先得残留表述），以 closed list 为准记冬季闭季，2027 季日期不受影响；6/19、6/26 确认为先到先得; 2026-12-02 复查：RV/总可订 7/3 59/153、7/10 80/194、7/17 81/195、7/24 73/182、7/31 78/193（12-01 数，本轮漏计、下轮补）、8/7 85/201、8/14 66/183、8/21 89/209、8/28 88/204、9/4 79/194、9/11 73/189、9/18 86/205、9/25 92/213；可订季至 9/27 已确认; 2026-12-03 复查：RV/总可订 7/17 82/195（站上 RV 81，已改）、7/24 73/181（站上总数 184，已改），其余周六与 12-02 一致；7/31 78/193 已核实（12-01 数属实，漏计补记关闭）；可订季至 9/27 再确认; 2026-12-04 复查：RV/总可订 7/3 59/153、7/10 80/194、7/17 82/195、7/24 73/181、7/31 77/192、8/7 85/201、8/14 65/183、8/21 89/209、8/28 88/204、9/4 79/194、9/11 73/189、9/18 87/206、9/25 92/213；6/19、6/26 先到先得再确认；7/31 RV 与总数各 -1、8/14 RV -1、9/18 RV 与总数各 +1 (退订回补)；可订季至 9/27 再确认 2026-12-05 复查：RV/总可订 7/3 59/151、7/10 80/194、7/17 81/194、7/24 73/181、7/31 77/192、8/7 85/201、8/14 66/183、8/21 89/208、8/28 88/204、9/4 79/194、9/11 73/189、9/18 87/206、9/25 92/213；6/19、6/26 先到先得；可订季至 9/27。 2026-12-06 复查：全场可订总数 7/3 151、7/10 194、7/17 194（RV 81）、7/24 179、7/31 192、8/7 201、8/14 183（RV 66）、8/21 208、8/28 204、9/4 194、9/11 189、9/18 206、9/25 213；7/24 总数 181→179（其余与 12-05 一致）；6/19、6/26 先到先得；可订季至 9/27；结构口径（12-01，错位段落自 2 号 checkNote 移回）：全场 215 个可订命名位、RV 94、电位 17、pull-through 17。 2026-12-07 复查：全场可订总数 7/3 149、7/10 192、7/17 192、7/24 178、7/31 190、8/7 199、8/14 181、8/21 206、8/28 202、9/4 192、9/11 187、9/18 204、9/25 211（各较 12-06 减 1–2 位，均未订满）；6/19、6/26 先到先得；可订季至 9/27。",
+    checkNote: "12 个月滚动（Recreation.gov Seasons and Fees 页，2026-11-22 核实；原“6 个月滚动”有误）；2027 季 2027-07-01–09-27（2026-11-23 官方季表核实：6/1 开季先到先得、7/1 起可订、9/27 闭季；2026-11-25 复查：7/10 RV 可订 83→82、7/17 88→87、8/21 90→89，其余周末计数不变；季表复核仍挂起（文本抓取未见，需浏览器活页复核））；7/3–8/21 现查 RV 可订 59–94 位/周六（7/31 78、8/28 88、9/4 82、9/11 74、9/18 87、9/25 94，2026-11-24 计数）；6/1–7/1 先到先得；电位 17 个（B10、C5、C27、C28、F15–F18、F20、F21、F23–F29），水电全接驳 4 个（B10、C5、C27、C28）；费率 RV 无接驳 $40、电位 $55/$65（另有一说 $38，疑为帐篷位价，RV 行保持 $40）；2026-11-26 复查：7/3 RV 59→58（电位 0）、7/10 82 不变（电位 8：C27、F18、F20、F21、F24、F25、F26、F27；B10 已出）、7/17 87→84（电位 C28、F15、F16 已出）、7/24 77、8/7 85、8/14 66、8/21 89 不变（电位 F23 已出）；8/28 88、9/4 82→81、9/11 74、9/18 87→86、9/25 94；2026-11-30 复查（浏览器活页）：季表已核实（纠正本条“季表复核仍挂起”）：12 个月滚动、6/1–7/1 先到先得、7/1–9/27 可订、9/27 闭季；全场可订总数（含帐篷位）7/3 151、7/10 195、7/17 196、7/24 185、8/7 201、8/14 183、8/21 209、8/28 204、9/4 194、9/11 189、9/18 205、9/25 213；站上 RV 位计数口径不同（RV 位总数 94），RV 位数本次未直接改、待下轮按 RV 口径重查；费率 6 月 RV 无电 $38、旺季 $40，RV 有电 $50–$59/$55–$65；NPS 页自相矛盾（closed list 闭季 10/7/2026–6/5/2027 vs 同页 A/B 环先到先得残留表述），以 closed list 为准记冬季闭季，2027 季日期不受影响；6/19、6/26 确认为先到先得; 2026-12-02 复查：RV/总可订 7/3 59/153、7/10 80/194、7/17 81/195、7/24 73/182、7/31 78/193（12-01 数，本轮漏计、下轮补）、8/7 85/201、8/14 66/183、8/21 89/209、8/28 88/204、9/4 79/194、9/11 73/189、9/18 86/205、9/25 92/213；可订季至 9/27 已确认; 2026-12-03 复查：RV/总可订 7/17 82/195（站上 RV 81，已改）、7/24 73/181（站上总数 184，已改），其余周六与 12-02 一致；7/31 78/193 已核实（12-01 数属实，漏计补记关闭）；可订季至 9/27 再确认; 2026-12-04 复查：RV/总可订 7/3 59/153、7/10 80/194、7/17 82/195、7/24 73/181、7/31 77/192、8/7 85/201、8/14 65/183、8/21 89/209、8/28 88/204、9/4 79/194、9/11 73/189、9/18 87/206、9/25 92/213；6/19、6/26 先到先得再确认；7/31 RV 与总数各 -1、8/14 RV -1、9/18 RV 与总数各 +1 (退订回补)；可订季至 9/27 再确认 2026-12-05 复查：RV/总可订 7/3 59/151、7/10 80/194、7/17 81/194、7/24 73/181、7/31 77/192、8/7 85/201、8/14 66/183、8/21 89/208、8/28 88/204、9/4 79/194、9/11 73/189、9/18 87/206、9/25 92/213；6/19、6/26 先到先得；可订季至 9/27。 2026-12-06 复查：全场可订总数 7/3 151、7/10 194、7/17 194（RV 81）、7/24 179、7/31 192、8/7 201、8/14 183（RV 66）、8/21 208、8/28 204、9/4 194、9/11 189、9/18 206、9/25 213；7/24 总数 181→179（其余与 12-05 一致）；6/19、6/26 先到先得；可订季至 9/27；结构口径（12-01，错位段落自 2 号 checkNote 移回）：全场 215 个可订命名位、RV 94、电位 17、pull-through 17。 2026-12-07 复查：全场可订总数 7/3 149、7/10 192、7/17 192、7/24 178、7/31 190、8/7 199、8/14 181、8/21 206、8/28 202、9/4 192、9/11 187、9/18 204、9/25 211（各较 12-06 减 1–2 位，均未订满）；6/19、6/26 先到先得；可订季至 9/27。 2026-12-08 复查：全场可订总数 7/3 151、7/10 192、7/17 194、7/24 179、7/31 192、8/7 200、8/14 182、8/21 208、8/28 204、9/4 194、9/11 187、9/18 206、9/25 213（各较 12-07 增 0–2 位，均为退订回补、未订满）；6/19、6/26 先到先得；可订季至 9/27。",
   },
   {
     campId: 37,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：仍未开窗，12/24 再查（届时放至 2027-06-24）；季 2027-03-26–10-30；Standard Nonelectric $40、RV Electric $65、Group $50; 2026-12-03 复查：仍未开窗；活页确认 Check back on December 24, 2026（fed03 #43 关闭，此前仅搜索快照见过、四次直接抓取未复现）；季 2027-03-26–10-30; 2026-12-04 复查：仍未放；活页确认 Check back on December 24, 2026 (12/24 23:00 GMT+8 放至 6/24)；季 3/26-10/30；#43 关闭再确认; 2026-12-05 复查：仍未放，活页确认 Check back on December 24, 2026 (12/24 23:00 GMT+8 放至 6/24)；季 3/26-10/30 2026-12-06 复查：仍未放（Check back on December 24, 2026）；季 3/26–10/30。 2026-12-07 复查：仍未放（Check back on December 24, 2026）；12-24 23:00 GMT+8 放至 2027-06-24；季 3/26–10/30。",
+    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：仍未开窗，12/24 再查（届时放至 2027-06-24）；季 2027-03-26–10-30；Standard Nonelectric $40、RV Electric $65、Group $50; 2026-12-03 复查：仍未开窗；活页确认 Check back on December 24, 2026（fed03 #43 关闭，此前仅搜索快照见过、四次直接抓取未复现）；季 2027-03-26–10-30; 2026-12-04 复查：仍未放；活页确认 Check back on December 24, 2026 (12/24 23:00 GMT+8 放至 6/24)；季 3/26-10/30；#43 关闭再确认; 2026-12-05 复查：仍未放，活页确认 Check back on December 24, 2026 (12/24 23:00 GMT+8 放至 6/24)；季 3/26-10/30 2026-12-06 复查：仍未放（Check back on December 24, 2026）；季 3/26–10/30。 2026-12-07 复查：仍未放（Check back on December 24, 2026）；12-24 23:00 GMT+8 放至 2027-06-24；季 3/26–10/30。 2026-12-08 复查：仍未放（Check back on December 24, 2026）；12-24 23:00 GMT+8 放至 2027-06-24；季 3/26–10/30。",
   },
   {
     campId: 39,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "分批放票：#64–95 与 #116–164 提前 6 个月、#96–113 只提前 7 天（自然月到日）；6 月档期 2026-12-19 起滚动开放，每天太平洋时间早 7 点放票；旺季 5 月底–9 月初，9/18、9/25 很可能已闭园；2026-11-30 复查：季开 2027-05-17、关 2027-09-05 已确认，旺季 $24；6 个月位仅放至 2027-05-29（5/30 于 2026-11-30 23:00 北京时间放）；#96–#113 提前 7 天；夏季周六未开窗; 2026-12-03 复查：仍未开窗；南北两园分批结构已确认——南园 #64–#95 与 #116–#164 走 6 个月（2027-05-17–26 已可订）、#96–#113 走 7 天（NR），118–141 号 5/17–26 显示关闭；北园 #1–#35 走 6 个月（2027-05-17–26 已可订，01–06 号 X）、#36–#43 走 7 天（NR）；6/19 的 6 个月列 12-19 开; 2026-12-04 复查：仍未放；两档已确认 (#64-95、#116-164 6 个月，#96-113 7 天)；已放至 2027-06-03；季 5/17-9/5 (9/6 起闭园); 2026-12-05 复查：6/4 周五已放出，28 可订、30 已订、084 不可订；#96-113 仍 NR，#118-141 关闭；6/5 周六未放、今晚 23:00 北京时间放；季 5/17-9/5 2026-12-06 复查：6/5 周六首查 26 位（#64–95 档 13、#116–164 档 13；#96–113 7 天档仍 NR）；季 5/17–9/5；下一放出 6/6。 2026-12-07 复查：6/5 周六 26–23 位；6/6 42 位；季 5/17–9/5。",
+    checkNote: "分批放票：#64–95 与 #116–164 提前 6 个月、#96–113 只提前 7 天（自然月到日）；6 月档期 2026-12-19 起滚动开放，每天太平洋时间早 7 点放票；旺季 5 月底–9 月初，9/18、9/25 很可能已闭园；2026-11-30 复查：季开 2027-05-17、关 2027-09-05 已确认，旺季 $24；6 个月位仅放至 2027-05-29（5/30 于 2026-11-30 23:00 北京时间放）；#96–#113 提前 7 天；夏季周六未开窗; 2026-12-03 复查：仍未开窗；南北两园分批结构已确认——南园 #64–#95 与 #116–#164 走 6 个月（2027-05-17–26 已可订）、#96–#113 走 7 天（NR），118–141 号 5/17–26 显示关闭；北园 #1–#35 走 6 个月（2027-05-17–26 已可订，01–06 号 X）、#36–#43 走 7 天（NR）；6/19 的 6 个月列 12-19 开; 2026-12-04 复查：仍未放；两档已确认 (#64-95、#116-164 6 个月，#96-113 7 天)；已放至 2027-06-03；季 5/17-9/5 (9/6 起闭园); 2026-12-05 复查：6/4 周五已放出，28 可订、30 已订、084 不可订；#96-113 仍 NR，#118-141 关闭；6/5 周六未放、今晚 23:00 北京时间放；季 5/17-9/5 2026-12-06 复查：6/5 周六首查 26 位（#64–95 档 13、#116–164 档 13；#96–113 7 天档仍 NR）；季 5/17–9/5；下一放出 6/6。 2026-12-07 复查：6/5 周六 26–23 位；6/6 42 位；季 5/17–9/5。 2026-12-08 复查：6/5 周六 23–21 位；6/6 42 位；季 5/17–9/5。",
   },
   {
     campId: 7,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "分批放票：6 个月/2 周/4 天三档；2027 年环对应关系待官方公布，首次现查以 Seasons and Fees 页为准；6 月档期 2026-12-19 起滚动开放；2026-11-30 复查（浏览器活页）：仍未开窗，已放至 2027-05-29；季 2027-05-18–09-30，$24；6/19 的 6 个月列 2026-12-19 开; 2026-12-03 复查：仍未开窗；分批放票三列均分已确认（6 个月/2 周/4 天），B/C 环 2027-05-18–27 已可订（6 个月列）、A 环 NR（后两列）；6/19 的 6 个月列 12-19 开；季 2027-05-18–09-29; 2026-12-04 复查：仍未放；三列分批已确认；已放至 2027-06-03；季 5/18-9/30; 2026-12-05 复查：6/4 周五已放出，18 可订 (B 环 36、37、41、43、44；C 环 55、58、60-63、65、67、68、70-73)，9 已订 (54、56、57、59、66、69、88、89、90)；A 环与其余仍 NR；6/5 周六未放、今晚 23:00 北京时间放；季 5/18-9/30 2026-12-06 复查：6/5 周六首查 17 位（B 环 36、37、44 号；C 环 56、58–63、65、68、70–73、89 号；A 环与其余仍 NR；分批按位块不按整环）；季 5/18–9/30/2027（NPS Conditions 页 2026-12-06 首次改为 2027 年版，季末 9/29→9/30）；下一放出 6/6。 2026-12-07 复查：6/5 周六 17–13 位（B/C 环共 27 位可订池）；6/6 18 位；季 5/18–9/30/2027。",
+    checkNote: "分批放票：6 个月/2 周/4 天三档；2027 年环对应关系待官方公布，首次现查以 Seasons and Fees 页为准；6 月档期 2026-12-19 起滚动开放；2026-11-30 复查（浏览器活页）：仍未开窗，已放至 2027-05-29；季 2027-05-18–09-30，$24；6/19 的 6 个月列 2026-12-19 开; 2026-12-03 复查：仍未开窗；分批放票三列均分已确认（6 个月/2 周/4 天），B/C 环 2027-05-18–27 已可订（6 个月列）、A 环 NR（后两列）；6/19 的 6 个月列 12-19 开；季 2027-05-18–09-29; 2026-12-04 复查：仍未放；三列分批已确认；已放至 2027-06-03；季 5/18-9/30; 2026-12-05 复查：6/4 周五已放出，18 可订 (B 环 36、37、41、43、44；C 环 55、58、60-63、65、67、68、70-73)，9 已订 (54、56、57、59、66、69、88、89、90)；A 环与其余仍 NR；6/5 周六未放、今晚 23:00 北京时间放；季 5/18-9/30 2026-12-06 复查：6/5 周六首查 17 位（B 环 36、37、44 号；C 环 56、58–63、65、68、70–73、89 号；A 环与其余仍 NR；分批按位块不按整环）；季 5/18–9/30/2027（NPS Conditions 页 2026-12-06 首次改为 2027 年版，季末 9/29→9/30）；下一放出 6/6。 2026-12-07 复查：6/5 周六 17–13 位（B/C 环共 27 位可订池）；6/6 18 位；季 5/18–9/30/2027。 2026-12-08 复查：6/5 周六 13–12 位（B/C 环共 27 位可订池）；6/6 18 位；季 5/18–9/29/2027。",
   },
   {
     campId: 6,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026 年受限、据地方指南关闭至 2027 年 2 月，首次现查在 Recreation.gov 页面核对 2027 夏季是否正常放号；2026-11-30 复查（浏览器活页）：仍未开窗，Seasons & Fees 页无窗口、无费率（“No Rates Available”）；预计 2027 年夏季重开、预订 2027 年春末/初夏上线; 2026-12-03 复查：仍未开窗；设施警示确认预计 2027 年夏季重开、预订仅于 2027 年春末/夏初上线，不走标准 12-19 窗口；季日期仍未定; 2026-12-04 复查：仍未放；设施警示确认预计 2027 年夏季重开、预订仅于 2027 年春末/夏初上线，不走标准 12-19 窗口；季日期仍未定; 2026-12-05 复查：仍未放；设施警示确认预计 2027 年夏季重开、预订仅于 2027 年春末/夏初上线，不走标准 12-19 窗口 2026-12-06 复查：仍未放；设施警示确认 2027 年夏季重开、预订春末/夏初上线。 2026-12-07 复查：仍未放；警示确认 2027 年夏季重开、预订春末/夏初上线。",
+    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026 年受限、据地方指南关闭至 2027 年 2 月，首次现查在 Recreation.gov 页面核对 2027 夏季是否正常放号；2026-11-30 复查（浏览器活页）：仍未开窗，Seasons & Fees 页无窗口、无费率（“No Rates Available”）；预计 2027 年夏季重开、预订 2027 年春末/初夏上线; 2026-12-03 复查：仍未开窗；设施警示确认预计 2027 年夏季重开、预订仅于 2027 年春末/夏初上线，不走标准 12-19 窗口；季日期仍未定; 2026-12-04 复查：仍未放；设施警示确认预计 2027 年夏季重开、预订仅于 2027 年春末/夏初上线，不走标准 12-19 窗口；季日期仍未定; 2026-12-05 复查：仍未放；设施警示确认预计 2027 年夏季重开、预订仅于 2027 年春末/夏初上线，不走标准 12-19 窗口 2026-12-06 复查：仍未放；设施警示确认 2027 年夏季重开、预订春末/夏初上线。 2026-12-07 复查：仍未放；警示确认 2027 年夏季重开、预订春末/夏初上线。 2026-12-08 复查：仍未放；无新的官方日期公告。",
   },
   {
     campId: 54,
     reason: "Recreation.gov 6 个月滚动放票中，5 月档期已开",
-    checkNote: "季 2027-05-21–09-18；2026-11-26 复查：5/26 今晨 07:00 放出、109 个可订（126、169、176 号已订；111、112 号不可订）；5/25 109 个（昨 110，123 号 Thetis Creek 新被订）；5/21 94 个、5/22 94 个、5/23 100 个、5/24 110 个可订（2026-11-24 计数，不变）；5/27 将于 2026-11-27 07:00 放出；6 月档期仍 2026-12-19 起滚动；9/25 季外；2026-11-30 复查：5/27、5/28、5/29 均已放出；5/29 周六 92 位可订（90 非 ADA；21 位已订含 Group Site A；28 位先到先得；111、112 号不可订）；系统实际 142 个单人位 + Group Site A，其中可订 112 个（此前“约 106 个单人位”有误）；费率 Standard $27/$54、Group $158；5/30 于 2026-11-30 23:00 北京时间放出; 2026-12-02 复查：5/31、6/1 均已放出（最新可订 6/1，111/113 位；6/2 未放）；5/31 109/113 位（001、128、Group Site A、169 已订）；5/29 周六 83/113 不变；下一放出 6/2; 2026-12-03 复查：6/2 已放出（111/113 位，最新可订 6/2；6/3、6/4 全部 NR）；5/29 周六 83/113、5/31 109/113、6/1 111/113 均不变；6/1、6/2 已订仅 167、169 号与 Group Site A，001、128 号自 6/1 起可订；下一放出 6/3; 2026-12-04 复查：6/3 已放出 (108/113 位；172、001、167、GROUP SITE A、169 已订)；5/29 83->82、6/1 111->110、6/2 111->110、5/31 109 不变；6/4 未放、今晚 23:00 北京时间放 (下轮查)；下一放出 6/4; 2026-12-05 复查：6/4 周五已放出 (107/113 位；001、020、172、167、169 已订)；5/29 82->81、6/3 108 不变；6/5 周六未放、今晚 23:00 北京时间放 (下轮查)；下一放出 6/5 2026-12-06 复查：6/5 周六首查 104/113 位（Group Site A、001、020、126、135、136、167、169、172 已订；新增已订 126、135、136）；下一放出 6/6；季 5/21–9/18；9/25 季外。 2026-12-07 复查：6/5 周六 104–101 位（新增已订 137 号；Group Site A 已订；先到先得 28 位；111、112 号 N/A）；6/6 新放出 104 位；季 5/21–9/18；9/25 季外；今晚 23:00 GMT+8 放 6/7。",
+    checkNote: "季 2027-05-21–09-18；2026-11-26 复查：5/26 今晨 07:00 放出、109 个可订（126、169、176 号已订；111、112 号不可订）；5/25 109 个（昨 110，123 号 Thetis Creek 新被订）；5/21 94 个、5/22 94 个、5/23 100 个、5/24 110 个可订（2026-11-24 计数，不变）；5/27 将于 2026-11-27 07:00 放出；6 月档期仍 2026-12-19 起滚动；9/25 季外；2026-11-30 复查：5/27、5/28、5/29 均已放出；5/29 周六 92 位可订（90 非 ADA；21 位已订含 Group Site A；28 位先到先得；111、112 号不可订）；系统实际 142 个单人位 + Group Site A，其中可订 112 个（此前“约 106 个单人位”有误）；费率 Standard $27/$54、Group $158；5/30 于 2026-11-30 23:00 北京时间放出; 2026-12-02 复查：5/31、6/1 均已放出（最新可订 6/1，111/113 位；6/2 未放）；5/31 109/113 位（001、128、Group Site A、169 已订）；5/29 周六 83/113 不变；下一放出 6/2; 2026-12-03 复查：6/2 已放出（111/113 位，最新可订 6/2；6/3、6/4 全部 NR）；5/29 周六 83/113、5/31 109/113、6/1 111/113 均不变；6/1、6/2 已订仅 167、169 号与 Group Site A，001、128 号自 6/1 起可订；下一放出 6/3; 2026-12-04 复查：6/3 已放出 (108/113 位；172、001、167、GROUP SITE A、169 已订)；5/29 83->82、6/1 111->110、6/2 111->110、5/31 109 不变；6/4 未放、今晚 23:00 北京时间放 (下轮查)；下一放出 6/4; 2026-12-05 复查：6/4 周五已放出 (107/113 位；001、020、172、167、169 已订)；5/29 82->81、6/3 108 不变；6/5 周六未放、今晚 23:00 北京时间放 (下轮查)；下一放出 6/5 2026-12-06 复查：6/5 周六首查 104/113 位（Group Site A、001、020、126、135、136、167、169、172 已订；新增已订 126、135、136）；下一放出 6/6；季 5/21–9/18；9/25 季外。 2026-12-07 复查：6/5 周六 104–101 位（新增已订 137 号；Group Site A 已订；先到先得 28 位；111、112 号 N/A）；6/6 新放出 104 位；季 5/21–9/18；9/25 季外；今晚 23:00 GMT+8 放 6/7。 2026-12-08 复查：6/5 周六 101–97 位（新增已订 101、102、123、130 号；Group Site A 已订；先到先得 28 位；111、112 号 N/A）；6/6 新放出 104 位；6/7 首查 106 位；季 5/21–9/18；9/25 季外；6/8 今晚 23:00 GMT+8 放。",
   },
   {
     campId: 55,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：仍未开窗，已放 2027-05-21–05-29；季 2027-05-21–09-11；Standard $36/$72、Group $100; 2026-12-04 复查：已用正确园 234501 (Snoqualmie River) 复核：标准 6 个月滚动、6/19 于 12-19 开、仍未放；团体 03 号 9/6-9 可订；12-03 查错园 (Malheur 10372562) 已纠正；费率以本次活页为准：标准 $36、团体 $72; 2026-12-05 复查：6/4 周五已放出，34 可订、03 号已订；6/5 周六未放 (03 号多晚已订除外)、今晚 23:00 北京时间放；季 5/21-9/11；团体 03 号 9/6-9 可订 2026-12-06 复查：6/5 周六首查 34 位、03 号已订（园号 234501 已确认）；季 5/21–9/11；下一放出 6/6。 2026-12-07 复查：6/5 周六 34–33 位；6/6 35 位；003 号异常：6/7–10 显示 Available、6/11–12 Reserved，与其余位 6/7 起 Not Yet Released 不同、未当作 6/7 可订；季 5/21–9/11。",
+    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：仍未开窗，已放 2027-05-21–05-29；季 2027-05-21–09-11；Standard $36/$72、Group $100; 2026-12-04 复查：已用正确园 234501 (Snoqualmie River) 复核：标准 6 个月滚动、6/19 于 12-19 开、仍未放；团体 03 号 9/6-9 可订；12-03 查错园 (Malheur 10372562) 已纠正；费率以本次活页为准：标准 $36、团体 $72; 2026-12-05 复查：6/4 周五已放出，34 可订、03 号已订；6/5 周六未放 (03 号多晚已订除外)、今晚 23:00 北京时间放；季 5/21-9/11；团体 03 号 9/6-9 可订 2026-12-06 复查：6/5 周六首查 34 位、03 号已订（园号 234501 已确认）；季 5/21–9/11；下一放出 6/6。 2026-12-07 复查：6/5 周六 34–33 位；6/6 35 位；003 号异常：6/7–10 显示 Available、6/11–12 Reserved，与其余位 6/7 起 Not Yet Released 不同、未当作 6/7 可订；季 5/21–9/11。 2026-12-08 复查：6/5 周六 33 位（与昨日一致）；6/6 35 位；003 号异常仍在：6/4–5 Reserved、6/6–10 Available、6/11–12 Reserved，未当作 6/7 放号。",
   },
   {
     campId: 56,
     reason: "Recreation.gov 6 个月窗口未开",
-    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：6 个月滚动已按 Seasons & Fees 页核实（非推断），已放 2027-05-18–05-29；季 2027-05-18–10-04；Standard $40、Walk To $35、Group $55/$50、Yurt $90；营位数三说并存（Recreation.gov 44 标准 + 9 walk-in + 3 yurt；TheDyrt 46 + 10 walk-in；FS 官网 46 + 8 walk-in），未裁定; 2026-12-03 复查：仍未开窗；标准 6 个月滚动、无特别公告；已开至至少 2027-05-27；A 环 001–023 多为先到先得，B 环、Hike-In、Yurt 可订；6/19 于 12-19 开; 2026-12-04 复查：个体位仍未放；已放至 2027-06-03；团体位 002/040/053 已可订 9 月 (更长窗口)；季 5/18-10/4；6/19 于 12-19 开; 2026-12-05 复查：6/4 周五已放出，40 可订、0 已订，18 先到先得 (006-023)；6/5 周六未放、今晚 23:00 北京时间放；团体位 002/040/053 已可订 9 月 2026-12-06 复查：6/5 40 位不变、0 已订，18 位先到先得（006–023）；季 5/18–10/4；团体位 002/040/053 已可订 9 月；下一放出 6/6。 2026-12-07 复查：6/5 周六 40–39 位（仅 031 号已订）；6/6 40 位；季 5/18–10/4。",
+    checkNote: "6 个月滚动（自然月到日，非 180 天）：6 月档期 2026-12-19 起、7 月 2027-01-03 起、8 月 2027-02-07 起、9 月 2027-03-04 起滚动开放，每天太平洋时间早 7 点放票；2026-11-30 复查：6 个月滚动已按 Seasons & Fees 页核实（非推断），已放 2027-05-18–05-29；季 2027-05-18–10-04；Standard $40、Walk To $35、Group $55/$50、Yurt $90；营位数三说并存（Recreation.gov 44 标准 + 9 walk-in + 3 yurt；TheDyrt 46 + 10 walk-in；FS 官网 46 + 8 walk-in），未裁定; 2026-12-03 复查：仍未开窗；标准 6 个月滚动、无特别公告；已开至至少 2027-05-27；A 环 001–023 多为先到先得，B 环、Hike-In、Yurt 可订；6/19 于 12-19 开; 2026-12-04 复查：个体位仍未放；已放至 2027-06-03；团体位 002/040/053 已可订 9 月 (更长窗口)；季 5/18-10/4；6/19 于 12-19 开; 2026-12-05 复查：6/4 周五已放出，40 可订、0 已订，18 先到先得 (006-023)；6/5 周六未放、今晚 23:00 北京时间放；团体位 002/040/053 已可订 9 月 2026-12-06 复查：6/5 40 位不变、0 已订，18 位先到先得（006–023）；季 5/18–10/4；团体位 002/040/053 已可订 9 月；下一放出 6/6。 2026-12-07 复查：6/5 周六 40–39 位（仅 031 号已订）；6/6 40 位；季 5/18–10/4。 2026-12-08 复查：6/5 周六 39 位（与昨日一致，仅 031 号已订）；6/6 40 位；季 5/18–10/4。置顶评价排序视图差异：TheDyrt 现置顶 Ryan M. Sep 30, 2026（计数仍 18）而非上轮记录的 Fraun P. 2026-09-19，未采为新，下轮看计数是否动到 19 再定。",
   },
   {
     campId: 50,
     reason: "BC Parks 3 个月滚动窗口未开",
-    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价。",
+    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价。 2026-12-08 复查：小红书/网页/官方路本轮无新评价；BC Parks 公告总数 792、最新条目 2026-12-04。",
   },
   {
     campId: 51,
     reason: "BC Parks 3 个月滚动窗口未开",
-    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价；步道报告仍 11-27。",
+    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价；步道报告仍 11-27。 2026-12-08 复查：小红书/网页/官方路本轮无新评价；步道报告仍 2026-11-27 版。",
   },
   {
     campId: 52,
     reason: "BC Parks 3 个月滚动窗口未开",
-    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价；煮水通知仍 11-13。",
+    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价；煮水通知仍 11-13。 2026-12-08 复查：小红书/网页/官方路本轮无新评价；煮水通知仍生效（Nov 13, 2026）。",
   },
   {
     campId: 53,
     reason: "BC Parks 3 个月滚动窗口未开",
-    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价；施工关闭 11-27 仍最新。",
+    checkNote: "6 月档期 2027-03-19 起、7 月 2027-04-03 起、8 月 2027-05-07 起、9 月 2027-06-04 起滚动开放，每天太平洋时间早 7 点放票 2026-12-07 复查：小红书/网页/官方路本轮无新评价；施工关闭 11-27 仍最新。 2026-12-08 复查：小红书/网页/官方路本轮无新评价；施工关闭 11-27 仍最新；53-xiaoyao 内容未确认（标题正文均空）为唯一内容层未闭环项。",
   },
   {
     campId: 10,
     reason: "每年 1 月 1 日开放当年预订",
-    checkNote: "CampLife 每年 1 月 1 日开放当年 2 月 1 日–10 月 31 日预订；可订位 16–39、50–68、71–73 号，其余先到先得 2026-12-07 复查：小红书/网页/官方路本轮无新评价；TheDyrt 仍 55 条/4.8 分。",
+    checkNote: "CampLife 每年 1 月 1 日开放当年 2 月 1 日–10 月 31 日预订；可订位 16–39、50–68、71–73 号，其余先到先得 2026-12-07 复查：小红书/网页/官方路本轮无新评价；TheDyrt 仍 55 条/4.8 分。 2026-12-08 复查：小红书/网页/官方路本轮无新评价；TheDyrt 仍 55 条/4.8 分。",
   },
   {
     campId: 2,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-26 复查：200–248 号段已证实不存在（live 系统仅 1–33、95–131 与 35–94 两环），本站旧条目已全部下架；活查可计位 6/19=42、6/26=63、7/3=24、7/10=51、7/17=15、7/24=33、8/7=39、8/14=3、8/21=65（9 个周末均有位，无订满）；逐号清单（1–131 编号）待明日浏览器轮重抓；2026-11-27 复查：活查每个周六 39–65 个可计位（1–131 环），站上条目缺失（11-26 误删 200–248 假环时整园条目被删）；逐号清单因会话压缩丢失未落盘，11-28 轮重抓后补加；2026-11-30 8/28 现查：202–248 号段 23 位（全水电：$51×11、$46×11、$41×1）可订、202 号已测到复核页——与 11-26“200–248 不存在”的结论直接冲突，以本次 cart 验证为准，11-26 结论待复核；1–131 环 8/28 未出现，下轮点 View more 确认; 2026-12-03 说明：米勒西尔瓦尼亚本轮浏览器任务 A 未覆盖（报告中无此园），站上条目仍缺失（仅 8/28 有 202–248 号段 18 位），下轮补查；另注意本站 2 号 checkNote 里混入 12-01 的 Mazama/Kachess 段落（错位粘贴，待清理、不影响条目）; 2026-12-04 复查 (浏览器任务 A，首次全量补查)：7/10、7/17、7/24、8/7、8/21 新有位 (3/1/2/7/3 位，条目已加)；8/28 18->15 (212、220、246 已订)；6/19、6/26、7/3、8/14 订满 (记入 soldOutWeekends)；200-248 环全水电 2026-12-05 复查：6/19 订满（实核无位），6/26、7/3 仅 229 号 ADA-only（仍按订满；针对性复查已确认 7/3 229 号 Restrictions、230 号不可订）；7/10 与站上一致（220、230、248 号）；9/4 首查 10 位（230 号 $51、237–244 号，229 号 ADA-only 未列）；9/11、9/18、9/25 搜索显示有位、窗口未开，待放号后现查；7/31 订满。 2026-12-06 复查：6/19、7/31、8/14 订满；6/26、7/3 仅 229 号 ADA-only（仍按订满）；9/4 9→8 位（242 号已订；229 号 ADA-only 未列）；soldOutWeekends 已补记 6/19、6/26、7/3、7/31、8/14（12-04 轮称已记入、实际为空，已恢复）；checkNote 里错位的 12-01 Mazama/Kachess 段落已清理（Kachess 113 位总数已在 54 号有记；Mazama 215/94 结构口径已移回 23 号）。 2026-12-07 复查：7/10 248 号已订、227 号退订回补（227 号费率按同环 220 号样例 $46、未逐号核对）；8/7 243 号退订回补（水电 $51）；9/4 与站上一致（8 位）。",
+    checkNote: "2026-11-26 复查：200–248 号段已证实不存在（live 系统仅 1–33、95–131 与 35–94 两环），本站旧条目已全部下架；活查可计位 6/19=42、6/26=63、7/3=24、7/10=51、7/17=15、7/24=33、8/7=39、8/14=3、8/21=65（9 个周末均有位，无订满）；逐号清单（1–131 编号）待明日浏览器轮重抓；2026-11-27 复查：活查每个周六 39–65 个可计位（1–131 环），站上条目缺失（11-26 误删 200–248 假环时整园条目被删）；逐号清单因会话压缩丢失未落盘，11-28 轮重抓后补加；2026-11-30 8/28 现查：202–248 号段 23 位（全水电：$51×11、$46×11、$41×1）可订、202 号已测到复核页——与 11-26“200–248 不存在”的结论直接冲突，以本次 cart 验证为准，11-26 结论待复核；1–131 环 8/28 未出现，下轮点 View more 确认; 2026-12-03 说明：米勒西尔瓦尼亚本轮浏览器任务 A 未覆盖（报告中无此园），站上条目仍缺失（仅 8/28 有 202–248 号段 18 位），下轮补查；另注意本站 2 号 checkNote 里混入 12-01 的 Mazama/Kachess 段落（错位粘贴，待清理、不影响条目）; 2026-12-04 复查 (浏览器任务 A，首次全量补查)：7/10、7/17、7/24、8/7、8/21 新有位 (3/1/2/7/3 位，条目已加)；8/28 18->15 (212、220、246 已订)；6/19、6/26、7/3、8/14 订满 (记入 soldOutWeekends)；200-248 环全水电 2026-12-05 复查：6/19 订满（实核无位），6/26、7/3 仅 229 号 ADA-only（仍按订满；针对性复查已确认 7/3 229 号 Restrictions、230 号不可订）；7/10 与站上一致（220、230、248 号）；9/4 首查 10 位（230 号 $51、237–244 号，229 号 ADA-only 未列）；9/11、9/18、9/25 搜索显示有位、窗口未开，待放号后现查；7/31 订满。 2026-12-06 复查：6/19、7/31、8/14 订满；6/26、7/3 仅 229 号 ADA-only（仍按订满）；9/4 9→8 位（242 号已订；229 号 ADA-only 未列）；soldOutWeekends 已补记 6/19、6/26、7/3、7/31、8/14（12-04 轮称已记入、实际为空，已恢复）；checkNote 里错位的 12-01 Mazama/Kachess 段落已清理（Kachess 113 位总数已在 54 号有记；Mazama 215/94 结构口径已移回 23 号）。 2026-12-07 复查：7/10 248 号已订、227 号退订回补（227 号费率按同环 220 号样例 $46、未逐号核对）；8/7 243 号退订回补（水电 $51）；9/4 与站上一致（8 位）。 2026-12-08 复查：8/7 243 号已订；其余周末与站上一致。",
     soldOutWeekends: ["2027-06-19", "2027-06-26", "2027-07-03", "2027-07-31", "2027-08-14"],
   },
   {
     campId: 9,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：与站上大体一致；7/3 仅 Loop B、8/7 仅 Loop A，其余周末 A、B 环均有位；7/24、8/21 各减 Loop B 59 号；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：15 位可订（A 区 6、B 区 9），B 区 64 号已测到复核页；本次所列“水电”位浏览器标为仅供电（Electric），站内措辞待统核；2026-11-30 7 园复核：7/3、8/7 订满；B 环 44–50 号为步行帐篷位/圆顶小屋、不可订 RV（已从各周末条目删除）；本次所列“水电”位浏览器标为仅供电（Electric），站内措辞待统核；逐号清单已按本次现查全量更新; 2026-12-01 复查：Loop A 14、15 号细查确认仅供电（Electric Hook-ups，30 Amps，$51，无水接驳），站上全部“水电”标签已统核为“供电”（Loop B 同园仅供电口径，11-30 8/28 现查亦同）；7/3、8/7 订满不变; 2026-12-03 复查（浏览器任务 A）：6/19 9→7、6/26 6→5、7/10 7→5、7/24 5→4、8/21 8→5、8/28 15→14（均按 live 全量更新）；7/17、8/14 与站上一致；7/3、8/7 仍订满；Loop A 1 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/24 Loop A 15、Loop B 43 已订，新增 58、60 号 (总数不变)；其余与站上一致；7/3、8/7 仍订满；Loop A 1 号 ADA-only 不计 2026-12-05 复查：7/3、8/7 订满；其余周末 A/B 环有位；9/4 首查 11 位（A 环 10、12–15 号，B 环 35–38、58 号；1 号 ADA-only 未列）；9/11、9/18、9/25 搜索显示 A/B 环有位、窗口未开，待放号后现查；7/31 A/B 环均有位（替补周末、无条目）。 2026-12-06 复查：9/4 与站上一致（A 10、12–15 号、B 35–38、58 号；1 号 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Loops A、B 有位”及站上条目矛盾（9 园同日全满不可信，疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3、8/7 订满。 2026-12-07 复查：8/7 退订回补 Loop B 38、43、58、62 号（条目已加、8/7 已从 soldOutWeekends 移除）；8/14 退订回补 Loop B 58、61、62 号；8/28 Loop A 5 号已订；9/4 Loop B 36、37 号已订。",
-    soldOutWeekends: ["2027-07-03"],
+    checkNote: "2026-11-24 复查：与站上大体一致；7/3 仅 Loop B、8/7 仅 Loop A，其余周末 A、B 环均有位；7/24、8/21 各减 Loop B 59 号；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：15 位可订（A 区 6、B 区 9），B 区 64 号已测到复核页；本次所列“水电”位浏览器标为仅供电（Electric），站内措辞待统核；2026-11-30 7 园复核：7/3、8/7 订满；B 环 44–50 号为步行帐篷位/圆顶小屋、不可订 RV（已从各周末条目删除）；本次所列“水电”位浏览器标为仅供电（Electric），站内措辞待统核；逐号清单已按本次现查全量更新; 2026-12-01 复查：Loop A 14、15 号细查确认仅供电（Electric Hook-ups，30 Amps，$51，无水接驳），站上全部“水电”标签已统核为“供电”（Loop B 同园仅供电口径，11-30 8/28 现查亦同）；7/3、8/7 订满不变; 2026-12-03 复查（浏览器任务 A）：6/19 9→7、6/26 6→5、7/10 7→5、7/24 5→4、8/21 8→5、8/28 15→14（均按 live 全量更新）；7/17、8/14 与站上一致；7/3、8/7 仍订满；Loop A 1 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/24 Loop A 15、Loop B 43 已订，新增 58、60 号 (总数不变)；其余与站上一致；7/3、8/7 仍订满；Loop A 1 号 ADA-only 不计 2026-12-05 复查：7/3、8/7 订满；其余周末 A/B 环有位；9/4 首查 11 位（A 环 10、12–15 号，B 环 35–38、58 号；1 号 ADA-only 未列）；9/11、9/18、9/25 搜索显示 A/B 环有位、窗口未开，待放号后现查；7/31 A/B 环均有位（替补周末、无条目）。 2026-12-06 复查：9/4 与站上一致（A 10、12–15 号、B 35–38、58 号；1 号 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Loops A、B 有位”及站上条目矛盾（9 园同日全满不可信，疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3、8/7 订满。 2026-12-07 复查：8/7 退订回补 Loop B 38、43、58、62 号（条目已加、8/7 已从 soldOutWeekends 移除）；8/14 退订回补 Loop B 58、61、62 号；8/28 Loop A 5 号已订；9/4 Loop B 36、37 号已订。 2026-12-08 复查：8/7 已订满（Loop B 38、43、58、62 号均已订，条目已删、8/7 已记入 soldOutWeekends）；8/14 Loop B 58、61、62 号已订；8/21 Loop A 16 号已订；9/4 Loop B 35 号已订。TheDyrt 计数 23–27（+4），工作假说为旧重复 listing并入主计数，未证实、只记录。",
+    soldOutWeekends: ["2027-07-03", "2027-08-07"],
   },
   {
     campId: 16,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-23 复查：与站上一致；6/19、6/26、7/10、7/17、7/24、8/21 有位；7/3、8/7、8/14 订满；A 区 7–10、21–25、101–110 号 2027 春夏须 2027-04-01 7:00 起订，D 区不可订；北防波堤 2027-01-01–2029-11-30 关闭；2026-11-26 复查：活查可计位 6/19=2、7/10=3、7/17=1、8/21=1（站上 3、3、1、1；6/19 少 1 位、逐号待核）；A/D 环当前系统显示 Non-Reservable，仅 B/C 环可订（站上条目均为 B/C 环，一致）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：6/19 park 级 'No Available Sites' 下点 View more 后现出 Site B、C 有位（方法发现：park 级空位提示可能藏环）；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核; 2026-12-01 复查：6/19 仅余 B 95（$43 无接驳，站上原 $51 水电已纠正）、C 133（$43），153 号已订走（解决 11-26“6/19 活查 2 位 vs 站上 3 位”之差）；7/10 拆行：69 号 $51 水电、93/94 号 $43 无接驳（站上原三位同列 $51 水电已纠正）；8/21 真订满（154 号已订走，条目已删、记入 soldOutWeekends）；8/28 View more 深度验证真订满（C 环 121–125 均 Unavailable，A/B/D 环 Non-Reservable）；7/3、8/7、8/14、8/28 订满不变; 2026-12-02 复查：8/21 仍订满、无退订; 2026-12-03 复查（浏览器任务 A）：8/7 非订满（Loop B 69 号 $51 水电，已加条目并从 soldOutWeekends 移除）；7/3、8/14、8/21、8/28 仍订满；6/19、6/26、7/10、7/17、7/24 与站上一致; 2026-12-04 复查 (浏览器任务 A)：8/7 新订满 (69 号已订，条目已删、记入 soldOutWeekends；12-03 刚报的取消位已被订走)；其余订满周末仍订满；6/19、6/26、7/10、7/17、7/24 与站上一致 2026-12-05 复查：7/31、8/7、8/14、8/21、8/28 订满；9/4 订满（已记入 soldOutWeekends）；9/11 搜索显示 124 位（A 29、B 36、C 59，禁订位未出现）、窗口未开，待 12-11 放号后现查；9/18、9/25 搜索显示各环有位、窗口未开。 2026-12-06 复查：9/4 与站上一致（C 21、24–26、30 号、B 5、7、10–12、15、17 号）；6/26 本轮环路筛查显示订满，与 12-05“Loops B、C 有位”矛盾（疑为本轮 6/26 单日筛查误差），下轮针对性复核 6/26；7/31、8/7、8/14、8/21、8/28、9/4 订满。 2026-12-07 复查：与站上一致，无变化；7–10、21–25、101–110 号位 2027 年春夏禁订、2027-04-01 07:00 PT 起放，North Jetty 2027-01-01 至 2029-11-30 关闭。",
+    checkNote: "2026-11-23 复查：与站上一致；6/19、6/26、7/10、7/17、7/24、8/21 有位；7/3、8/7、8/14 订满；A 区 7–10、21–25、101–110 号 2027 春夏须 2027-04-01 7:00 起订，D 区不可订；北防波堤 2027-01-01–2029-11-30 关闭；2026-11-26 复查：活查可计位 6/19=2、7/10=3、7/17=1、8/21=1（站上 3、3、1、1；6/19 少 1 位、逐号待核）；A/D 环当前系统显示 Non-Reservable，仅 B/C 环可订（站上条目均为 B/C 环，一致）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：6/19 park 级 'No Available Sites' 下点 View more 后现出 Site B、C 有位（方法发现：park 级空位提示可能藏环）；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核; 2026-12-01 复查：6/19 仅余 B 95（$43 无接驳，站上原 $51 水电已纠正）、C 133（$43），153 号已订走（解决 11-26“6/19 活查 2 位 vs 站上 3 位”之差）；7/10 拆行：69 号 $51 水电、93/94 号 $43 无接驳（站上原三位同列 $51 水电已纠正）；8/21 真订满（154 号已订走，条目已删、记入 soldOutWeekends）；8/28 View more 深度验证真订满（C 环 121–125 均 Unavailable，A/B/D 环 Non-Reservable）；7/3、8/7、8/14、8/28 订满不变; 2026-12-02 复查：8/21 仍订满、无退订; 2026-12-03 复查（浏览器任务 A）：8/7 非订满（Loop B 69 号 $51 水电，已加条目并从 soldOutWeekends 移除）；7/3、8/14、8/21、8/28 仍订满；6/19、6/26、7/10、7/17、7/24 与站上一致; 2026-12-04 复查 (浏览器任务 A)：8/7 新订满 (69 号已订，条目已删、记入 soldOutWeekends；12-03 刚报的取消位已被订走)；其余订满周末仍订满；6/19、6/26、7/10、7/17、7/24 与站上一致 2026-12-05 复查：7/31、8/7、8/14、8/21、8/28 订满；9/4 订满（已记入 soldOutWeekends）；9/11 搜索显示 124 位（A 29、B 36、C 59，禁订位未出现）、窗口未开，待 12-11 放号后现查；9/18、9/25 搜索显示各环有位、窗口未开。 2026-12-06 复查：9/4 与站上一致（C 21、24–26、30 号、B 5、7、10–12、15、17 号）；6/26 本轮环路筛查显示订满，与 12-05“Loops B、C 有位”矛盾（疑为本轮 6/26 单日筛查误差），下轮针对性复核 6/26；7/31、8/7、8/14、8/21、8/28、9/4 订满。 2026-12-07 复查：与站上一致，无变化；7–10、21–25、101–110 号位 2027 年春夏禁订、2027-04-01 07:00 PT 起放，North Jetty 2027-01-01 至 2029-11-30 关闭。 2026-12-08 复查：6/26 C 142 号已订；未在禁订范围出现可订位；7–10、21–25、101–110 号位 2027 年春夏禁订、2027-04-01 07:00 PT 起放，North Jetty 2027-01-01 至 2029-11-30 关闭。",
     soldOutWeekends: ["2027-07-03", "2027-08-14", "2027-08-21", "2027-08-28", "2027-08-07", "2027-09-04"],
   },
   {
     campId: 40,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：6/26、7/10、7/17、7/24、8/7、8/14、8/21 有位；6/19、7/3 订满；Loop A 2、3、4、26 号（7/17）与 Loop B 35 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Loop A 2、3、4、26、Loop B 35 号；2026-11-26 复查：活查可计位 7/10=9、7/17=9（站上 7、9；7/10 少 2 位、逐号待核；早先 10 位 Site B 清单已证实无法复现、不得采用）；逐号清单待明日浏览器轮重抓；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/19、7/3 订满（View more 核实）；B 36 号 ADA-only（7/10、8/14、8/21 核实）；7/10 的 A 环由 $43 改为 $37、8/7 的 B 环由 $56 改为 $51（以本次现查价为准）；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：54 位可订（Loop A 14 位、Loop B 10 位、Loop C 30 位；1 号 $37 无接驳、29 号 $51 全接驳、60 号 $46 水电已核实；Loop A 未展开位按 $37、Loop B 未展开位按 $51 全接驳、Loop C 未展开位按 $46 水电暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：6/19 非订满（Loop A 1 号，已加条目并从 soldOutWeekends 移除）；7/17 9→11、7/24 2→3、8/7 8→11、8/21 15→14（A 13 已订）、8/28 54→52（B 34、36 已订；A 22、25 与 C 67、69、73、86 号费率修正）；7/10、6/26、8/14 与站上一致；7/3 仍订满；B 36 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/24 3->8 (新增 2、24、32、39、53 号)；8/7 11->10 (55 号已订)、8/28 52->46 (2、29-32、57 号已订)；其余与站上一致；7/3 仍订满；B 36 号 ADA-only 不计 2026-12-05 复查：7/3 订满；其余周末各环有位；9/4 首查 Loop A 1–3、5、20、21、23–27 号（1 号无接驳 $37 已核，24、25 号 $43；36 号 ADA-only 未列），B/C 环无位；9/11、9/18、9/25 搜索显示各环有位、窗口未开，待放号后现查；7/31 A、C 环有位（替补周末、无条目）。 2026-12-06 复查：9/4 与站上一致（A 环 11 位，B 环 36 号 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Loop C 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3 订满。 2026-12-07 复查：7/24 Loop A 24 号、Loop B 53 号已订，Loop A 3、5、13、19、21 号退订回补（13、19 号费率按环路样例、未逐号核对）；8/7 Loop B 34 号已订、Loop A 27 号退订回补；8/21 Loop A 10、11 号已订；8/28 Loop B 35 号、Loop C 60、80、82、92 号已订。",
+    checkNote: "2026-11-24 复查：6/26、7/10、7/17、7/24、8/7、8/14、8/21 有位；6/19、7/3 订满；Loop A 2、3、4、26 号（7/17）与 Loop B 35 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Loop A 2、3、4、26、Loop B 35 号；2026-11-26 复查：活查可计位 7/10=9、7/17=9（站上 7、9；7/10 少 2 位、逐号待核；早先 10 位 Site B 清单已证实无法复现、不得采用）；逐号清单待明日浏览器轮重抓；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/19、7/3 订满（View more 核实）；B 36 号 ADA-only（7/10、8/14、8/21 核实）；7/10 的 A 环由 $43 改为 $37、8/7 的 B 环由 $56 改为 $51（以本次现查价为准）；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：54 位可订（Loop A 14 位、Loop B 10 位、Loop C 30 位；1 号 $37 无接驳、29 号 $51 全接驳、60 号 $46 水电已核实；Loop A 未展开位按 $37、Loop B 未展开位按 $51 全接驳、Loop C 未展开位按 $46 水电暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：6/19 非订满（Loop A 1 号，已加条目并从 soldOutWeekends 移除）；7/17 9→11、7/24 2→3、8/7 8→11、8/21 15→14（A 13 已订）、8/28 54→52（B 34、36 已订；A 22、25 与 C 67、69、73、86 号费率修正）；7/10、6/26、8/14 与站上一致；7/3 仍订满；B 36 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/24 3->8 (新增 2、24、32、39、53 号)；8/7 11->10 (55 号已订)、8/28 52->46 (2、29-32、57 号已订)；其余与站上一致；7/3 仍订满；B 36 号 ADA-only 不计 2026-12-05 复查：7/3 订满；其余周末各环有位；9/4 首查 Loop A 1–3、5、20、21、23–27 号（1 号无接驳 $37 已核，24、25 号 $43；36 号 ADA-only 未列），B/C 环无位；9/11、9/18、9/25 搜索显示各环有位、窗口未开，待放号后现查；7/31 A、C 环有位（替补周末、无条目）。 2026-12-06 复查：9/4 与站上一致（A 环 11 位，B 环 36 号 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Loop C 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3 订满。 2026-12-07 复查：7/24 Loop A 24 号、Loop B 53 号已订，Loop A 3、5、13、19、21 号退订回补（13、19 号费率按环路样例、未逐号核对）；8/7 Loop B 34 号已订、Loop A 27 号退订回补；8/21 Loop A 10、11 号已订；8/28 Loop B 35 号、Loop C 60、80、82、92 号已订。 2026-12-08 复查：7/24 Loop B 39 号已订；其余周末与站上一致。",
     soldOutWeekends: ["2027-07-03"],
   },
   {
     campId: 41,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：与站上大体一致；仅 8/7、8/14 有位；其余 7 个周末 Non-Reservable（按订满处理）；8/7 减 30 号；2026-11-26 复查：8/7 首次有位、活查 2 位（站上仅 6 号 1 位，新增 1 位号数待核）；8/14 活查 1 位（站上 2 号，号数待核）；其余 7 个周末 Non-Reservable（按订满处理）；2026-11-27 复查：6/19、6/26、7/3、7/10、7/24、8/21 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17 现查有位 16 号（$43 无接驳），已从订满名单移除并加条目；8/7 新增 30 号（$51 水电）已加；8/14 2 号在位；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 View more 复核：6/19、6/26、7/3、7/10、7/24、8/21 六个日期真订满（全园仅 Campground 一区、Non-Reservable），无隐藏位; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：12 位可订（1 号 $37 无接驳已核实；3、4、7、9 号费率未逐位展开、按 $37 暂记；22 号按 $51 水电暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/17 16 号已订，条目已删、记入 soldOutWeekends；8/7、8/14 的 2、6 号实为 $37 无接驳（站上 $46 水电已纠正）；8/28 12→13（4、9 号已订，新增 26、27、35 号；21、22 号实为 $43 无接驳、8 号 $37、23 号 $43）；其余订满周末仍订满；41 凯西堡 / 42 伊贝堡编号已核对无误（上轮提问方把 42 号错标为凯西堡，站内数据本身无错）; 2026-12-04 复查 (浏览器任务 A)：各周末均与站上一致、无变化；6/19、6/26、7/3、7/10、7/17、7/24、8/21 仍订满 2026-12-05 复查：6/19–7/24、8/21 订满；9/4 订满（已记入 soldOutWeekends）；8/28 与站上一致（13 位）；9/11 搜索显示 31 位、9/18、9/25 各 33 位，窗口未开，待放号后现查；7/31 现 15、27、28 号（替补周末、无条目）。 2026-12-06 复查：9/4 仍订满；6/19–7/24、8/21 订满；8/7、8/14、8/28 有位；7/31 有位（替补周末、无条目）。 2026-12-07 复查：8/28 21 号已订；其余周末与站上一致。",
+    checkNote: "2026-11-24 复查：与站上大体一致；仅 8/7、8/14 有位；其余 7 个周末 Non-Reservable（按订满处理）；8/7 减 30 号；2026-11-26 复查：8/7 首次有位、活查 2 位（站上仅 6 号 1 位，新增 1 位号数待核）；8/14 活查 1 位（站上 2 号，号数待核）；其余 7 个周末 Non-Reservable（按订满处理）；2026-11-27 复查：6/19、6/26、7/3、7/10、7/24、8/21 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17 现查有位 16 号（$43 无接驳），已从订满名单移除并加条目；8/7 新增 30 号（$51 水电）已加；8/14 2 号在位；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 View more 复核：6/19、6/26、7/3、7/10、7/24、8/21 六个日期真订满（全园仅 Campground 一区、Non-Reservable），无隐藏位; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：12 位可订（1 号 $37 无接驳已核实；3、4、7、9 号费率未逐位展开、按 $37 暂记；22 号按 $51 水电暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/17 16 号已订，条目已删、记入 soldOutWeekends；8/7、8/14 的 2、6 号实为 $37 无接驳（站上 $46 水电已纠正）；8/28 12→13（4、9 号已订，新增 26、27、35 号；21、22 号实为 $43 无接驳、8 号 $37、23 号 $43）；其余订满周末仍订满；41 凯西堡 / 42 伊贝堡编号已核对无误（上轮提问方把 42 号错标为凯西堡，站内数据本身无错）; 2026-12-04 复查 (浏览器任务 A)：各周末均与站上一致、无变化；6/19、6/26、7/3、7/10、7/17、7/24、8/21 仍订满 2026-12-05 复查：6/19–7/24、8/21 订满；9/4 订满（已记入 soldOutWeekends）；8/28 与站上一致（13 位）；9/11 搜索显示 31 位、9/18、9/25 各 33 位，窗口未开，待放号后现查；7/31 现 15、27、28 号（替补周末、无条目）。 2026-12-06 复查：9/4 仍订满；6/19–7/24、8/21 订满；8/7、8/14、8/28 有位；7/31 有位（替补周末、无条目）。 2026-12-07 复查：8/28 21 号已订；其余周末与站上一致。 2026-12-08 复查：8/28 23 号已订；其余周末与站上一致。",
     soldOutWeekends: ["2027-06-19", "2027-06-26", "2027-07-03", "2027-07-10", "2027-07-24", "2027-08-21", "2027-07-17", "2027-09-04"],
   },
   {
     campId: 42,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：与站上大体一致；9 个周末均有位；6/26 减 47 号、7/24 减 22 号；2026-11-26 复查：活查可计位 7/17=5、7/24=3（站上 6、2；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：9 个周末均有位（1–20 位）；7 号 ADA-only（6/26、7/03、7/17、7/24、8/07、8/14、8/21 均核实）；6/19 的 20、27 号不适合带滑出仓的房车/拖车（本车无滑出仓，可订）；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：35 位可订（3 号详情面板未渲染费率/接驳；未展开位按 $37 无接驳暂记）；8/28 已从订满名单移除并加条目; 2026-12-02 复查：8/28 费率/接驳已按 live 全量修正——3 号实为水电 $51（20/30/50A、ADA Accessible），与 21 号同列；18 号应为 $43（站上原 $37 有误）；7 号已不在可订列表（移除）；9–14 号为 walk-in；34 位总数（站上原 35 位，差 1 位即 7 号）; 2026-12-03 复查（浏览器任务 A）：7/17 4→3（50 号已订）、7/24 1→5、8/7 费率修正（8 号实为 $37）、8/21 20→19（32 号已订）、8/28 34→28（9–14 号为 walk-in、不可网订，已删）；其余周末与站上一致；7 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：8/7 8->6 (5、50 号已订；8 号费率 $37->$43)、8/28 28->25 (33、35、36 号已订)；其余与站上一致；7 号 ADA-only 不计 2026-12-05 复查：6/19–8/28 每周六主营地均有位；9/4 首查 30 位（3 号水电 $51 已核）；9/11、9/18、9/25 搜索显示主营地有位、窗口未开，待放号后现查；7/31 主营地有位（替补周末、无条目）。 2026-12-06 复查：9/4 30→28 位（3、6 号已订）；6/26 本轮环路筛查显示订满，与 12-05“每周六主营地均有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；其余周末有位。 2026-12-07 复查：7/24 42 号已订；8/14 15 号已订；9/4 7 号已订。",
+    checkNote: "2026-11-24 复查：与站上大体一致；9 个周末均有位；6/26 减 47 号、7/24 减 22 号；2026-11-26 复查：活查可计位 7/17=5、7/24=3（站上 6、2；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：9 个周末均有位（1–20 位）；7 号 ADA-only（6/26、7/03、7/17、7/24、8/07、8/14、8/21 均核实）；6/19 的 20、27 号不适合带滑出仓的房车/拖车（本车无滑出仓，可订）；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：35 位可订（3 号详情面板未渲染费率/接驳；未展开位按 $37 无接驳暂记）；8/28 已从订满名单移除并加条目; 2026-12-02 复查：8/28 费率/接驳已按 live 全量修正——3 号实为水电 $51（20/30/50A、ADA Accessible），与 21 号同列；18 号应为 $43（站上原 $37 有误）；7 号已不在可订列表（移除）；9–14 号为 walk-in；34 位总数（站上原 35 位，差 1 位即 7 号）; 2026-12-03 复查（浏览器任务 A）：7/17 4→3（50 号已订）、7/24 1→5、8/7 费率修正（8 号实为 $37）、8/21 20→19（32 号已订）、8/28 34→28（9–14 号为 walk-in、不可网订，已删）；其余周末与站上一致；7 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：8/7 8->6 (5、50 号已订；8 号费率 $37->$43)、8/28 28->25 (33、35、36 号已订)；其余与站上一致；7 号 ADA-only 不计 2026-12-05 复查：6/19–8/28 每周六主营地均有位；9/4 首查 30 位（3 号水电 $51 已核）；9/11、9/18、9/25 搜索显示主营地有位、窗口未开，待放号后现查；7/31 主营地有位（替补周末、无条目）。 2026-12-06 复查：9/4 30→28 位（3、6 号已订）；6/26 本轮环路筛查显示订满，与 12-05“每周六主营地均有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；其余周末有位。 2026-12-07 复查：7/24 42 号已订；8/14 15 号已订；9/4 7 号已订。 2026-12-08 复查：8/7 8、41 号已订；9/4 16、38 号已订；RV LIFE 已定位：Port Angeles 区域列表显示 18 条、9.0。",
     soldOutWeekends: [],
   },
   {
     campId: 43,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-25 复查：8/21 新增 50、52–60、65、70 号（53 号已核实：全接驳 20/30A、$46、非 ADA、pull-thru、76 英尺垫；52–60 环与 70 号接驳/费用按站上历史口径恢复）；2026-11-25 新增位未逐号核对接驳/ADA；拉腊比 2026 年 10 月重编过号（53 号原为 T2）；6/19 仅园级有位、未逐号核对；53–62 号环此前多周末被订走；82–85 号按 W 系列模式视为 walk-in、不计；2026-11-26 复查：活查可计位 6/19=52、6/26=47、7/3=51、7/10=14、7/17=47、7/24=45、8/7=56、8/14=58、8/21=58（站上 42、35、40、15、45、37、47、48、61）；8/21 全接驳位已核实：54、56、57、59、60 号 $46（20/30A pull-thru），55、58 号 $46（20/30/50A pull-thru），70 号 $51（20/30A back-in Premium），53 号 $46（20/30A、非 ADA、pull-thru、76 英尺垫）；8/21 排除位 50、65 号 ADA-only 已删，另有 1 位被排除、身份待核；逐号清单待明日浏览器轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；尽管 2026-09-15 至 2027-06-15 换水管关闭后已重开; 2026-12-01 复查：10 个周末逐号全量更新（见各周末条目）；8/28 View more 核实——园级“No Available Sites”是错的：62 位 live 列出，计入 53 位（79–85 号步行位按既有口径不计；50、65 号 11-26 曾判定 ADA-only，本轮 live 仍列出、ADA 属性待下轮逐号核实）；43 号费率冲突：本站 $37、12-01 抽查显示 $31 Economy，待下轮按位核实；8/28 已从订满名单移除并加条目; 2026-12-02 复查：43 号 8/28 已核实 $31 Economy（本站原 $37 有误；其余周末 43 号费率待逐周末核实）；50、65 号逐号核实均为 ADA-only（50 号 $31 Economy 无接驳、65 号 $51 Basic 全接驳 20/30A、原 T14），一般露营者不可订，11-26 排除正确；8/28 live 60 位、计入 53 位不变（79–85 步行位不计）; 2026-12-03 复查（浏览器任务 A，全量重抓）：52–62、65–77 号为 2026-10 重编号的原 T 位（此前站上无此号段）；1–16 号各周末均未出现（已订/不可订）；7/10 真订满（15 位全无），条目已删、记入 soldOutWeekends；30–33 号费率 $37→$43 已修正；6/19 43→21、6/26 35→17、7/3 39→18、7/17 43→18、7/24 37→20、8/7 46→23、8/14 48→23、8/21 49→27、8/28 53→30；50、65 号 ADA-only 不计；18 号详情仅列帐篷/Van-Camper、RV 搜索仍出现，按搜索口径计入; 2026-12-04 复查 (浏览器任务 A)：7/3 18->17 (34 号已订)、8/21 27->26 (72 号已订)；其余与站上一致；7/10 仍订满；50、65 号 ADA-only 不计 2026-12-05 复查：7/10 订满；其余周末有位；9/4 首查 29 位（18 号无接驳 $37 已核）；9/11 搜索显示有位、窗口未开，待放号后现查；9/18、9/25 季外先到先得、不可网订；7/31 有位（替补周末、无条目）。 2026-12-06 复查：9/4 与站上一致（29 位）；T1–T26、W2–W8 在 RV/Trailer ≤20 英尺搜索中无一出现为可订，仅 Main Campground 纯数字位可订，原因是 2026-10 重编号（52–62、65–77 号为原 T 位，65 号即原 T14），园页仍列 T14 是旧号残留；6/26 本轮环路筛查显示订满，与 12-05“Main Campground 每周六有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/10 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：7/3 35 号已订；8/14 30、64 号已订；9/4 31、62、65 号已订。",
+    checkNote: "2026-11-25 复查：8/21 新增 50、52–60、65、70 号（53 号已核实：全接驳 20/30A、$46、非 ADA、pull-thru、76 英尺垫；52–60 环与 70 号接驳/费用按站上历史口径恢复）；2026-11-25 新增位未逐号核对接驳/ADA；拉腊比 2026 年 10 月重编过号（53 号原为 T2）；6/19 仅园级有位、未逐号核对；53–62 号环此前多周末被订走；82–85 号按 W 系列模式视为 walk-in、不计；2026-11-26 复查：活查可计位 6/19=52、6/26=47、7/3=51、7/10=14、7/17=47、7/24=45、8/7=56、8/14=58、8/21=58（站上 42、35、40、15、45、37、47、48、61）；8/21 全接驳位已核实：54、56、57、59、60 号 $46（20/30A pull-thru），55、58 号 $46（20/30/50A pull-thru），70 号 $51（20/30A back-in Premium），53 号 $46（20/30A、非 ADA、pull-thru、76 英尺垫）；8/21 排除位 50、65 号 ADA-only 已删，另有 1 位被排除、身份待核；逐号清单待明日浏览器轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；尽管 2026-09-15 至 2027-06-15 换水管关闭后已重开; 2026-12-01 复查：10 个周末逐号全量更新（见各周末条目）；8/28 View more 核实——园级“No Available Sites”是错的：62 位 live 列出，计入 53 位（79–85 号步行位按既有口径不计；50、65 号 11-26 曾判定 ADA-only，本轮 live 仍列出、ADA 属性待下轮逐号核实）；43 号费率冲突：本站 $37、12-01 抽查显示 $31 Economy，待下轮按位核实；8/28 已从订满名单移除并加条目; 2026-12-02 复查：43 号 8/28 已核实 $31 Economy（本站原 $37 有误；其余周末 43 号费率待逐周末核实）；50、65 号逐号核实均为 ADA-only（50 号 $31 Economy 无接驳、65 号 $51 Basic 全接驳 20/30A、原 T14），一般露营者不可订，11-26 排除正确；8/28 live 60 位、计入 53 位不变（79–85 步行位不计）; 2026-12-03 复查（浏览器任务 A，全量重抓）：52–62、65–77 号为 2026-10 重编号的原 T 位（此前站上无此号段）；1–16 号各周末均未出现（已订/不可订）；7/10 真订满（15 位全无），条目已删、记入 soldOutWeekends；30–33 号费率 $37→$43 已修正；6/19 43→21、6/26 35→17、7/3 39→18、7/17 43→18、7/24 37→20、8/7 46→23、8/14 48→23、8/21 49→27、8/28 53→30；50、65 号 ADA-only 不计；18 号详情仅列帐篷/Van-Camper、RV 搜索仍出现，按搜索口径计入; 2026-12-04 复查 (浏览器任务 A)：7/3 18->17 (34 号已订)、8/21 27->26 (72 号已订)；其余与站上一致；7/10 仍订满；50、65 号 ADA-only 不计 2026-12-05 复查：7/10 订满；其余周末有位；9/4 首查 29 位（18 号无接驳 $37 已核）；9/11 搜索显示有位、窗口未开，待放号后现查；9/18、9/25 季外先到先得、不可网订；7/31 有位（替补周末、无条目）。 2026-12-06 复查：9/4 与站上一致（29 位）；T1–T26、W2–W8 在 RV/Trailer ≤20 英尺搜索中无一出现为可订，仅 Main Campground 纯数字位可订，原因是 2026-10 重编号（52–62、65–77 号为原 T 位，65 号即原 T14），园页仍列 T14 是旧号残留；6/26 本轮环路筛查显示订满，与 12-05“Main Campground 每周六有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/10 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：7/3 35 号已订；8/14 30、64 号已订；9/4 31、62、65 号已订。 2026-12-08 复查：7/3 18 号已订；8/28 52、66 号已订；仍无 T/W 位任何周末出现。",
     soldOutWeekends: ["2027-07-10"],
   },
   {
     campId: 3,
     reason: "Tacoma Power 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：9 个周末均有位；2026-11-24 修正：11-23 基线 Elk Plain/Rocky Point 列表含不合卡车口径的位，今日按可计口径重核（ADA Only: No 且非 walk-in 且接受 Van/Camper 或 RV）；新增可计位 East 2、16 号、West 76 号、Rocky 414 号、Elk 318、321 号（318/321 为 ADA Accessible 但非 ADA Only，可计）；Elk Plain 7/17 订满（317 号地图直验不可订）；7/3 东营地 34 号仍在（退订位，水电 $51）；未解决：Main West 69 号为基线位、未逐号核实；旺季全接驳 $56、水电 $51，另收 $8 网上订位费；2026-11-26 复查：活查可计位 6/19=73、6/26=75、7/3=44、7/10=61、7/17=41、7/24=59、8/7=56、8/14=49、8/21=71（站上 34、37、16、30、19、24、22、19、32；活查数大幅高于站上数，新增位逐号清单待明日浏览器轮重抓）；East 34 号已证实 ADA-only、不计（已从 7/3 条目删除）；Rocky Point 402、403 号 ADA-only（站上本无）；Elk Plain 318、321 号 ADA-accessible 非 ADA-only、可计；2026-11-27 复查：9 个周六均已活查；逐号清单因会话压缩丢失未落盘，下轮重抓后更新条目；2026-11-30 8/28 现查：78 位可订（东营地 26、西营地 16、Elk Plain 20、Rocky Point 16），Rocky Point 401 号已测到复核页; 2026-12-03 复查（浏览器任务 A）：6/19、7/3、7/17 均非订满（57/32/26 位非 ADA，逐号清单已按 live 全量更新；本站 3 号历来无 soldOutWeekends 字段、无订满周末）；6/26、7/10、7/24、8/7、8/14、8/21、8/28 本轮未复核、条目暂留；Tacoma Power 无 20 英尺选项，本轮按 Trailer/RV 32 英尺搜；East 34、Rocky Point 402、403 号 ADA-only 不计；Elk Plain 318、321 号 ADA-accessible 非 ADA-only、可计; 2026-12-04 复查 (浏览器任务 A)：6/26、7/10、7/24、8/7、8/14、8/21 全量更新 (37->59、30->48、24->42、22->42、19->36、32->56；此前为 11-30 旧数)；8/28 78->80 (318、321 号 ADA-accessible 可计位已加回)；6/19、7/3、7/17 与站上一致；East 34、Rocky Point 402、403 号 ADA-only 不计；414、76 号等旧数已订、无位；Tacoma Power 无 20 英尺选项，本轮按 Trailer/RV 32 英尺搜 2026-12-05 复查：6/19–9/11 每周六四区均有位（6/19、7/3、7/17 本就无订满标记，站上一直有条目；12-03 已证非订满）；9/4 首查 77 位（Main East 23、Main West 14、Elk Plain 22、Rocky Point 18；Osprey 无位）；9/18、9/25 季外先到先得、不可网订；7/31 四区均有位（替补周末、无条目）。 2026-12-06 复查：6/19–9/11 每周六四区均有位；9/4 77→76 位（Main West 47 号已订）；9/18、9/25 订满（季外先到先得，9/15 季止）。 2026-12-07 复查：9/4 76–73 位（34、402、403 号已订；Elk Plain 318、321 号 ADA-accessible、现查系统未列出、按 12-03/12-04 核实保留）；7/3 411 号已订；8/21 411、424 号已订；其余周末与站上一致。",
+    checkNote: "2026-11-24 复查：9 个周末均有位；2026-11-24 修正：11-23 基线 Elk Plain/Rocky Point 列表含不合卡车口径的位，今日按可计口径重核（ADA Only: No 且非 walk-in 且接受 Van/Camper 或 RV）；新增可计位 East 2、16 号、West 76 号、Rocky 414 号、Elk 318、321 号（318/321 为 ADA Accessible 但非 ADA Only，可计）；Elk Plain 7/17 订满（317 号地图直验不可订）；7/3 东营地 34 号仍在（退订位，水电 $51）；未解决：Main West 69 号为基线位、未逐号核实；旺季全接驳 $56、水电 $51，另收 $8 网上订位费；2026-11-26 复查：活查可计位 6/19=73、6/26=75、7/3=44、7/10=61、7/17=41、7/24=59、8/7=56、8/14=49、8/21=71（站上 34、37、16、30、19、24、22、19、32；活查数大幅高于站上数，新增位逐号清单待明日浏览器轮重抓）；East 34 号已证实 ADA-only、不计（已从 7/3 条目删除）；Rocky Point 402、403 号 ADA-only（站上本无）；Elk Plain 318、321 号 ADA-accessible 非 ADA-only、可计；2026-11-27 复查：9 个周六均已活查；逐号清单因会话压缩丢失未落盘，下轮重抓后更新条目；2026-11-30 8/28 现查：78 位可订（东营地 26、西营地 16、Elk Plain 20、Rocky Point 16），Rocky Point 401 号已测到复核页; 2026-12-03 复查（浏览器任务 A）：6/19、7/3、7/17 均非订满（57/32/26 位非 ADA，逐号清单已按 live 全量更新；本站 3 号历来无 soldOutWeekends 字段、无订满周末）；6/26、7/10、7/24、8/7、8/14、8/21、8/28 本轮未复核、条目暂留；Tacoma Power 无 20 英尺选项，本轮按 Trailer/RV 32 英尺搜；East 34、Rocky Point 402、403 号 ADA-only 不计；Elk Plain 318、321 号 ADA-accessible 非 ADA-only、可计; 2026-12-04 复查 (浏览器任务 A)：6/26、7/10、7/24、8/7、8/14、8/21 全量更新 (37->59、30->48、24->42、22->42、19->36、32->56；此前为 11-30 旧数)；8/28 78->80 (318、321 号 ADA-accessible 可计位已加回)；6/19、7/3、7/17 与站上一致；East 34、Rocky Point 402、403 号 ADA-only 不计；414、76 号等旧数已订、无位；Tacoma Power 无 20 英尺选项，本轮按 Trailer/RV 32 英尺搜 2026-12-05 复查：6/19–9/11 每周六四区均有位（6/19、7/3、7/17 本就无订满标记，站上一直有条目；12-03 已证非订满）；9/4 首查 77 位（Main East 23、Main West 14、Elk Plain 22、Rocky Point 18；Osprey 无位）；9/18、9/25 季外先到先得、不可网订；7/31 四区均有位（替补周末、无条目）。 2026-12-06 复查：6/19–9/11 每周六四区均有位；9/4 77→76 位（Main West 47 号已订）；9/18、9/25 订满（季外先到先得，9/15 季止）。 2026-12-07 复查：9/4 76–73 位（34、402、403 号已订；Elk Plain 318、321 号 ADA-accessible、现查系统未列出、按 12-03/12-04 核实保留）；7/3 411 号已订；8/21 411、424 号已订；其余周末与站上一致。 2026-12-08 复查：6/19 East 40 号已订；6/26 East 28 号已订；7/10 East 23 号已订；8/14 East 1 号退订回补；8/21 East 7 号已订；8/28 Rocky Point 409 号已订（站上残留行已归位，现查为 77 位）；Elk Plain 318、321 号为环内唯二 ADA-accessible 位（选 ADA “是”只显示这两位），非 ADA 口径排除正确；318 号 7/10、7/17 未出现、321 号仅 7/17 未出现。",
   },
   {
     campId: 12,
     reason: "KOA 年度放号已开，在盯盘范围",
-    checkNote: "2026-11-21 首查：9 个周末均有全接驳 RV 位（10–14 类可选，$96 起；7/3 仅剩 2 类）；KOA 按类型分位，具体营位号须 +$30 选位；KOA Rewards 结账 9 折另计；2026-11-23 复查：7 个周末与站上完全一致；2026-11-26 复查：各周末可选类型 6/19=12、6/26=14、7/3=2、7/10=11、7/17=13、7/24=14、8/7=11、8/14=12、8/21=10（与站上一致，仅 6/19 少 1 类、待核哪类）；7/3 仅剩 Back In 30A $99 与 Back In 50/30A 铺装 $103（仅剩1席），与站上一致；2026-11-30 复查：各周末可选类型 6/19=12、6/26=14、7/3=2、7/10=11、7/17=13、7/24=14、8/7=11、8/14=12、8/21=10、8/28=16（与站上一致，仅 6/19 少 1 类、待核哪类——与 11-26 同一未定位项）；最低价 $96（7/3 为 $99）；8/28 仅 Pull Thru 30A KOA Patio Deluxe Paw Pen 不可订; 2026-12-02 复查：8/28=15 类、RV 位共 137 个（逐位号已补进条目）；11-30 记的 16 类作废；两类 Paw Pen 30A 不可订；搜索口径 RV、2 成人/1 儿童、20 英尺 pickup camper; 2026-12-03 复查：各周末类型数 6/19=12、6/26=14、7/3=1、7/10=11、7/17=13、7/24=14、7/31=13（替补周末、无条目）、8/7=11、8/14=12、8/21=10、8/28=15，均与站上一致；6/19 高级位仅剩 2 席（站上 3 席已改）、8/14 两处空 pad 已补（Pull Thru 铺装仅剩 3 席、高级位仅剩 2 席）；8/28 的 137 位总数本轮页面上无法再推导（仅显示类型与 Only X left 标记，Select My Site 对话框空白），暂留 12-02 数、下轮再核；搜索口径 RV、2 成人/1 儿童、20 英尺 pickup camper; 2026-12-04 复查：各周末类型数与 12-03 一致，无变化；8/28 的 137 位总数已重新推导确认 (Select My Site 各类型下拉求和；含义为当晚可订独立 RV 位数，非总库存)；9/4 (非计划) 12 类; 2026-12-05 复查：各周末类型数与 12-03/12-04 一致，无变化 (6/19=12、6/26=14、7/3=1、7/10=11、7/17=13、7/24=14、7/31=13、8/7=11、8/14=12、8/21=10、8/28=15)；6/26 Pull Thru 50/30A 300区低余量标记消失 (站上仅剩1席已删)；8/7 Back In 30A 铺装 $103、8/14 Back In 50/30A 高级 $136 与站上一致 2026-12-06 复查：6/19–8/28 类型数与站上一致无变化（7/3 仍最紧，仅 1/17 种）；9/4=12（与 12-04 一致）、新增 9/11=16、9/18=16、9/25=16（9/18、9/25 淡季价 $91–$156）；9/4–9/25 无 BOOKING_WEEKENDS 块，只记本句。 2026-12-07 复查：类型数 6/19=12、6/26=14、7/3=1（仅 Back In 50/30 Amps Full Hookups，$103，仅剩 1 位）、7/10=11、7/17=13、7/24=14、7/31=13、8/7=11、8/14=12、8/21=10、8/28=15、9/4=12、9/11=16、9/18=16、9/25=16（/17 种）；5 个已建基线周六无变化。",
+    checkNote: "2026-11-21 首查：9 个周末均有全接驳 RV 位（10–14 类可选，$96 起；7/3 仅剩 2 类）；KOA 按类型分位，具体营位号须 +$30 选位；KOA Rewards 结账 9 折另计；2026-11-23 复查：7 个周末与站上完全一致；2026-11-26 复查：各周末可选类型 6/19=12、6/26=14、7/3=2、7/10=11、7/17=13、7/24=14、8/7=11、8/14=12、8/21=10（与站上一致，仅 6/19 少 1 类、待核哪类）；7/3 仅剩 Back In 30A $99 与 Back In 50/30A 铺装 $103（仅剩1席），与站上一致；2026-11-30 复查：各周末可选类型 6/19=12、6/26=14、7/3=2、7/10=11、7/17=13、7/24=14、8/7=11、8/14=12、8/21=10、8/28=16（与站上一致，仅 6/19 少 1 类、待核哪类——与 11-26 同一未定位项）；最低价 $96（7/3 为 $99）；8/28 仅 Pull Thru 30A KOA Patio Deluxe Paw Pen 不可订; 2026-12-02 复查：8/28=15 类、RV 位共 137 个（逐位号已补进条目）；11-30 记的 16 类作废；两类 Paw Pen 30A 不可订；搜索口径 RV、2 成人/1 儿童、20 英尺 pickup camper; 2026-12-03 复查：各周末类型数 6/19=12、6/26=14、7/3=1、7/10=11、7/17=13、7/24=14、7/31=13（替补周末、无条目）、8/7=11、8/14=12、8/21=10、8/28=15，均与站上一致；6/19 高级位仅剩 2 席（站上 3 席已改）、8/14 两处空 pad 已补（Pull Thru 铺装仅剩 3 席、高级位仅剩 2 席）；8/28 的 137 位总数本轮页面上无法再推导（仅显示类型与 Only X left 标记，Select My Site 对话框空白），暂留 12-02 数、下轮再核；搜索口径 RV、2 成人/1 儿童、20 英尺 pickup camper; 2026-12-04 复查：各周末类型数与 12-03 一致，无变化；8/28 的 137 位总数已重新推导确认 (Select My Site 各类型下拉求和；含义为当晚可订独立 RV 位数，非总库存)；9/4 (非计划) 12 类; 2026-12-05 复查：各周末类型数与 12-03/12-04 一致，无变化 (6/19=12、6/26=14、7/3=1、7/10=11、7/17=13、7/24=14、7/31=13、8/7=11、8/14=12、8/21=10、8/28=15)；6/26 Pull Thru 50/30A 300区低余量标记消失 (站上仅剩1席已删)；8/7 Back In 30A 铺装 $103、8/14 Back In 50/30A 高级 $136 与站上一致 2026-12-06 复查：6/19–8/28 类型数与站上一致无变化（7/3 仍最紧，仅 1/17 种）；9/4=12（与 12-04 一致）、新增 9/11=16、9/18=16、9/25=16（9/18、9/25 淡季价 $91–$156）；9/4–9/25 无 BOOKING_WEEKENDS 块，只记本句。 2026-12-07 复查：类型数 6/19=12、6/26=14、7/3=1（仅 Back In 50/30 Amps Full Hookups，$103，仅剩 1 位）、7/10=11、7/17=13、7/24=14、7/31=13、8/7=11、8/14=12、8/21=10、8/28=15、9/4=12、9/11=16、9/18=16、9/25=16（/17 种）；5 个已建基线周六无变化。 2026-12-08 复查：类型数与 12-07 全部一致（无变化：6/19=12、6/26=14、7/3=1、7/10=11、7/17=13、7/24=14、7/31=13、8/7=11、8/14=12、8/21=10、8/28=15、9/4=12、9/11=16、9/18=16、9/25=16）；12-06 Google 短评作者现补为 Martin Monsey。",
   },
   {
     campId: 26,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-24 复查：与站上大体一致；7/3 订满；其余周末有位（1–60 环 7/3 外均有位；Left Beach 6/26、7/10、7/24、8/7、8/21 有位，6/19 仅 Main 环有位；Right Beach 9 周均无位）；8/21 Main 30 号为新退订位、Left Beach 96 号新增；2026-11-24 新增位未逐号核对接驳/ADA：Main 30、Left Beach 96 号；2026-11-26 复查：活查可计位 8/14=2、8/21=6（站上 4、11；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/19、7/3、7/17 订满（View more 核实）；8/7 与 11-26 一致（24、88 号）；逐号清单已按本次现查全量更新; 2026-12-01 复查：6/19 第 13 行已定位——“Pull Thru 30A 狗围栏”（Paw Pen 30A，$121）6/19 不可订，已从条目删除（此前排除法猜测的标准 Pull Thru 50/30A 是错的）；6/19 现为 12 类；7/3 仅剩 1 类（Back In 50/30A 400 环，$103，仅剩 1 席）；各周末类型数 6/26=14、7/10=11、7/17=13、7/24=14、8/7=11、8/14=12、8/21=10、8/28=15（11-30 为 16，少 1 类），最低 $96；同类型价格随日期浮动（如 Back In 50/30A 铺装 $108–$113）; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：44 位可订（Main 环 34 位 $56 全接驳、Left Beach 5 位 $51 水电、Right Beach 5 位；1 号 $56 全接驳、83 号 $51 水电 50A 已核实，Right Beach 费率未逐位展开、按同类海滩位 $51 暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/24 5→3、8/21 5→4、8/28 44→38（Main 16、Right 72 已订；Left 96、109 与 Main 30、40 号 ADA-only 不计）；6/26、7/10、8/7、8/14 与站上一致；6/19、7/3、7/17 订满本轮未复核（不在任务复核清单内），暂留 soldOutWeekends; 2026-12-04 复查 (浏览器任务 A)：8/7 2->1 (24 号已订)；6/19、7/3、7/17 订满复核仍 0、无退订；其余与站上一致 2026-12-05 复查：6/19 针对性复查已确认仅 Left Beach 109 号两晚可订、且为 ADA-only（一般用户无位），订满标记保留；7/3、7/17 订满；9/4 首查 25 位（Left Beach 95、109 号，1–60 环 22 位；85 号 ADA-only 未列）；9/11、9/18、9/25 搜索显示三区有位、窗口未开，待放号后现查；7/31 1–60 环有位（替补周末、无条目）。 2026-12-06 复查：9/4 24→20 位（45、47、48 号已订；109 号 Details 核实为 ADA-only，已从 Left Beach 行剔除，85 号亦 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Left Beach 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；6/19、7/3、7/17 订满。 2026-12-07 复查：6/26 47 号已订（条目已删、6/26 已记入 soldOutWeekends，全园 6/26 订满）；7/24 Left Beach 102 号已订；8/7 Left Beach 107、108 号退订回补（107、108 号费率按环路样例、未逐号核对）；8/21 1 号已订；8/28 3、47 号、Left Beach 104 号、Right Beach 68、74 号已订；9/4 30、40 号已订。",
+    checkNote: "2026-11-24 复查：与站上大体一致；7/3 订满；其余周末有位（1–60 环 7/3 外均有位；Left Beach 6/26、7/10、7/24、8/7、8/21 有位，6/19 仅 Main 环有位；Right Beach 9 周均无位）；8/21 Main 30 号为新退订位、Left Beach 96 号新增；2026-11-24 新增位未逐号核对接驳/ADA：Main 30、Left Beach 96 号；2026-11-26 复查：活查可计位 8/14=2、8/21=6（站上 4、11；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/19、7/3、7/17 订满（View more 核实）；8/7 与 11-26 一致（24、88 号）；逐号清单已按本次现查全量更新; 2026-12-01 复查：6/19 第 13 行已定位——“Pull Thru 30A 狗围栏”（Paw Pen 30A，$121）6/19 不可订，已从条目删除（此前排除法猜测的标准 Pull Thru 50/30A 是错的）；6/19 现为 12 类；7/3 仅剩 1 类（Back In 50/30A 400 环，$103，仅剩 1 席）；各周末类型数 6/26=14、7/10=11、7/17=13、7/24=14、8/7=11、8/14=12、8/21=10、8/28=15（11-30 为 16，少 1 类），最低 $96；同类型价格随日期浮动（如 Back In 50/30A 铺装 $108–$113）; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：44 位可订（Main 环 34 位 $56 全接驳、Left Beach 5 位 $51 水电、Right Beach 5 位；1 号 $56 全接驳、83 号 $51 水电 50A 已核实，Right Beach 费率未逐位展开、按同类海滩位 $51 暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/24 5→3、8/21 5→4、8/28 44→38（Main 16、Right 72 已订；Left 96、109 与 Main 30、40 号 ADA-only 不计）；6/26、7/10、8/7、8/14 与站上一致；6/19、7/3、7/17 订满本轮未复核（不在任务复核清单内），暂留 soldOutWeekends; 2026-12-04 复查 (浏览器任务 A)：8/7 2->1 (24 号已订)；6/19、7/3、7/17 订满复核仍 0、无退订；其余与站上一致 2026-12-05 复查：6/19 针对性复查已确认仅 Left Beach 109 号两晚可订、且为 ADA-only（一般用户无位），订满标记保留；7/3、7/17 订满；9/4 首查 25 位（Left Beach 95、109 号，1–60 环 22 位；85 号 ADA-only 未列）；9/11、9/18、9/25 搜索显示三区有位、窗口未开，待放号后现查；7/31 1–60 环有位（替补周末、无条目）。 2026-12-06 复查：9/4 24→20 位（45、47、48 号已订；109 号 Details 核实为 ADA-only，已从 Left Beach 行剔除，85 号亦 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Left Beach 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；6/19、7/3、7/17 订满。 2026-12-07 复查：6/26 47 号已订（条目已删、6/26 已记入 soldOutWeekends，全园 6/26 订满）；7/24 Left Beach 102 号已订；8/7 Left Beach 107、108 号退订回补（107、108 号费率按环路样例、未逐号核对）；8/21 1 号已订；8/28 3、47 号、Left Beach 104 号、Right Beach 68、74 号已订；9/4 30、40 号已订。 2026-12-08 复查：8/7 Sites 1-60 中 3、6、7、8、9 号退订回补（3 号费率按环路样例、未逐号核对）；9/4 Left Beach 95 号已订。",
     soldOutWeekends: ["2027-06-19", "2027-07-03", "2027-07-17", "2027-06-26"],
   },
   {
     campId: 25,
     reason: "多数周末无普通位，盯退订",
-    checkNote: "2026-11-26 复查：关闭升级已获官方一手证实（parks.wa.gov Alerts 页，2026-10-25 发布、至 2028-02-29）：海滩营地 18–50 号 2027-03-01 至 2028-02-28 关闭升级，1–16 号 2027-08-01 至 2028-02-28 关闭升级——纠正此前“18–50 号 2027-03-01 关闭不实、6–7 月仍可订”的说法。注意：goingtocamp 订位系统 2026-11-26 活查仍显示可订（6/19=11、6/26=20、7/10=13、7/17=16、7/24=9 个可计位，含 Upper Forest），与官方关闭公告冲突，待核实以哪边为准，订前以官方公告为准；7/3 仍订满（2026-11-24 计数）；8/7、8/14、8/21 无位；逐号清单待明日浏览器轮重抓；2026-11-27 复查：活查可计位 6/19=7、6/26=20、7/10=12、7/17=13、7/24=9（11-26：11、20、13、16、9）；7/3、8/7、8/14 复核确为空；8/21 的 'No Available Sites' 未点 View more 复核（浏览器中断前未完成），暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核；与海滩营地关闭口径一致（18–50 号 2027-03-01 至 2028-02-28、1–16 号 2027-08-01 至 2028-02-28 关闭），Upper Forest 当晚亦无 RV 位；2026-11-30 View more 复核：8/21 真订满（Beach 园级“No Availability For Selected Booking Category”、位级 1、2 号 Unavailable；Upper Forest 园级 Unavailable、位级 51、52 号无位）；系统显示与海滩关闭公告一致，8/21 当晚 Beach 无位可订; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：Upper Forest 9 位可订（53、56、58、62、66、67、68、72、75；53 号 $41 Economy、75 号 $46 Basic 已核实，其余 7 位费率未逐位展开、按 $46 暂记）；Beach Campground 当晚无位（与海滩营地关闭公告一致）；52 号 Restrictions 不计；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：6/19 全 9 位已订（仅剩 ADA-only 63 号），条目已删、记入 soldOutWeekends；6/26 20→13、7/10 16→5（Beach 4 号实为 $56）、7/17 21→4、7/24 10→3、8/28 9→12（56、58 号实为 $41）；7/3、8/7、8/14、8/21 仍订满；Upper Forest 63 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：6/26 13->12 (24 号已订)、7/17 4->3 (26 号已订)；其余与站上一致；6/19、7/3、8/7、8/14、8/21 仍订满 (仅剩 ADA-only 63 号)；海滩营地关闭公告 (全部 50 个 Beach 位 2027-08-01 至 2028 年夏关闭) 待主 agent 定夺 2026-12-05 复查：6/19 环路显示 Upper Forest 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；8/7、8/14、8/21 订满；9/4 首查 Upper Forest 64 号（63 号 ADA-only 未列），Beach 无位（8/1 起关闭）；9/11、9/18、9/25 搜索显示 Upper Forest 有位、窗口未开，待放号后现查；7/31 Upper Forest 有位（替补周末、无条目）。 2026-12-06 复查：6/19 仅剩 Upper Forest 63 号 ADA-only（订满保留）；9/4 与站上一致（Upper Forest 64 号；63 号 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Beach 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3、8/7、8/14、8/21 订满。 2026-12-07 复查：6/26 Beach 26、30、49 号已订；7/17 Beach 35 号、7/24 Beach 33 号已订；8/28 Upper Forest 54、70、75 号已订；9/4 Upper Forest 64 号已订（条目已删、9/4 已记入 soldOutWeekends）。",
+    checkNote: "2026-11-26 复查：关闭升级已获官方一手证实（parks.wa.gov Alerts 页，2026-10-25 发布、至 2028-02-29）：海滩营地 18–50 号 2027-03-01 至 2028-02-28 关闭升级，1–16 号 2027-08-01 至 2028-02-28 关闭升级——纠正此前“18–50 号 2027-03-01 关闭不实、6–7 月仍可订”的说法。注意：goingtocamp 订位系统 2026-11-26 活查仍显示可订（6/19=11、6/26=20、7/10=13、7/17=16、7/24=9 个可计位，含 Upper Forest），与官方关闭公告冲突，待核实以哪边为准，订前以官方公告为准；7/3 仍订满（2026-11-24 计数）；8/7、8/14、8/21 无位；逐号清单待明日浏览器轮重抓；2026-11-27 复查：活查可计位 6/19=7、6/26=20、7/10=12、7/17=13、7/24=9（11-26：11、20、13、16、9）；7/3、8/7、8/14 复核确为空；8/21 的 'No Available Sites' 未点 View more 复核（浏览器中断前未完成），暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'（RV 与 Van/Camper 两种搜法），未点 View more 复核，暂按订满记、待复核；与海滩营地关闭口径一致（18–50 号 2027-03-01 至 2028-02-28、1–16 号 2027-08-01 至 2028-02-28 关闭），Upper Forest 当晚亦无 RV 位；2026-11-30 View more 复核：8/21 真订满（Beach 园级“No Availability For Selected Booking Category”、位级 1、2 号 Unavailable；Upper Forest 园级 Unavailable、位级 51、52 号无位）；系统显示与海滩关闭公告一致，8/21 当晚 Beach 无位可订; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：Upper Forest 9 位可订（53、56、58、62、66、67、68、72、75；53 号 $41 Economy、75 号 $46 Basic 已核实，其余 7 位费率未逐位展开、按 $46 暂记）；Beach Campground 当晚无位（与海滩营地关闭公告一致）；52 号 Restrictions 不计；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：6/19 全 9 位已订（仅剩 ADA-only 63 号），条目已删、记入 soldOutWeekends；6/26 20→13、7/10 16→5（Beach 4 号实为 $56）、7/17 21→4、7/24 10→3、8/28 9→12（56、58 号实为 $41）；7/3、8/7、8/14、8/21 仍订满；Upper Forest 63 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：6/26 13->12 (24 号已订)、7/17 4->3 (26 号已订)；其余与站上一致；6/19、7/3、8/7、8/14、8/21 仍订满 (仅剩 ADA-only 63 号)；海滩营地关闭公告 (全部 50 个 Beach 位 2027-08-01 至 2028 年夏关闭) 待主 agent 定夺 2026-12-05 复查：6/19 环路显示 Upper Forest 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；8/7、8/14、8/21 订满；9/4 首查 Upper Forest 64 号（63 号 ADA-only 未列），Beach 无位（8/1 起关闭）；9/11、9/18、9/25 搜索显示 Upper Forest 有位、窗口未开，待放号后现查；7/31 Upper Forest 有位（替补周末、无条目）。 2026-12-06 复查：6/19 仅剩 Upper Forest 63 号 ADA-only（订满保留）；9/4 与站上一致（Upper Forest 64 号；63 号 ADA-only 未列）；6/26 本轮环路筛查显示订满，与 12-05“Beach 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3、8/7、8/14、8/21 订满。 2026-12-07 复查：6/26 Beach 26、30、49 号已订；7/17 Beach 35 号、7/24 Beach 33 号已订；8/28 Upper Forest 54、70、75 号已订；9/4 Upper Forest 64 号已订（条目已删、9/4 已记入 soldOutWeekends）。 2026-12-08 复查：6/26 Beach 25、28、32、33 号已订；8/28 Upper Forest 58 号已订；全部 50 个 Beach 位自 2027-08-01 起关闭至 2028-06-30（官方 2026-11-20 新版口径）。Campendium Beach 页渲染 10 条评价正文（基线 11 条）下轮重开复核。",
     soldOutWeekends: ["2027-07-03", "2027-08-07", "2027-08-14", "2027-08-21", "2027-06-19", "2027-09-04"],
   },
   {
     campId: 8,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-26 复查：7/24 Trailer 30 号已不在可订位（活查 0 位，条目已删、7/24 改订满）；8/7 West 117 号已不在可订位（活查 0 位，条目已删、8/7 改订满）；8/14 活查 7 位，Trailer 21 号 ADA-only 已删、现为 West 72–75、108–110 号；8/21 活查 2 位，West 86 号帐篷位已删、其余 5 位（102、105、115、121、122、123 号）中仅 2 位可订、逐号待核；6/19、7/3、7/17 仍订满（2026-11-25 口径，待下轮复核）；Beach Loop 9 周全满；2026-11-27 复查：6/19、7/3、7/24 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17、8/7 逐环可见仅 ADA-only/帐篷位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：仅 Trailer Loop 7 位（18、19、20、27、32、34、35，$51 水电）可订、18 号已测到复核页；West Loop 未出现（季节至 9/14）；2026-11-30 View more 复核：6/19、7/3、7/24 真订满（Trailer/Beach/West 三环均 Unavailable，Marina 无位），无隐藏位; 2026-12-03 复查（浏览器任务 A）：6/26、7/10（77 号）、8/14（7 位）、8/21（6 位）均已订满，条目已删、记入 soldOutWeekends；8/28 Trailer Loop 7 位不变（21 号 ADA-only 不计）；6/19、7/3、7/17、7/24、8/7 仍订满; 2026-12-04 复查 (浏览器任务 A)：8/28 7->5 (32、34 号已订)；其余订满周末仍订满；21 号 ADA-only 不计 2026-12-05 复查：6/19–7/24、8/7、8/21 订满；7/31 订满（Trailer 周六有位、周日无位）；8/14 仅 Trailer 21 号 ADA-only（仍按订满）；8/28 与站上一致（18–20、27、35 号，21 号 ADA-only）；9/4 首查 Trailer 22、25 号（21 号 ADA-only 未列），Beach/West 无位；9/11、9/18、9/25 搜索显示 Trailer 3–35 号有位（与旧注“仅 Trailer 8–17”不符，以 live 为准）、窗口未开，待放号后现查。 2026-12-06 复查：7/31 新出 Trailer 30 号（水电 $51，退订回补；替补周末、无条目）；8/14 仍订满（仅 21 号 ADA-only）；9/4 与站上一致（22、25 号）；6/19–7/24、8/7、8/21 订满。 2026-12-07 复查：8/28 Trailer 20 号已订（现 4 位）；其余周末与站上一致。",
+    checkNote: "2026-11-26 复查：7/24 Trailer 30 号已不在可订位（活查 0 位，条目已删、7/24 改订满）；8/7 West 117 号已不在可订位（活查 0 位，条目已删、8/7 改订满）；8/14 活查 7 位，Trailer 21 号 ADA-only 已删、现为 West 72–75、108–110 号；8/21 活查 2 位，West 86 号帐篷位已删、其余 5 位（102、105、115、121、122、123 号）中仅 2 位可订、逐号待核；6/19、7/3、7/17 仍订满（2026-11-25 口径，待下轮复核）；Beach Loop 9 周全满；2026-11-27 复查：6/19、7/3、7/24 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/17、8/7 逐环可见仅 ADA-only/帐篷位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：仅 Trailer Loop 7 位（18、19、20、27、32、34、35，$51 水电）可订、18 号已测到复核页；West Loop 未出现（季节至 9/14）；2026-11-30 View more 复核：6/19、7/3、7/24 真订满（Trailer/Beach/West 三环均 Unavailable，Marina 无位），无隐藏位; 2026-12-03 复查（浏览器任务 A）：6/26、7/10（77 号）、8/14（7 位）、8/21（6 位）均已订满，条目已删、记入 soldOutWeekends；8/28 Trailer Loop 7 位不变（21 号 ADA-only 不计）；6/19、7/3、7/17、7/24、8/7 仍订满; 2026-12-04 复查 (浏览器任务 A)：8/28 7->5 (32、34 号已订)；其余订满周末仍订满；21 号 ADA-only 不计 2026-12-05 复查：6/19–7/24、8/7、8/21 订满；7/31 订满（Trailer 周六有位、周日无位）；8/14 仅 Trailer 21 号 ADA-only（仍按订满）；8/28 与站上一致（18–20、27、35 号，21 号 ADA-only）；9/4 首查 Trailer 22、25 号（21 号 ADA-only 未列），Beach/West 无位；9/11、9/18、9/25 搜索显示 Trailer 3–35 号有位（与旧注“仅 Trailer 8–17”不符，以 live 为准）、窗口未开，待放号后现查。 2026-12-06 复查：7/31 新出 Trailer 30 号（水电 $51，退订回补；替补周末、无条目）；8/14 仍订满（仅 21 号 ADA-only）；9/4 与站上一致（22、25 号）；6/19–7/24、8/7、8/21 订满。 2026-12-07 复查：8/28 Trailer 20 号已订（现 4 位）；其余周末与站上一致。 2026-12-08 复查：8/28 Trailer 19 号已订（现 3 位）；其余周末与站上一致。",
     soldOutWeekends: ["2027-06-19", "2027-07-03", "2027-07-17", "2027-07-24", "2027-08-07", "2027-06-26", "2027-07-10", "2027-08-14", "2027-08-21"],
   },
   {
     campId: 44,
     reason: "多数周末仅剩 ADA 位，盯退订",
-    checkNote: "2026-11-25 复查：7/24 新有位（Bay Loop 151 号，全接驳 $56、70 英尺垫，非 ADA）；8/21 Bay 153 号、Cove 66、78 号本轮未复核 ADA/接驳，不动；Dune 6/19、7/3 确认订满（仅 ADA 323 号有位，不计）；2026-11-24 新增位未逐号核对接驳/ADA：Bay 153、Cove 66、78 号；2026-11-26 复查：7/10 活查 0 位（Dune 110 号已不在可订位，条目已删、7/10 改订满）；8/21 活查 7 位，Bay 153 号 ADA-only 已删、本站无 Cove 环（66、78 号已删），现余 Dune 318、319、326 与 Sage 305–310 号 9 位、与活查 7 位差 2 位、逐号待核；7/17 活查 2 位（站上 4 位）、7/24 活查 1 位（站上 1 位）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：6/19 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/3、7/10 逐环可见仅 ADA-only 位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 View more 复核：6/19 非订满——Dune Loop 325 号（$43 无接驳）可订，已加条目并从订满名单移除；7/3、7/10 实际订满（仅剩 ADA 位：7/3 的 Dune 323、7/10 的 Sage 303、Dune 323、Dune 110 全接驳）; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：38 位可订（Sage 13 位、Dune 9 位、Bay 10 位、Cove 6 位；325 号 $43 无接驳、132/56 号 $56 全接驳已核实；Sage 未展开位按 $43、Bay/Cove 未展开位按 $56 全接驳暂记）；Dune 323、110 号与 Sage 303 号为 ADA-only、不计；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/10 非订满（Sage 36、48 号 $56 全接驳，已加条目并从 soldOutWeekends 移除）；7/17 Sage 3 号实为 $56（站上 $43 已纠正）、Sage 6 与 Bay 143 已订；8/21 Dune 326、Sage 309 已订；8/28 39→33（Dune 325、Bay 148 已订；Bay 153、154 与 Cove 76 ADA-only 不计；Sage 9、12、13、14 号实为 $56）；7/3 仍订满（仅剩 ADA-only Dune 323）；Sage 303、Dune 323、Dune 110、Bay 154、Bay 153、Cove 76 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/10 新订满 (36、48 号已订，条目已删、记入 soldOutWeekends；12-03 刚报的取消位已被订走)、7/17 2->4 (新增 311、312 号)、8/28 33->31 (132、135 号已订)；其余与站上一致；7/3 仍订满 (仅剩 ADA-only Dune 323)；Sage 303、Dune 323、Dune 110、Bay 153/154、Cove 76 号 ADA-only 不计 2026-12-05 复查：7/24 新订满（条目已删、记入 soldOutWeekends）；7/10 订满；7/3 环路显示 Dune 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；9/4 首查 93 位（Sage 30、Dune 24、Bay 25、Cove 14；1、51、132 号全接驳 $56、315 号无接驳 $43 已核）；9/11、9/18、9/25 搜索显示四环有位、窗口未开，待放号后现查；7/31 Dune、Sage 有位（替补周末、无条目）。 2026-12-06 复查：7/24 新出 Bay 151 号（全接驳 $56，退订回补；条目已加、7/24 已从 soldOutWeekends 移除）；7/3 仅剩 Dune 323 号 ADA-only（订满保留）；7/10 仅剩 Sage 303、Dune 323、110 号 ADA-only（订满保留）；9/4 93→85 位（Sage 11 号、Dune 82、83、96、99 号已订；303、110、323 号 ADA-only 已剔）；6/26 本轮环路筛查显示订满，与 12-05“Dune、Sage、Bay 有位”矛盾（站上 6/26 无条目），下轮针对性复核 6/26；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：8/28 Sage 12、13 号已订；9/4 85–67 位（Bay 133、135–137、144、152–154 号、Cove 52、66 号、Dune 81、84、90、316、317 号、Sage 4、6、7 号已订）。",
+    checkNote: "2026-11-25 复查：7/24 新有位（Bay Loop 151 号，全接驳 $56、70 英尺垫，非 ADA）；8/21 Bay 153 号、Cove 66、78 号本轮未复核 ADA/接驳，不动；Dune 6/19、7/3 确认订满（仅 ADA 323 号有位，不计）；2026-11-24 新增位未逐号核对接驳/ADA：Bay 153、Cove 66、78 号；2026-11-26 复查：7/10 活查 0 位（Dune 110 号已不在可订位，条目已删、7/10 改订满）；8/21 活查 7 位，Bay 153 号 ADA-only 已删、本站无 Cove 环（66、78 号已删），现余 Dune 318、319、326 与 Sage 305–310 号 9 位、与活查 7 位差 2 位、逐号待核；7/17 活查 2 位（站上 4 位）、7/24 活查 1 位（站上 1 位）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：6/19 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；7/3、7/10 逐环可见仅 ADA-only 位、复核确为空；逐号清单待下轮重抓；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 View more 复核：6/19 非订满——Dune Loop 325 号（$43 无接驳）可订，已加条目并从订满名单移除；7/3、7/10 实际订满（仅剩 ADA 位：7/3 的 Dune 323、7/10 的 Sage 303、Dune 323、Dune 110 全接驳）; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：38 位可订（Sage 13 位、Dune 9 位、Bay 10 位、Cove 6 位；325 号 $43 无接驳、132/56 号 $56 全接驳已核实；Sage 未展开位按 $43、Bay/Cove 未展开位按 $56 全接驳暂记）；Dune 323、110 号与 Sage 303 号为 ADA-only、不计；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/10 非订满（Sage 36、48 号 $56 全接驳，已加条目并从 soldOutWeekends 移除）；7/17 Sage 3 号实为 $56（站上 $43 已纠正）、Sage 6 与 Bay 143 已订；8/21 Dune 326、Sage 309 已订；8/28 39→33（Dune 325、Bay 148 已订；Bay 153、154 与 Cove 76 ADA-only 不计；Sage 9、12、13、14 号实为 $56）；7/3 仍订满（仅剩 ADA-only Dune 323）；Sage 303、Dune 323、Dune 110、Bay 154、Bay 153、Cove 76 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/10 新订满 (36、48 号已订，条目已删、记入 soldOutWeekends；12-03 刚报的取消位已被订走)、7/17 2->4 (新增 311、312 号)、8/28 33->31 (132、135 号已订)；其余与站上一致；7/3 仍订满 (仅剩 ADA-only Dune 323)；Sage 303、Dune 323、Dune 110、Bay 153/154、Cove 76 号 ADA-only 不计 2026-12-05 复查：7/24 新订满（条目已删、记入 soldOutWeekends）；7/10 订满；7/3 环路显示 Dune 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；9/4 首查 93 位（Sage 30、Dune 24、Bay 25、Cove 14；1、51、132 号全接驳 $56、315 号无接驳 $43 已核）；9/11、9/18、9/25 搜索显示四环有位、窗口未开，待放号后现查；7/31 Dune、Sage 有位（替补周末、无条目）。 2026-12-06 复查：7/24 新出 Bay 151 号（全接驳 $56，退订回补；条目已加、7/24 已从 soldOutWeekends 移除）；7/3 仅剩 Dune 323 号 ADA-only（订满保留）；7/10 仅剩 Sage 303、Dune 323、110 号 ADA-only（订满保留）；9/4 93→85 位（Sage 11 号、Dune 82、83、96、99 号已订；303、110、323 号 ADA-only 已剔）；6/26 本轮环路筛查显示订满，与 12-05“Dune、Sage、Bay 有位”矛盾（站上 6/26 无条目），下轮针对性复核 6/26；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：8/28 Sage 12、13 号已订；9/4 85–67 位（Bay 133、135–137、144、152–154 号、Cove 52、66 号、Dune 81、84、90、316、317 号、Sage 4、6、7 号已订）。 2026-12-08 复查：9/4 67–60 位（Sage 8、Bay 138、139、151、155、164、165 号已订，Cove 52 号退订回补）；其余周末与站上一致。",
     soldOutWeekends: ["2027-07-03", "2027-07-10"],
   },
   {
     campId: 27,
     reason: "该周末无普通位，盯退订",
-    checkNote: "2026-11-24 复查：7/3 订满；其余 8 个周末环级显示有位；8/21 减 23 号；站上号数未逐号核实（现查为 1 Tent 口径，剩余位可能仅 ADA/帐篷位）；未解决：6/26 环级号数未核实；2026-11-26 复查：活查可计位 8/21=29（站上 33；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/26、7/3 订满；8/7、8/14、8/21 位数大增（19/21/28 位，多为取消后放出）；57 号垫位机动性差、8/21 的 25 号排水差·pull-through；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：49 位可订（1 号 $46 水电已核实；3、13、15、17、19、20、23、26、28、30–32、34、37、38、47、48 号费率未逐位展开、按全接驳 $51 暂记）；S1/S2 shelter Restrictions、61–66 号 Non-Reservable、C1–C5/56D–60D 无位，均不计；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：6/19 仅剩 40 号（39 号已订）；8/28 49→45（13 位已订、新增 9 位，3、13、20、26、28、37 号实为 $56）；其余周末与站上一致；6/26、7/3 仍订满；55 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：各周末均与站上一致、无变化；6/26、7/3 仍订满；55 号 ADA-only 不计 2026-12-05 复查：6/26 环路显示有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；7/3 订满；其余周末有位；9/4 首查 34 位（2 号全接驳 $56 已核）；9/11、9/18、9/25 搜索显示有位、窗口未开，待放号后现查；7/31 有位（替补周末、无条目）。 2026-12-06 复查：6/26 仅剩 55 号 ADA-only（订满保留；12-05“环路显示有位”即此 ADA 位）；9/4 34→33 位（55 号 ADA-only 已从行内剔除）；7/3 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：与站上一致，无变化；Loop 1 重开日仍未公布。",
+    checkNote: "2026-11-24 复查：7/3 订满；其余 8 个周末环级显示有位；8/21 减 23 号；站上号数未逐号核实（现查为 1 Tent 口径，剩余位可能仅 ADA/帐篷位）；未解决：6/26 环级号数未核实；2026-11-26 复查：活查可计位 8/21=29（站上 33；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：6/26、7/3 订满；8/7、8/14、8/21 位数大增（19/21/28 位，多为取消后放出）；57 号垫位机动性差、8/21 的 25 号排水差·pull-through；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：49 位可订（1 号 $46 水电已核实；3、13、15、17、19、20、23、26、28、30–32、34、37、38、47、48 号费率未逐位展开、按全接驳 $51 暂记）；S1/S2 shelter Restrictions、61–66 号 Non-Reservable、C1–C5/56D–60D 无位，均不计；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：6/19 仅剩 40 号（39 号已订）；8/28 49→45（13 位已订、新增 9 位，3、13、20、26、28、37 号实为 $56）；其余周末与站上一致；6/26、7/3 仍订满；55 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：各周末均与站上一致、无变化；6/26、7/3 仍订满；55 号 ADA-only 不计 2026-12-05 复查：6/26 环路显示有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；7/3 订满；其余周末有位；9/4 首查 34 位（2 号全接驳 $56 已核）；9/11、9/18、9/25 搜索显示有位、窗口未开，待放号后现查；7/31 有位（替补周末、无条目）。 2026-12-06 复查：6/26 仅剩 55 号 ADA-only（订满保留；12-05“环路显示有位”即此 ADA 位）；9/4 34→33 位（55 号 ADA-only 已从行内剔除）；7/3 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：与站上一致，无变化；Loop 1 重开日仍未公布。 2026-12-08 复查：8/7 3、56 号退订回补；8/28 56 号已订；Loop 1 重开日仍未公布。",
     soldOutWeekends: ["2027-06-26", "2027-07-03"],
   },
   {
     campId: 28,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-24 复查：Upper 9 个周末均有位（Upper 2 号逐号核实非 ADA（$43）、8 个周末新增可订位，7/17 除外）；Lower 6/19、6/26、7/10、7/17、7/24、8/21 有位，7/3、8/7、8/14 订满；Lower 86 号（6/26）、84 号（7/17）、95 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Lower 86、84、95 号；2026-11-26 复查：活查可计位 6/19=9、7/3=8、7/10=14、7/17=4、7/24=11、8/7=15、8/14=25、8/21=24（站上 13、10、16、5、15、19、28、29；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核（浏览器任务 B）：6/19 仅剩 Lower 60、65（11-26 的 13 位多为已订或 Restrictions 位）；6/26、7/3 订满；7/24 新增 Lower 95；8/7、8/14、8/21 仅剩 Upper 无接驳位；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：42 位可订（Lower 6 位：71 号 $31 无接驳已核实，73、84、86、105、106 号接驳/费率未逐位展开、按全接驳 $51 暂记；Upper 36 位无接驳：19、22、30、33–35 号 $37 已核实，1 号 $43 已核实，其余 Upper 位费率未逐位展开、按 $43 暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/10 新增 Lower 51 号、7/24 新增 Lower 90 号、8/28 42→12（Lower 105、106 号实为 $43 无接驳）；其余周末与站上一致；6/26、7/3 仍订满；Lower 84 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/10 5->4 (42 号已订)、8/21 7->6 (44 号已订)；其余与站上一致；6/26、7/3 仍订满；Lower 84 号 ADA-only 不计 2026-12-05 复查：6/26 环路显示 Lower 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；7/3 订满；其余周末有位；9/4 首查 Upper 30、33–35、37 号（30 号无接驳 $37 已核），Lower 无位；9/11、9/18、9/25 搜索显示两环有位、窗口未开，待放号后现查；7/31 两环均有位（替补周末、无条目）。 2026-12-06 复查：6/26 仅剩 Lower 86 号 ADA-only（订满保留；12-05“Lower 有位”即此 ADA 位）；9/4 与站上一致（Upper 30、33–35、37 号，Lower 无位）；7/3 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：7/17 Lower 55 号退订回补（费率按环路样例、未逐号核对）；8/14 Upper 24 号已订；8/28 Lower 106 号已订；9/4 Upper 37 号已订。",
+    checkNote: "2026-11-24 复查：Upper 9 个周末均有位（Upper 2 号逐号核实非 ADA（$43）、8 个周末新增可订位，7/17 除外）；Lower 6/19、6/26、7/10、7/17、7/24、8/21 有位，7/3、8/7、8/14 订满；Lower 86 号（6/26）、84 号（7/17）、95 号（7/24）新增；2026-11-24 新增位未逐号核对接驳/ADA：Lower 86、84、95 号；2026-11-26 复查：活查可计位 6/19=9、7/3=8、7/10=14、7/17=4、7/24=11、8/7=15、8/14=25、8/21=24（站上 13、10、16、5、15、19、28、29；逐号清单待明日浏览器轮重抓）；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核（浏览器任务 B）：6/19 仅剩 Lower 60、65（11-26 的 13 位多为已订或 Restrictions 位）；6/26、7/3 订满；7/24 新增 Lower 95；8/7、8/14、8/21 仅剩 Upper 无接驳位；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：42 位可订（Lower 6 位：71 号 $31 无接驳已核实，73、84、86、105、106 号接驳/费率未逐位展开、按全接驳 $51 暂记；Upper 36 位无接驳：19、22、30、33–35 号 $37 已核实，1 号 $43 已核实，其余 Upper 位费率未逐位展开、按 $43 暂记）；8/28 已从订满名单移除并加条目; 2026-12-03 复查（浏览器任务 A）：7/10 新增 Lower 51 号、7/24 新增 Lower 90 号、8/28 42→12（Lower 105、106 号实为 $43 无接驳）；其余周末与站上一致；6/26、7/3 仍订满；Lower 84 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/10 5->4 (42 号已订)、8/21 7->6 (44 号已订)；其余与站上一致；6/26、7/3 仍订满；Lower 84 号 ADA-only 不计 2026-12-05 复查：6/26 环路显示 Lower 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；7/3 订满；其余周末有位；9/4 首查 Upper 30、33–35、37 号（30 号无接驳 $37 已核），Lower 无位；9/11、9/18、9/25 搜索显示两环有位、窗口未开，待放号后现查；7/31 两环均有位（替补周末、无条目）。 2026-12-06 复查：6/26 仅剩 Lower 86 号 ADA-only（订满保留；12-05“Lower 有位”即此 ADA 位）；9/4 与站上一致（Upper 30、33–35、37 号，Lower 无位）；7/3 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：7/17 Lower 55 号退订回补（费率按环路样例、未逐号核对）；8/14 Upper 24 号已订；8/28 Lower 106 号已订；9/4 Upper 37 号已订。 2026-12-08 复查：8/28 Upper 37 号已订；9/4 Upper 37 号退订回补。",
     soldOutWeekends: ["2027-06-26", "2027-07-03"],
   },
   {
     campId: 30,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-24 复查：9 个周末均有位；7/10 新有 Midway 30 号（退订位）；Northend 102 号（7/24）、71 号（8/14）新增，Midway 52 号（8/7）新增；2026-11-24 新增位未逐号核对接驳/ADA：Northend 102、Northend 71、Midway 52 号；2026-11-26 复查：活查可计位 6/19=16、7/3=1、7/10=1、7/17=2、7/24=3、8/7=3、8/14=2、8/21=14（站上 17、2、1、4、4、5、3、15；逐号清单待明日浏览器轮重抓）；Moran 另有第三环 Southend（1–17 号），仅 12 号曾有位、ADA-only $43 无接驳、不计；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：7/3、7/10、7/24 订满；7/17 仅剩 Northend 106/107 双营位（须同订、合计 $80）与 Mountain Lake 136（窄入口、垫位机动性差）；8/21 Northend 94 陡坡入口小心；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：Midway 20 位 + Northend 24 位可订（Midway 32 号 $37 无接驳、非 ADA 已核实；51、65 号 $43、47/54B 号 $31 已核实，其余 Midway 位费率未逐位展开、按 $37 暂记；Northend 96 号 $43 已核实，其余费率未逐位展开、详情面板未渲染，按 $43 暂记）；Southend 仅 12 号、ADA-only 不计；8/28 已从订满名单移除并加条目; 2026-12-02 复查：8/28 Northend 费率分档已按 live 修正（$31：72、80；$37：86、87、90；$43：其余 19 位；72 号 walk-in，仅 2 顶帐篷），24 位与站上一致; 2026-12-03 复查（浏览器任务 A）：8/28 44→16（28 位已订）；其余周末与站上一致；7/3、7/10、7/24 仍订满（7/24 仅剩 Southend 12 号 ADA-only）；Southend 12 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/10 非订满 (54B 号，已加条目并从 soldOutWeekends 移除)；7/17 费率修正 (107 号 $43->$37)；8/28 16->15 (87 号已订)；其余与站上一致；7/3、7/24 仍订满 (7/24 仅剩 Southend 12 号 ADA-only)；Southend 12 号 ADA-only 不计 2026-12-05 复查：7/17 新订满（Southend 与 Mountain Lake 仅周六有位、周日无位，条目已删、记入 soldOutWeekends）；7/24 环路显示 Southend 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；7/3 订满；9/4 首查 30 位（Midway 13、Northend 16，Southend 12 号 ADA-only 未列；18/19 号双营位需同订）；9/11、9/18、9/25 搜索显示各环有位、窗口未开，待放号后现查；7/31 Northend 有位（替补周末、无条目）。 2026-12-06 复查：7/17 新出 Mountain Lake 136 号（无接驳 $43，退订回补；条目已加、7/17 已从 soldOutWeekends 移除；Southend 仅 12 号 ADA-only）；7/24 仅剩 Southend 12 号 ADA-only（订满保留）；9/4 29→27 位（Midway 18、19 号双营位已订）；6/26 本轮环路筛查显示订满，与 12-05“Midway、Northend、Southend 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：与站上一致，无变化。",
+    checkNote: "2026-11-24 复查：9 个周末均有位；7/10 新有 Midway 30 号（退订位）；Northend 102 号（7/24）、71 号（8/14）新增，Midway 52 号（8/7）新增；2026-11-24 新增位未逐号核对接驳/ADA：Northend 102、Northend 71、Midway 52 号；2026-11-26 复查：活查可计位 6/19=16、7/3=1、7/10=1、7/17=2、7/24=3、8/7=3、8/14=2、8/21=14（站上 17、2、1、4、4、5、3、15；逐号清单待明日浏览器轮重抓）；Moran 另有第三环 Southend（1–17 号），仅 12 号曾有位、ADA-only $43 无接驳、不计；2026-11-27 本轮未查（浏览器会话中断），仍为 2026-11-26 数据；下轮优先补查；2026-11-30 8/28 现查：park 级 'No Available Sites'，未点 View more 复核，暂按订满记、待复核；2026-11-30 7 园复核：7/3、7/10、7/24 订满；7/17 仅剩 Northend 106/107 双营位（须同订、合计 $80）与 Mountain Lake 136（窄入口、垫位机动性差）；8/21 Northend 94 陡坡入口小心；逐号清单已按本次现查全量更新; 2026-12-01 复查：8/28 View more 核实——园级“No Available Sites”是错的：Midway 20 位 + Northend 24 位可订（Midway 32 号 $37 无接驳、非 ADA 已核实；51、65 号 $43、47/54B 号 $31 已核实，其余 Midway 位费率未逐位展开、按 $37 暂记；Northend 96 号 $43 已核实，其余费率未逐位展开、详情面板未渲染，按 $43 暂记）；Southend 仅 12 号、ADA-only 不计；8/28 已从订满名单移除并加条目; 2026-12-02 复查：8/28 Northend 费率分档已按 live 修正（$31：72、80；$37：86、87、90；$43：其余 19 位；72 号 walk-in，仅 2 顶帐篷），24 位与站上一致; 2026-12-03 复查（浏览器任务 A）：8/28 44→16（28 位已订）；其余周末与站上一致；7/3、7/10、7/24 仍订满（7/24 仅剩 Southend 12 号 ADA-only）；Southend 12 号 ADA-only 不计; 2026-12-04 复查 (浏览器任务 A)：7/10 非订满 (54B 号，已加条目并从 soldOutWeekends 移除)；7/17 费率修正 (107 号 $43->$37)；8/28 16->15 (87 号已订)；其余与站上一致；7/3、7/24 仍订满 (7/24 仅剩 Southend 12 号 ADA-only)；Southend 12 号 ADA-only 不计 2026-12-05 复查：7/17 新订满（Southend 与 Mountain Lake 仅周六有位、周日无位，条目已删、记入 soldOutWeekends）；7/24 环路显示 Southend 有位（位号未逐个核对、可能仅 ADA 位），订满标记暂保留、下轮逐号核对；7/3 订满；9/4 首查 30 位（Midway 13、Northend 16，Southend 12 号 ADA-only 未列；18/19 号双营位需同订）；9/11、9/18、9/25 搜索显示各环有位、窗口未开，待放号后现查；7/31 Northend 有位（替补周末、无条目）。 2026-12-06 复查：7/17 新出 Mountain Lake 136 号（无接驳 $43，退订回补；条目已加、7/17 已从 soldOutWeekends 移除；Southend 仅 12 号 ADA-only）；7/24 仅剩 Southend 12 号 ADA-only（订满保留）；9/4 29→27 位（Midway 18、19 号双营位已订）；6/26 本轮环路筛查显示订满，与 12-05“Midway、Northend、Southend 有位”及站上条目矛盾（疑为本轮 6/26 单日筛查误差），条目未删、下轮针对性复核 6/26；7/3 订满；9/11 搜索有位仅为投影（窗口 12-11 开）。 2026-12-07 复查：与站上一致，无变化。 2026-12-08 复查：6/26 Midway 38 号已订；8/28 Midway 64、65 号已订；石塔仍无完工/延期新公告，“预计 12 月中完工”为最新官方口径，若 12-15 前后仍无更新即记逾期。",
     soldOutWeekends: ["2027-07-03", "2027-07-24"],
   },
   {
     campId: 1,
     reason: "该周末订满，盯退订",
-    checkNote: "2026-11-24 复查：除 7/3 外 8 个周末均有位；7/3 订满；Forest 59、61、63 号（7/24）已核实真新增（水电 $51），Forest 31、32 号为 ADA 位不计；Quarry 338 号（7/10、7/24、8/7、8/14、8/21）与 361 号（7/24）现查日历格未出现、疑为 ADA 位，保留待核；2026-11-24 新增位未逐号核对接驳/ADA：Lower Loop A 83、84、143 号；2026-11-26 复查：活查可计位 6/19=16、7/17=16、7/24=18、8/7=39、8/21=53（站上 16、18、17、43、48）；6/19 Quarry Pond 306、308 号逐号核实水电 $46，其余 14 位费率 $46 为沿用值、未逐号核实；逐号清单待明日浏览器轮重抓（本轮浏览器会话压缩丢失清单）；2026-11-27 复查：6/19 活查仅余 Quarry Pond 306 号 1 位（11-26 为 16 位），骤降无环路解释、条目暂不动，已请浏览器重查 6/19（park 级加载、点 View more、核 Quarry Pond/Forest/Lower A/B 各环）；7/3 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：35 位可订（Forest 水电 14、Lower A 227、Lower B 6、Quarry 水电 14），10 号已测到复核页；双位 35/36、204/206 须同订；2026-11-30 骗子桥 6/19 逐环重查：仅剩 Quarry Pond 306、308、310（$46 水电）、343（$37 无接驳），Forest/Lower A/Lower B 均 Non-Reservable；11-26 条目里的 309、311、315、320、323、328、329、334、337、340、342 号为 Restrictions 位、不允许 RV/Trailer，已删除；7/3 View more 核实真订满、无隐藏位; 2026-12-03 复查（浏览器任务 A，全量重抓）：6/19 不变（4 位）；6/26 33→18、7/10 15→7、7/17 18→5（Lower A 83 号实为 $51 水电、与 84 号双位）、7/24 17→8、8/7 43→28、8/14 37→24、8/21 48→26、8/28 35→54（新增 28 位）；7/3 仍订满；Forest 31、32、Quarry 338、Lower A 89、Lower B 209、218 号 ADA-only 不计；双位 326/327、35/36、83/84、86/87 须同订; 2026-12-04 复查 (浏览器任务 A，全量重抓)：6/26 18->17 (305 已订)、8/7 28->26 (333、336 已订)、8/14 24->23 (305 已订)、8/28 54->53 (73 已订)；其余与站上一致；7/3 仍订满；Forest 31、32、Quarry 338、Lower A 89、Lower B 209、218 号 ADA-only 不计；双位 326/327、35/36、83/84、86/87 须同订 2026-12-05 复查：6/19 新出 Lower B 218 号（无接驳 $37；209 号 ADA-only 未列）；9/4 首查 108 位（Forest 32、Lower A 12、Lower B 39、Quarry Pond 24；Bowman Bay 无位）；9/11、9/18、9/25 搜索显示各环有位、窗口未开（9/11→12-11），待放号后现查；7/31 四环均有位（替补周末、无条目）。 2026-12-06 复查：9/4 108→92 位（Forest 10、38、42、43、64、65 号、Lower A 89 号、Lower B 179、183、184、186、194、195、199 号已订，11 号行已删；209 号 ADA-only 未列）；7/3 仍订满；9/11 加购车探针证实：9/11 到达点 Reserve 后系统弹“Cannot Reserve”（须等 12-11 23:00 GMT+8），搜索有位仅为放号前投影、不可订。 2026-12-07 复查：9/4 92–84 位（Forest 31、32、61 号、Lower B 165、172、192、218 号、Quarry Pond 338 号已订）；6/19 Lower B 218 号已订；7/24 Quarry Pond 357 号已订；8/14 Quarry Pond 358、359 号已订；8/21 Quarry Pond 314、354、358 号已订；8/28 Forest 25、75、78 号、Lower B 178 号、Quarry Pond 339 号已订；6/26 计划目标 Quarry Pond 302 号仍未出现（站上与现查一致均无此位，待用户定）。",
+    checkNote: "2026-11-24 复查：除 7/3 外 8 个周末均有位；7/3 订满；Forest 59、61、63 号（7/24）已核实真新增（水电 $51），Forest 31、32 号为 ADA 位不计；Quarry 338 号（7/10、7/24、8/7、8/14、8/21）与 361 号（7/24）现查日历格未出现、疑为 ADA 位，保留待核；2026-11-24 新增位未逐号核对接驳/ADA：Lower Loop A 83、84、143 号；2026-11-26 复查：活查可计位 6/19=16、7/17=16、7/24=18、8/7=39、8/21=53（站上 16、18、17、43、48）；6/19 Quarry Pond 306、308 号逐号核实水电 $46，其余 14 位费率 $46 为沿用值、未逐号核实；逐号清单待明日浏览器轮重抓（本轮浏览器会话压缩丢失清单）；2026-11-27 复查：6/19 活查仅余 Quarry Pond 306 号 1 位（11-26 为 16 位），骤降无环路解释、条目暂不动，已请浏览器重查 6/19（park 级加载、点 View more、核 Quarry Pond/Forest/Lower A/B 各环）；7/3 的 'No Available Sites' 未点 View more 复核，暂按订满记、待复核；逐号清单待下轮重抓；2026-11-30 8/28 现查：35 位可订（Forest 水电 14、Lower A 227、Lower B 6、Quarry 水电 14），10 号已测到复核页；双位 35/36、204/206 须同订；2026-11-30 骗子桥 6/19 逐环重查：仅剩 Quarry Pond 306、308、310（$46 水电）、343（$37 无接驳），Forest/Lower A/Lower B 均 Non-Reservable；11-26 条目里的 309、311、315、320、323、328、329、334、337、340、342 号为 Restrictions 位、不允许 RV/Trailer，已删除；7/3 View more 核实真订满、无隐藏位; 2026-12-03 复查（浏览器任务 A，全量重抓）：6/19 不变（4 位）；6/26 33→18、7/10 15→7、7/17 18→5（Lower A 83 号实为 $51 水电、与 84 号双位）、7/24 17→8、8/7 43→28、8/14 37→24、8/21 48→26、8/28 35→54（新增 28 位）；7/3 仍订满；Forest 31、32、Quarry 338、Lower A 89、Lower B 209、218 号 ADA-only 不计；双位 326/327、35/36、83/84、86/87 须同订; 2026-12-04 复查 (浏览器任务 A，全量重抓)：6/26 18->17 (305 已订)、8/7 28->26 (333、336 已订)、8/14 24->23 (305 已订)、8/28 54->53 (73 已订)；其余与站上一致；7/3 仍订满；Forest 31、32、Quarry 338、Lower A 89、Lower B 209、218 号 ADA-only 不计；双位 326/327、35/36、83/84、86/87 须同订 2026-12-05 复查：6/19 新出 Lower B 218 号（无接驳 $37；209 号 ADA-only 未列）；9/4 首查 108 位（Forest 32、Lower A 12、Lower B 39、Quarry Pond 24；Bowman Bay 无位）；9/11、9/18、9/25 搜索显示各环有位、窗口未开（9/11→12-11），待放号后现查；7/31 四环均有位（替补周末、无条目）。 2026-12-06 复查：9/4 108→92 位（Forest 10、38、42、43、64、65 号、Lower A 89 号、Lower B 179、183、184、186、194、195、199 号已订，11 号行已删；209 号 ADA-only 未列）；7/3 仍订满；9/11 加购车探针证实：9/11 到达点 Reserve 后系统弹“Cannot Reserve”（须等 12-11 23:00 GMT+8），搜索有位仅为放号前投影、不可订。 2026-12-07 复查：9/4 92–84 位（Forest 31、32、61 号、Lower B 165、172、192、218 号、Quarry Pond 338 号已订）；6/19 Lower B 218 号已订；7/24 Quarry Pond 357 号已订；8/14 Quarry Pond 358、359 号已订；8/21 Quarry Pond 314、354、358 号已订；8/28 Forest 25、75、78 号、Lower B 178 号、Quarry Pond 339 号已订；6/26 计划目标 Quarry Pond 302 号仍未出现（站上与现查一致均无此位，待用户定）。 2026-12-08 复查：7/17 Lower A 83 号已订；8/28 Forest 10、11、27、76 号已订；9/4 Forest 61 号退订回补、62 号、Lower B 171、177、178 号已订；6/26 计划目标 Quarry Pond 302 号仍未出现（站上与现查一致均无此位，待用户定）。",
     soldOutWeekends: ["2027-07-03"],
   },
   {
     campId: 5,
     reason: "华盛顿州立公园 9 个月窗口已开，在盯盘范围",
-    checkNote: "2026-11-25 复查：7/3 新有位（北营地 188 号，无接驳 $37，唯一可计位；南营地仍订满）；6/19 130 号为用户已订单（IWWA27-3600548B1），站上保留显示，新增 138、188 号；6/26 新增 115、138、188 号；7/10 减 186 号、新增 115、188 号；7/17 106 号为用户已订单（IWWA27-3600662B1），站上保留显示，新增 115、138 号；7/24 新增 115、138、181 号；8/7、8/14、8/21 各新增 115、138、188 号；8/21 192 号仍被订走；139 号 star（6/19、7/17、8/21）保持不动；南营地 8/14、8/21 本轮未复核；自 11-22 被订走 North 108/112（6/26）、145（7/24）；2026-11-26 复查：活查可计位 6/19=25（北 7＋南 18）、6/26 北 6（南仍满）、7/10=53（北 44＋南 9）、7/17=25（北 19＋南 6）、7/24=40（北 38＋南 2）、8/7=65（北 36＋南 29）、8/14=91（北 59＋南 32）、8/21=136（北 61＋南 75）；北营地水电位 6/19：139、150；7/10：178；7/17：109、139、184、196；8/7：116、189；8/14：101、104、130、141、154、182、184、187、192；8/21：101、106、109、113、120、139、141、144、189、194、196（8/7、8/14、8/21 站上星位与活查一致）；150 号（6/19）与 178 号（7/10）已证实为北营地水电位、已改标 ⭐（费率按北营地水电标准位 $46，订位页核对）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：178 号（7/10）费率核实为 $51 水电（站上原 $46 已改）；150 号（6/19）$46 水电、139 号 $46 水电已核实；8/28 窗口已于 2026-11-28 07:00 PT 开放（North 101 号 $46 水电已验证可订，未下单），8/28 条目待 11-28 轮补加；逐号清单待下轮重抓；2026-11-30 8/28 现查：仅北营地有位，共 79 位；水电 28 位全为 ⭐（$51×15、$46×12、$41×1，含 150、178 号），101 号已测到复核页；南营地未出现（11-28 轮待补加条目已补）; 2026-12-02 复查（两次浏览器轮交叉核验）：6/26、7/3 北营地全部订满（6/26 南营地亦满），两周末条目已删、记入 soldOutWeekends；7/17 新出 128 号水电位（$51 Popular，已核验；该周末已订 106 号，只记录、不自动订）；8/14 删 104 号、8/21 删 101/120/194/196 号、8/28 删 176 号；8/28 水电位 28→27；102、115、138、149、188 号在 6/26、7/3、7/17、8/14、8/21、8/28 六个已核验日期均显示 Restrictions（不可订），已从这六个周末的条目中剔除；7/10、7/24、8/7 的同号位与全量清单待下轮核查；8/21 核验报告称 56 位、列出 54 位（差 2 位未列明）；北营地共 95 位（101–197，146、161 号无北营地条目）；7/31 替补周末：北营地无水电位、标准位有位（12-02 复查）; 2026-12-03 复查（浏览器任务 A，全量重抓）：6/26、7/3 非订满（115、188 号；188 号，北营地），条目已加、已从 soldOutWeekends 移除；7/10 46→38、7/24 40→37、8/7 38→31、8/21 54→53（早前“56 位”未复现）、8/28 75→78；6/19 北营地 5→6（另 130 号已订保留）、7/17 北营地 18→17（另 106 号已订保留）；南营地 RV/20ft 搜 0 位（帐篷位、不可订 RV）：6/19、7/17、8/14、8/28 南营地行已删，7/10、7/24、8/7、8/21 南营地行本轮未复核、暂留；102、149 号 ADA-only（会话中由 Restrictions 转可订、系 ADA 预订取消），已从各周末条目剔除；115、138、188 号本轮现查有位、已加回（此前 Restrictions 误判）；计划周末新水电位 0，本轮无新 ⭐; 2026-12-04 复查 (浏览器任务 A，全量重抓)：6/19 北营地 6->4 (188、197 已订，另 130 号已订保留)、6/26 2->1 (188 已订)；7/10、7/24、8/7、8/21 南营地行已删 (南营地 RV/20ft 搜 0 位，帐篷位不可订 RV)；8/14 费率修正 (145 号 $37->$31、151/153 号 $31->$37)；7/17 与站上一致 (另 106 号已订保留)；计划周末新水电位 0，本轮无新星；102、149 号 ADA-only 不计 2026-12-05 复查：北营地 6/19–9/25 每周六均有位；7/3 北营地现 102、149、188 号（无水电位，已补 102、149 号），7/10 北营地 40 位、水电仅 178 号（与站上一致，已补 102、149 号）；南营地 7/3、7/10 RV 0 位（针对性复查已确认：229/230/248 号是米勒西尔瓦尼亚的号、南营地无 200 号段，南营地行继续不列）；9/4 首查北营地 63 位（101 号水电 $46 已核、⭐；其余水电子集未隔离，订前逐号核对接驳）；9/11、9/18、9/25 搜索显示北营地有位、窗口未开，待放号后现查；7/31 北营地有位（替补周末、无条目）。 2026-12-06 复查：6/19 175 号已订（北营地现 138、139、150 号，102、149 号 ADA-only）；7/3 102、149 号行已删（两号 ADA-only 两次核实）；7/10 大标准行已剔 102、149 号；7/17 128 号已订（水电位现 109、139、184、196 号）；9/4 63→58 位（103、104、141 号已订，102、149 号 ADA-only 未列；水电子集已核 101、106、120、139、150、152、156、180、189、194 号共 10 位，行已按接驳分拆）；9/11、9/18、9/25 北营地 40 位全有、仅搜索投影（窗口 12-11 开）；本轮计划周末新水电位 0，无新星。 2026-12-07 复查：7/10 112、114 号已订；7/24 107、163 号已订；8/28 水电位 196 号已订（水电子集现 26 位）；9/4 水电位 139 号已订（水电子集现 9 位，行已剏 139 号）；本轮计划周末新水电位 0，无新星。",
+    checkNote: "2026-11-25 复查：7/3 新有位（北营地 188 号，无接驳 $37，唯一可计位；南营地仍订满）；6/19 130 号为用户已订单（IWWA27-3600548B1），站上保留显示，新增 138、188 号；6/26 新增 115、138、188 号；7/10 减 186 号、新增 115、188 号；7/17 106 号为用户已订单（IWWA27-3600662B1），站上保留显示，新增 115、138 号；7/24 新增 115、138、181 号；8/7、8/14、8/21 各新增 115、138、188 号；8/21 192 号仍被订走；139 号 star（6/19、7/17、8/21）保持不动；南营地 8/14、8/21 本轮未复核；自 11-22 被订走 North 108/112（6/26）、145（7/24）；2026-11-26 复查：活查可计位 6/19=25（北 7＋南 18）、6/26 北 6（南仍满）、7/10=53（北 44＋南 9）、7/17=25（北 19＋南 6）、7/24=40（北 38＋南 2）、8/7=65（北 36＋南 29）、8/14=91（北 59＋南 32）、8/21=136（北 61＋南 75）；北营地水电位 6/19：139、150；7/10：178；7/17：109、139、184、196；8/7：116、189；8/14：101、104、130、141、154、182、184、187、192；8/21：101、106、109、113、120、139、141、144、189、194、196（8/7、8/14、8/21 站上星位与活查一致）；150 号（6/19）与 178 号（7/10）已证实为北营地水电位、已改标 ⭐（费率按北营地水电标准位 $46，订位页核对）；逐号清单待明日浏览器轮重抓；2026-11-27 复查：178 号（7/10）费率核实为 $51 水电（站上原 $46 已改）；150 号（6/19）$46 水电、139 号 $46 水电已核实；8/28 窗口已于 2026-11-28 07:00 PT 开放（North 101 号 $46 水电已验证可订，未下单），8/28 条目待 11-28 轮补加；逐号清单待下轮重抓；2026-11-30 8/28 现查：仅北营地有位，共 79 位；水电 28 位全为 ⭐（$51×15、$46×12、$41×1，含 150、178 号），101 号已测到复核页；南营地未出现（11-28 轮待补加条目已补）; 2026-12-02 复查（两次浏览器轮交叉核验）：6/26、7/3 北营地全部订满（6/26 南营地亦满），两周末条目已删、记入 soldOutWeekends；7/17 新出 128 号水电位（$51 Popular，已核验；该周末已订 106 号，只记录、不自动订）；8/14 删 104 号、8/21 删 101/120/194/196 号、8/28 删 176 号；8/28 水电位 28→27；102、115、138、149、188 号在 6/26、7/3、7/17、8/14、8/21、8/28 六个已核验日期均显示 Restrictions（不可订），已从这六个周末的条目中剔除；7/10、7/24、8/7 的同号位与全量清单待下轮核查；8/21 核验报告称 56 位、列出 54 位（差 2 位未列明）；北营地共 95 位（101–197，146、161 号无北营地条目）；7/31 替补周末：北营地无水电位、标准位有位（12-02 复查）; 2026-12-03 复查（浏览器任务 A，全量重抓）：6/26、7/3 非订满（115、188 号；188 号，北营地），条目已加、已从 soldOutWeekends 移除；7/10 46→38、7/24 40→37、8/7 38→31、8/21 54→53（早前“56 位”未复现）、8/28 75→78；6/19 北营地 5→6（另 130 号已订保留）、7/17 北营地 18→17（另 106 号已订保留）；南营地 RV/20ft 搜 0 位（帐篷位、不可订 RV）：6/19、7/17、8/14、8/28 南营地行已删，7/10、7/24、8/7、8/21 南营地行本轮未复核、暂留；102、149 号 ADA-only（会话中由 Restrictions 转可订、系 ADA 预订取消），已从各周末条目剔除；115、138、188 号本轮现查有位、已加回（此前 Restrictions 误判）；计划周末新水电位 0，本轮无新 ⭐; 2026-12-04 复查 (浏览器任务 A，全量重抓)：6/19 北营地 6->4 (188、197 已订，另 130 号已订保留)、6/26 2->1 (188 已订)；7/10、7/24、8/7、8/21 南营地行已删 (南营地 RV/20ft 搜 0 位，帐篷位不可订 RV)；8/14 费率修正 (145 号 $37->$31、151/153 号 $31->$37)；7/17 与站上一致 (另 106 号已订保留)；计划周末新水电位 0，本轮无新星；102、149 号 ADA-only 不计 2026-12-05 复查：北营地 6/19–9/25 每周六均有位；7/3 北营地现 102、149、188 号（无水电位，已补 102、149 号），7/10 北营地 40 位、水电仅 178 号（与站上一致，已补 102、149 号）；南营地 7/3、7/10 RV 0 位（针对性复查已确认：229/230/248 号是米勒西尔瓦尼亚的号、南营地无 200 号段，南营地行继续不列）；9/4 首查北营地 63 位（101 号水电 $46 已核、⭐；其余水电子集未隔离，订前逐号核对接驳）；9/11、9/18、9/25 搜索显示北营地有位、窗口未开，待放号后现查；7/31 北营地有位（替补周末、无条目）。 2026-12-06 复查：6/19 175 号已订（北营地现 138、139、150 号，102、149 号 ADA-only）；7/3 102、149 号行已删（两号 ADA-only 两次核实）；7/10 大标准行已剔 102、149 号；7/17 128 号已订（水电位现 109、139、184、196 号）；9/4 63→58 位（103、104、141 号已订，102、149 号 ADA-only 未列；水电子集已核 101、106、120、139、150、152、156、180、189、194 号共 10 位，行已按接驳分拆）；9/11、9/18、9/25 北营地 40 位全有、仅搜索投影（窗口 12-11 开）；本轮计划周末新水电位 0，无新星。 2026-12-07 复查：7/10 112、114 号已订；7/24 107、163 号已订；8/28 水电位 196 号已订（水电子集现 26 位）；9/4 水电位 139 号已订（水电子集现 9 位，行已剏 139 号）；本轮计划周末新水电位 0，无新星。 2026-12-08 复查：7/17 134、136 号已订（非水电）；水电子集与站上一致：7/17 仍 109、139、184、196 号、8/28 仍 26 位、9/4 仍 9 位；本轮计划周末新水电位 0，无新星。索引冲突待下轮专验：12-08 过滤器返回的 35 位水电集排除 133、178 号（与 12-07 过滤读数不符），本轮未动星行（两位仍保留可订）。",
     soldOutWeekends: [],
   },
 ];
